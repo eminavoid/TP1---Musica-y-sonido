@@ -629,7 +629,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="footsteps ceramic floor" ID="{A024AEC6-4439-4273-ABA1-09F110D71266}" ShortID="818672700">
+						<Sound Name="footsteps ceramic floor - 1" ID="{A024AEC6-4439-4273-ABA1-09F110D71266}" ShortID="818672700">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -640,6 +640,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.19850543132024"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.57218907887457"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>footsteps ceramic floor.wav</AudioFile>
 									<MediaIDList>
@@ -649,6 +656,151 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="footsteps ceramic floor - 2" ID="{8EA3CCEB-D829-4DA9-8645-CA26D0B3BBAB}" ShortID="851276886">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.99736646325181"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.36124452622749"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>footsteps ceramic floor.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="227281039"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="footsteps ceramic floor - 3" ID="{8950CA56-B51B-44A1-859D-8C6F226DA98F}" ShortID="367826474">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="4.55615359297382"/>
+										<Property Name="TrimEnd" Type="Real64" Value="5.05917815077112"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>footsteps ceramic floor.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="457659233"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="footsteps ceramic floor - 4" ID="{0C524ABF-B140-4F7B-8592-6BE7E281AD36}" ShortID="607130263">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="8.52608313758571"/>
+										<Property Name="TrimEnd" Type="Real64" Value="8.96581970159865"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>footsteps ceramic floor.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="776155942"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="footsteps ceramic floor - 5" ID="{8F192B27-994E-4FE3-BD28-B560480ED839}" ShortID="622989112">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="10.8084357311575"/>
+										<Property Name="TrimEnd" Type="Real64" Value="11.2601094914918"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>footsteps ceramic floor.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="152246433"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="footsteps ceramic floor - 6" ID="{6BFC4F99-2F39-4F2D-85FA-A8816E7F41B0}" ShortID="699369803">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="14.7499905706052"/>
+										<Property Name="TrimEnd" Type="Real64" Value="15.0936502937132"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>footsteps ceramic floor.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="188434057"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
