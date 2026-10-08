@@ -3,633 +3,202 @@
 	<AudioObjects>
 		<WorkUnit Name="emi" ID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}" PersistMode="Standalone">
 			<ChildrenList>
-				<RandomSequenceContainer Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}" ShortID="656460749">
+				<SwitchContainer Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" ShortID="251719767">
 					<PropertyList>
-						<Property Name="Highpass" Type="int16">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{4024135F-B2FA-48E9-89E6-78E669CDB4DF}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="10"/>
-											<Property Name="Min" Type="Real64" Value="-10"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="Lowpass" Type="int16">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{EA600ACA-A593-4AEF-A1F4-810384DAD8AF}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="10"/>
-											<Property Name="Min" Type="Real64" Value="-10"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="Pitch" Type="int32">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{22222E6D-426F-43FE-A4FB-E64AA5362471}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="1"/>
-											<Property Name="Min" Type="Real64" Value="-1"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
-						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
-						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
-						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+						<Property Name="SwitchBehavior" Type="int16" Value="1"/>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<Sound Name="footsteps wooden floor - 1" ID="{61F7AB65-0901-4629-883F-3D32BAD54C24}" ShortID="134158431">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{2B4AE391-0298-48D5-ABE1-1264D93E37D0}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{5AEBCAF8-DE29-47E2-97A0-EA14D8B30450}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{352C3637-2DB3-4B2F-A19B-E90B8A028F16}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{2494C5CA-13E4-4EBA-8E66-B494EC7C9A83}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{FB367AB5-743B-4E03-9DE7-4F108A414149}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{F75BB480-9F31-44D7-8431-21CCB9F79345}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0840226287197048"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.186675127372711"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.78225562379057"/>
-										<Property Name="TrimEnd" Type="Real64" Value="2.08411875768716"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="519544751"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{F75BB480-9F31-44D7-8431-21CCB9F79345}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps wooden floor - 2" ID="{EE1C5FFB-5564-49F4-A7BD-391D6EFE85FE}" ShortID="773109551">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{EA4E3FF6-D42E-4630-ACA8-73FE9BEB6B4E}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{259DDD2A-A416-4946-A869-52FFCE43D18F}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{29A29DE1-6741-4B85-88AB-2099B0B2DE6C}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{C9A54F35-6095-4DEA-B602-1EC4B34F1E9A}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{FCF448F8-73BE-4AF5-A911-D04EC967878E}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{5FA2AABA-4B8C-4E08-BA1E-D20F20DFF8BF}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0563308567719529"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0929491300110921"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="2.40621458436856"/>
-										<Property Name="TrimEnd" Type="Real64" Value="2.56694911513665"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="602616689"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{5FA2AABA-4B8C-4E08-BA1E-D20F20DFF8BF}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps wooden floor - 3" ID="{49CD3D59-A393-481B-883B-958C5FFFD55B}" ShortID="816189410">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{4CD2FA55-59BB-4F82-9418-4FA7C299CB6B}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{66AE2B25-9700-48B7-B697-77EBD07FBF4B}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{9BC480D9-593A-4E23-9930-54C820B734F9}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{668BF15B-5211-4715-AAEF-54145ED316B0}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{EB8ACF9B-743E-4C6B-8BBB-42F474B0D60D}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{02DD5C1A-59E7-4DBC-9661-EC7458CB0DFB}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="3.0018241774866"/>
-										<Property Name="TrimEnd" Type="Real64" Value="3.27298254339057"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="573948165"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{02DD5C1A-59E7-4DBC-9661-EC7458CB0DFB}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps wooden floor - 4" ID="{AE79B824-A901-444D-8CB0-787A0DB0C3DD}" ShortID="492420728">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{86A9593F-5B28-4CE2-909F-9B0E5A06FBE1}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{15BBF723-80D9-40FB-B8AD-2459A3446F16}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{CF90FC19-8A4C-44B0-BD42-F0CD3909980A}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{CDF567A7-37A7-46CC-B8C4-95E9297EDA4D}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{E9500890-512D-4519-B939-6BE8D91ED800}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{5BF32B9E-3258-4F18-8CBA-8C8B0B9F0DB5}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="3.57619946325397"/>
-										<Property Name="TrimEnd" Type="Real64" Value="3.80670384704381"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="620431750"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{5BF32B9E-3258-4F18-8CBA-8C8B0B9F0DB5}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps wooden floor - 5" ID="{F410DFDB-2D99-4A1D-B1DC-F1B0903FBA6F}" ShortID="513187646">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{4A4770B6-D6A7-4744-A02F-07DA48901B53}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{D76D7D86-64C2-48A4-84D0-F4BBD55DDB7D}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{05017AE5-CA1C-445B-B134-2DD4E9D11092}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{819BD280-8DF2-4D5C-BC79-2642BDE2705C}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{FF25DCBD-EA04-46C3-B63A-A274427350AA}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{37A4556E-ED54-4333-BE19-39DEF1CB4EC1}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="18.8653200126707"/>
-										<Property Name="TrimEnd" Type="Real64" Value="19.1166743145462"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="625618046"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{37A4556E-ED54-4333-BE19-39DEF1CB4EC1}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps wooden floor - 6" ID="{26895A1E-81E9-4E71-B03F-72752ECAF215}" ShortID="65173413">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{96D0C0A4-12AD-48B6-A206-D86F65CCD9BE}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="5"/>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Lowpass" Type="int16">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{CA61C418-8FF1-4BD4-A25F-905F7B6DA9B1}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="10"/>
-													<Property Name="Min" Type="Real64" Value="-10"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{B13472A9-295A-4711-8652-A1BB517B8F65}"/>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{883169C0-5D47-498F-B413-84F4A2CA4631}">
-												<PropertyList>
-													<Property Name="Min" Type="Real64" Value="-5"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ModifierList>
-										<ModifierInfo>
-											<Modifier Name="" ID="{4BADCE4D-ED32-4BE0-A1E9-D335EED196B3}">
-												<PropertyList>
-													<Property Name="Max" Type="Real64" Value="2"/>
-													<Property Name="Min" Type="Real64" Value="-2"/>
-												</PropertyList>
-											</Modifier>
-										</ModifierInfo>
-									</ModifierList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps wooden floor" ID="{32EA2163-A626-4C38-AC40-901A238A4B9B}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="24.4844803963905"/>
-										<Property Name="TrimEnd" Type="Real64" Value="24.824752223991"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps wooden floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="479687266"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps wooden floor" ID="{32EA2163-A626-4C38-AC40-901A238A4B9B}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-					</ChildrenList>
-				</RandomSequenceContainer>
-				<RandomSequenceContainer Name="Footsteps - Ceramic - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}" ShortID="902903546">
-					<PropertyList>
-						<Property Name="Highpass" Type="int16">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{5ECFAFD7-A1CE-4207-AD82-394287541955}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="10"/>
-											<Property Name="Min" Type="Real64" Value="-10"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="Lowpass" Type="int16">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{599BC071-CDF4-48D3-9AC4-A6618F1362DE}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="10"/>
-											<Property Name="Min" Type="Real64" Value="-10"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="Pitch" Type="int32">
-							<ModifierList>
-								<ModifierInfo>
-									<Modifier Name="" ID="{7D1A7E33-24A2-4DFB-ACC3-459F51B22500}">
-										<PropertyList>
-											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="1"/>
-											<Property Name="Min" Type="Real64" Value="-1"/>
-										</PropertyList>
-									</Modifier>
-								</ModifierInfo>
-							</ModifierList>
-						</Property>
-						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
-						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
-						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
-						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
-					</PropertyList>
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}" WorkUnitID="{AAE0145F-7997-4455-9010-DC372F989B3D}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Surface" ID="{99DC3623-9802-4FBA-B5BF-9453D237612B}" WorkUnitID="{AAE0145F-7997-4455-9010-DC372F989B3D}"/>
+						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="footsteps ceramic floor - 1" ID="{A024AEC6-4439-4273-ABA1-09F110D71266}" ShortID="818672700">
+						<RandomSequenceContainer Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}" ShortID="189504333">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{7A55F875-4E5C-4F9F-A775-A4671A1AA03F}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.7</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Lowpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{A4F59FEB-F748-4548-969C-5B1C86C53387}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{52D98614-1AFE-417D-A025-C503A706424E}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="1"/>
+													<Property Name="Min" Type="Real64" Value="-1"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}" ShortID="807723384">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{E452ED55-E0A5-4B18-A69A-686384A14900}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.7</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Lowpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{8D2D4A90-640B-4D5D-AF35-716DE8BC41EF}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{C754DA8F-D8ED-4C16-A66B-C76DCA6C6241}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="1"/>
+													<Property Name="Min" Type="Real64" Value="-1"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}" ShortID="902903546">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{5ECFAFD7-A1CE-4207-AD82-394287541955}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.7</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Lowpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{599BC071-CDF4-48D3-9AC4-A6618F1362DE}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{7D1A7E33-24A2-4DFB-ACC3-459F51B22500}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="1"/>
+													<Property Name="Min" Type="Real64" Value="-1"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -639,26 +208,235 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}">
-									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.19850543132024"/>
-										<Property Name="TrimEnd" Type="Real64" Value="1.57218907887457"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="1020320816"/>
-									</MediaIDList>
-								</AudioFileSource>
+								<Sound Name="footsteps bath floor - 1" ID="{A024AEC6-4439-4273-ABA1-09F110D71266}" ShortID="818672700">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.19850543132024"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.57218907887457"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1020320816"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps bath floor - 2" ID="{8EA3CCEB-D829-4DA9-8645-CA26D0B3BBAB}" ShortID="851276886">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.99736646325181"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.36124452622749"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="227281039"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps bath floor - 3" ID="{8950CA56-B51B-44A1-859D-8C6F226DA98F}" ShortID="367826474">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="4.55615359297382"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.93243520650628"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="457659233"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps bath floor - 4" ID="{0C524ABF-B140-4F7B-8592-6BE7E281AD36}" ShortID="607130263">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="8.52608313758571"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.96581970159865"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="776155942"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps bath floor - 5" ID="{8F192B27-994E-4FE3-BD28-B560480ED839}" ShortID="622989112">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="10.8084357311575"/>
+												<Property Name="TrimEnd" Type="Real64" Value="11.1549922545494"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="152246433"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps bath floor - 6" ID="{6BFC4F99-2F39-4F2D-85FA-A8816E7F41B0}" ShortID="699369803">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="14.7499905706052"/>
+												<Property Name="TrimEnd" Type="Real64" Value="15.0936502937132"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps ceramic floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="188434057"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{08EFC55B-34FE-419E-87AC-5D3DB5F4440B}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps ceramic floor - 2" ID="{8EA3CCEB-D829-4DA9-8645-CA26D0B3BBAB}" ShortID="851276886">
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}" ShortID="656460749">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{4024135F-B2FA-48E9-89E6-78E669CDB4DF}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.7</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Lowpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{EA600ACA-A593-4AEF-A1F4-810384DAD8AF}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="10"/>
+													<Property Name="Min" Type="Real64" Value="-10"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{22222E6D-426F-43FE-A4FB-E64AA5362471}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="1"/>
+													<Property Name="Min" Type="Real64" Value="-1"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.7"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -668,143 +446,574 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}">
+								<Sound Name="footsteps wooden floor - 1" ID="{61F7AB65-0901-4629-883F-3D32BAD54C24}" ShortID="134158431">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.99736646325181"/>
-										<Property Name="TrimEnd" Type="Real64" Value="2.36124452622749"/>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{2B4AE391-0298-48D5-ABE1-1264D93E37D0}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{5AEBCAF8-DE29-47E2-97A0-EA14D8B30450}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{352C3637-2DB3-4B2F-A19B-E90B8A028F16}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{2494C5CA-13E4-4EBA-8E66-B494EC7C9A83}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{FB367AB5-743B-4E03-9DE7-4F108A414149}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
 									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="227281039"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{BB21AED1-9E32-458C-BBD3-D58D48DDD573}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps ceramic floor - 3" ID="{8950CA56-B51B-44A1-859D-8C6F226DA98F}" ShortID="367826474">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{F75BB480-9F31-44D7-8431-21CCB9F79345}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0840226287197048"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.186675127372711"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.78225562379057"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.08411875768716"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="519544751"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{F75BB480-9F31-44D7-8431-21CCB9F79345}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps wooden floor - 2" ID="{EE1C5FFB-5564-49F4-A7BD-391D6EFE85FE}" ShortID="773109551">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="4.55615359297382"/>
-										<Property Name="TrimEnd" Type="Real64" Value="5.05917815077112"/>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{EA4E3FF6-D42E-4630-ACA8-73FE9BEB6B4E}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{259DDD2A-A416-4946-A869-52FFCE43D18F}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{29A29DE1-6741-4B85-88AB-2099B0B2DE6C}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{C9A54F35-6095-4DEA-B602-1EC4B34F1E9A}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{FCF448F8-73BE-4AF5-A911-D04EC967878E}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
 									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="457659233"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{C7CFD412-5C6A-4A16-86C2-8555E4627C93}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps ceramic floor - 4" ID="{0C524ABF-B140-4F7B-8592-6BE7E281AD36}" ShortID="607130263">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{5FA2AABA-4B8C-4E08-BA1E-D20F20DFF8BF}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0563308567719529"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0929491300110921"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.40621458436856"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.56694911513665"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="602616689"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{5FA2AABA-4B8C-4E08-BA1E-D20F20DFF8BF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps wooden floor - 3" ID="{49CD3D59-A393-481B-883B-958C5FFFD55B}" ShortID="816189410">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.0920183024462051"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0698069880626386"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="8.52608313758571"/>
-										<Property Name="TrimEnd" Type="Real64" Value="8.96581970159865"/>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{4CD2FA55-59BB-4F82-9418-4FA7C299CB6B}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{66AE2B25-9700-48B7-B697-77EBD07FBF4B}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{9BC480D9-593A-4E23-9930-54C820B734F9}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{668BF15B-5211-4715-AAEF-54145ED316B0}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{EB8ACF9B-743E-4C6B-8BBB-42F474B0D60D}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
 									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="776155942"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{F91E14CD-C119-44F9-AC15-47F968F30603}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps ceramic floor - 5" ID="{8F192B27-994E-4FE3-BD28-B560480ED839}" ShortID="622989112">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{02DD5C1A-59E7-4DBC-9661-EC7458CB0DFB}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.0018241774866"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.27298254339057"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="573948165"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{02DD5C1A-59E7-4DBC-9661-EC7458CB0DFB}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps wooden floor - 4" ID="{AE79B824-A901-444D-8CB0-787A0DB0C3DD}" ShortID="492420728">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="10.8084357311575"/>
-										<Property Name="TrimEnd" Type="Real64" Value="11.2601094914918"/>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{86A9593F-5B28-4CE2-909F-9B0E5A06FBE1}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{15BBF723-80D9-40FB-B8AD-2459A3446F16}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{CF90FC19-8A4C-44B0-BD42-F0CD3909980A}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{CDF567A7-37A7-46CC-B8C4-95E9297EDA4D}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{E9500890-512D-4519-B939-6BE8D91ED800}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
 									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="152246433"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{5597A3B3-64A6-4E9D-B5E7-7AA01F120EBF}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="footsteps ceramic floor - 6" ID="{6BFC4F99-2F39-4F2D-85FA-A8816E7F41B0}" ShortID="699369803">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{5BF32B9E-3258-4F18-8CBA-8C8B0B9F0DB5}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.57619946325397"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.80670384704381"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="620431750"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{5BF32B9E-3258-4F18-8CBA-8C8B0B9F0DB5}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps wooden floor - 5" ID="{F410DFDB-2D99-4A1D-B1DC-F1B0903FBA6F}" ShortID="513187646">
 									<PropertyList>
-										<Property Name="FadeInDuration" Type="Real64" Value="0.1"/>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.1"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="14.7499905706052"/>
-										<Property Name="TrimEnd" Type="Real64" Value="15.0936502937132"/>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{4A4770B6-D6A7-4744-A02F-07DA48901B53}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{D76D7D86-64C2-48A4-84D0-F4BBD55DDB7D}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{05017AE5-CA1C-445B-B134-2DD4E9D11092}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{819BD280-8DF2-4D5C-BC79-2642BDE2705C}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{FF25DCBD-EA04-46C3-B63A-A274427350AA}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
 									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>footsteps ceramic floor.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="188434057"/>
-									</MediaIDList>
-								</AudioFileSource>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{37A4556E-ED54-4333-BE19-39DEF1CB4EC1}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="18.8653200126707"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.1166743145462"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="625618046"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{37A4556E-ED54-4333-BE19-39DEF1CB4EC1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="footsteps wooden floor - 6" ID="{26895A1E-81E9-4E71-B03F-72752ECAF215}" ShortID="65173413">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{96D0C0A4-12AD-48B6-A206-D86F65CCD9BE}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="5"/>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{CA61C418-8FF1-4BD4-A25F-905F7B6DA9B1}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="MakeUpGain" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{B13472A9-295A-4711-8652-A1BB517B8F65}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{883169C0-5D47-498F-B413-84F4A2CA4631}">
+														<PropertyList>
+															<Property Name="Min" Type="Real64" Value="-5"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{4BADCE4D-ED32-4BE0-A1E9-D335EED196B3}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="2"/>
+															<Property Name="Min" Type="Real64" Value="-2"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps wooden floor" ID="{32EA2163-A626-4C38-AC40-901A238A4B9B}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0400283911058663"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0514114539987136"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="24.4844803963905"/>
+												<Property Name="TrimEnd" Type="Real64" Value="24.7699810942828"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps wooden floor.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="479687266"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps wooden floor" ID="{32EA2163-A626-4C38-AC40-901A238A4B9B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="footsteps ceramic floor" ID="{75922DFD-84E7-4CC8-A504-4D8B43399C4E}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
+						</RandomSequenceContainer>
 					</ChildrenList>
-				</RandomSequenceContainer>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}"/>
+								<PropertyList>
+									<Property Name="ContinuePlay" Type="bool" Value="True"/>
+								</PropertyList>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}"/>
+								<PropertyList>
+									<Property Name="ContinuePlay" Type="bool" Value="True"/>
+								</PropertyList>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}"/>
+								<PropertyList>
+									<Property Name="ContinuePlay" Type="bool" Value="True"/>
+								</PropertyList>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}"/>
+								<PropertyList>
+									<Property Name="ContinuePlay" Type="bool" Value="True"/>
+								</PropertyList>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
+								<ItemList>
+									<ItemRef Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="FS_Kitchen" ID="{3E99F9A1-FFB2-433F-9E0F-BBE150F0CF6B}"/>
+								<ItemList>
+									<ItemRef Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="FS_Madera" ID="{8131EAF1-A702-48E5-944D-DD053DAB5C94}"/>
+								<ItemList>
+									<ItemRef Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="FS_Carpet" ID="{D1142AF7-5DAA-49D6-B46C-9D7511F616CB}"/>
+								<ItemList>
+									<ItemRef Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>

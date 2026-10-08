@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{AAE0145F-7997-4455-9010-DC372F989B3D}" SchemaVersion="119">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{AAE0145F-7997-4455-9010-DC372F989B3D}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{AAE0145F-7997-4455-9010-DC372F989B3D}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Surface" ID="{99DC3623-9802-4FBA-B5BF-9453D237612B}">
+					<ChildrenList>
+						<Switch Name="FS_Madera" ID="{8131EAF1-A702-48E5-944D-DD053DAB5C94}"/>
+						<Switch Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
+						<Switch Name="FS_Kitchen" ID="{3E99F9A1-FFB2-433F-9E0F-BBE150F0CF6B}"/>
+						<Switch Name="FS_Carpet" ID="{D1142AF7-5DAA-49D6-B46C-9D7511F616CB}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>
