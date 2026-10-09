@@ -8,11 +8,6 @@
 						<Sound Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" ShortID="660146648">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>3</Value>
-									</ValueList>
-								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -26,8 +21,9 @@
 								<AudioFileSource Name="AMB_Rain_Glass_Loop" ID="{351E3DD8-E870-43E2-A04C-FD46E3B638DC}">
 									<PropertyList>
 										<Property Name="CrossfadeDuration" Type="Real64" Value="10440.18"/>
-										<Property Name="LoopBegin" Type="Real64" Value="4.52743586323418"/>
-										<Property Name="LoopEnd" Type="Real64" Value="63.0754132764216"/>
+										<Property Name="FadeInDuration" Type="Real64" Value="3.70426570628251"/>
+										<Property Name="LoopBegin" Type="Real64" Value="9.26066426570628"/>
+										<Property Name="LoopEnd" Type="Real64" Value="62.3551393890889"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 										<Property Name="TrimEnd" Type="Real64" Value="67.9115379485126"/>
 									</PropertyList>
@@ -107,7 +103,7 @@
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>12</Value>
+										<Value>25</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -123,8 +119,8 @@
 								<AudioFileSource Name="AMB_Wind_Window_Loop" ID="{859482BC-8890-44EA-89AF-07F65806430F}">
 									<PropertyList>
 										<Property Name="CrossfadeDuration" Type="Real64" Value="6458.947"/>
-										<Property Name="LoopBegin" Type="Real64" Value="5.68148148148148"/>
-										<Property Name="LoopEnd" Type="Real64" Value="55.4111546840959"/>
+										<Property Name="LoopBegin" Type="Real64" Value="6.48357298474945"/>
+										<Property Name="LoopEnd" Type="Real64" Value="54.4753812636166"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 										<Property Name="TrimBegin" Type="Real64" Value="2.47311546840959"/>
 										<Property Name="TrimEnd" Type="Real64" Value="58.2853159041394"/>
@@ -322,8 +318,8 @@
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Window_Rattle_01" ID="{79057EB2-B395-4374-9412-BB655B5569D8}">
 											<PropertyList>
-												<Property Name="FadeInDuration" Type="Real64" Value="2.24500148544266"/>
-												<Property Name="FadeOutDuration" Type="Real64" Value="2.24500148544266"/>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.02823583117976"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="2.0101720266578"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 												<Property Name="TrimBegin" Type="Real64" Value="48.8287823083779"/>
 												<Property Name="TrimEnd" Type="Real64" Value="51.0737837938205"/>
@@ -490,6 +486,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Pipe_01" ID="{A0C64277-513F-4457-864F-4065EBECD52A}" ShortID="18409152">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -500,6 +503,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Pipe_01" ID="{34012923-9522-406B-AFCD-73B17994E4EE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.264923747276689"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.191223155929038"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0995953937130408"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Pipe_01.wav</AudioFile>
 											<MediaIDList>
@@ -512,6 +521,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Pipe_02" ID="{B26F8CE8-6C08-46F5-AF39-12741CA5740B}" ShortID="1024267535">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -522,6 +538,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Pipe_02" ID="{17F63477-6AD7-46C3-BAF8-1A2F2C661DBE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.00516310227794822"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0574199556365756"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Pipe_02.wav</AudioFile>
 											<MediaIDList>
@@ -534,6 +555,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Pipe_03" ID="{E278197F-6354-4594-B371-0FFE25A67FB9}" ShortID="232883202">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -544,6 +572,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Pipe_03" ID="{2F3DDBCD-FC29-4FCC-A641-739166E694B6}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0713128177196805"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.985645016339869"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.00856699346406"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Pipe_03.wav</AudioFile>
 											<MediaIDList>
@@ -556,6 +590,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Pipe_04" ID="{98C3D5CB-5E40-48D4-ACD7-7E53C4136B6B}" ShortID="448736478">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -566,6 +607,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Pipe_04" ID="{5FBC433F-8044-4DAB-AFD7-727005203809}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0855857843137255"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.328078839869281"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.69745138888889"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Pipe_04.wav</AudioFile>
 											<MediaIDList>
@@ -614,6 +661,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_TV_01" ID="{A27C26ED-45FF-413A-91E9-0EC33292BCA5}" ShortID="711110378">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>85</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -624,6 +678,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_TV_01" ID="{AF277B34-CEA8-4E00-AF18-001F8B498D2C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.280465964163443"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.09070097174672"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_TV_01.wav</AudioFile>
 											<MediaIDList>
@@ -636,6 +695,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_TV_02" ID="{07382B22-960E-42E9-9D4D-B405C9CA4C43}" ShortID="356461999">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>80</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -646,6 +712,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_TV_02" ID="{D9B0AD78-6493-4E51-8CB4-6745F23AF017}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.12790192620258"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.24247585453935"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_TV_02.wav</AudioFile>
 											<MediaIDList>
@@ -658,6 +729,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_TV_03" ID="{D6CB55C3-4F84-4BF1-BA91-78F9D97A45AE}" ShortID="31496759">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>28</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -668,6 +746,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_TV_03" ID="{84969005-F958-4118-97C1-C49000A0595A}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.779647365118887"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.77749373823604"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_TV_03.wav</AudioFile>
 											<MediaIDList>
@@ -683,22 +766,18 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Birds" ID="{1C8B3FA8-E4C3-4221-8B3A-91088AE4D3C2}" ShortID="731843342">
 							<PropertyList>
-								<Property Name="InitialDelay" Type="Real64">
-									<ValueList>
-										<Value>4</Value>
-									</ValueList>
-								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
-								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="12">
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="8.5">
 									<ModifierList>
 										<ModifierInfo>
 											<Modifier Name="" ID="{14BA1F02-86E6-4872-A7CD-07F37C632140}">
 												<PropertyList>
 													<Property Name="Enabled" Type="bool" Value="True"/>
-													<Property Name="Max" Type="Real64" Value="18"/>
+													<Property Name="Max" Type="Real64" Value="4"/>
+													<Property Name="Min" Type="Real64" Value="-2"/>
 												</PropertyList>
 											</Modifier>
 										</ModifierInfo>
@@ -726,6 +805,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Birds_01" ID="{8B751165-D3F0-428B-850A-AF13591E32F9}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.183310114169125"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.113949530429455"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.326985609058439"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Birds_01.wav</AudioFile>
 											<MediaIDList>
@@ -748,6 +833,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Birds_02" ID="{8CDDE67C-EF16-4839-9EE8-0390905C232C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.043840232389252"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0637676107480029"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Birds_02.wav</AudioFile>
 											<MediaIDList>
@@ -770,6 +860,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Birds_03" ID="{594D7792-C743-4A9C-B82A-E870B1975C61}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.17657630953616"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.295213517505768"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.07753064188638"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Birds_03.wav</AudioFile>
 											<MediaIDList>
@@ -792,6 +888,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Birds_04" ID="{59F791D1-7599-49E1-AA3C-8E861D3CA560}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0233843660921159"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0473125546514902"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Birds_04.wav</AudioFile>
 											<MediaIDList>
@@ -801,6 +902,24 @@
 									</ChildrenList>
 									<ActiveSourceList>
 										<ActiveSource Name="AMB_Birds_04" ID="{59F791D1-7599-49E1-AA3C-8E861D3CA560}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Silence SFX" ID="{EDE42068-ED67-46A0-86C4-810172263EAD}" ShortID="339755065">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<SourcePlugin Name="Silence" ID="{E0CD8061-159D-4AFC-A1F7-B0BFE44EA9E4}" ShortID="947561505" PluginName="Wwise Silence" CompanyID="0" PluginID="101">
+											<Language>SFX</Language>
+										</SourcePlugin>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Silence" ID="{E0CD8061-159D-4AFC-A1F7-B0BFE44EA9E4}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -900,6 +1019,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Dog_01" ID="{8496B056-860E-49CD-A33A-7D14CECCB737}" ShortID="1012801734">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -910,6 +1036,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Dog_01" ID="{81C8314B-1E08-4385-846D-77701B39FB9C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0546351874082967"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.140685607576364"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.376299853274643"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Dog_01.wav</AudioFile>
 											<MediaIDList>
@@ -922,6 +1054,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Dog_02" ID="{9A1EB043-65F2-4E47-B091-40D8ABD6335E}" ShortID="44994718">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -932,6 +1071,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Dog_02" ID="{AC5B2A23-316B-459A-B8D7-FE7F032EEF9D}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0432133347166027"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.392848497423661"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.71085520628004"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Dog_02.wav</AudioFile>
 											<MediaIDList>
@@ -944,6 +1089,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Dog_03" ID="{4A6360DA-5AEE-4B5B-87A7-D3DF0CDE3356}" ShortID="768377638">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -954,6 +1106,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Dog_03" ID="{34421FD0-00C0-47DC-80F9-96375689BA19}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0622952884857648"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.271607457797934"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.884593096497859"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Dog_03.wav</AudioFile>
 											<MediaIDList>
@@ -966,6 +1124,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Dog_04" ID="{7DFFCA9D-374F-4299-9A23-88A602FA9A28}" ShortID="56388580">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -976,6 +1141,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Dog_04" ID="{4341EDE3-06AC-436B-BAF2-56ABB635716C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.053003720006521"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.168397235437385"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0392006679214895"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.480346212559098"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Dog_04.wav</AudioFile>
 											<MediaIDList>
@@ -1026,7 +1198,7 @@
 							<PropertyList>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
-										<Value>30</Value>
+										<Value>40</Value>
 									</ValueList>
 								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
@@ -1057,6 +1229,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Laugh_01" ID="{852ABB7C-AA23-4ECF-B9F7-DD42DE953B75}" ShortID="312020809">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1067,6 +1246,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Laugh_01" ID="{026894BF-FCE0-4C5A-9E09-FE3478E77543}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0960784313725489"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.103267973856209"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.40718954248366"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Laugh_01.wav</AudioFile>
 											<MediaIDList>
@@ -1079,6 +1264,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Laugh_02" ID="{91ED33DC-C7D8-4777-A4B1-333FE17C27D7}" ShortID="394887952">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1089,6 +1281,12 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Laugh_02" ID="{68D01085-443D-460B-B4FA-5187B9565407}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.191314020515614"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.246633737291213"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.179789079520697"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Laugh_02.wav</AudioFile>
 											<MediaIDList>
@@ -1101,6 +1299,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Laugh_03" ID="{4389234F-BB72-452B-95D8-8AE55C5BCBD8}" ShortID="148960752">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1111,6 +1316,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Laugh_03" ID="{3CB19BB8-8772-4EE7-8BFE-3DB3D90A0760}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0746175013215162"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.374579856634012"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Laugh_03.wav</AudioFile>
 											<MediaIDList>
@@ -1159,11 +1369,6 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Car" ID="{311FE462-24C0-44A5-96BE-8E01C54038E9}" ShortID="280404532">
 							<PropertyList>
-								<Property Name="InitialDelay" Type="Real64">
-									<ValueList>
-										<Value>12</Value>
-									</ValueList>
-								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
@@ -1192,6 +1397,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Car_01" ID="{AAB23EC5-B66A-40D3-8865-7FF7830FF641}" ShortID="259990507">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1202,6 +1414,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Car_01" ID="{E0EEBE41-75E1-4AD9-95ED-6E29188414E1}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.666666666666666"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.03921568627451"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.647058823529412"/>
+												<Property Name="TrimEnd" Type="Real64" Value="17"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Car_01.wav</AudioFile>
 											<MediaIDList>
@@ -1214,6 +1433,18 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Car_02" ID="{FA18D9F3-2B29-430F-90CB-6753F0CD766D}" ShortID="234571554">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>10</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>13</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1224,6 +1455,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Car_02" ID="{8BD2B83C-54C1-41C5-B7E8-C53D72BAE1BE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.486013071895424"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.405010893246188"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Car_02.wav</AudioFile>
 											<MediaIDList>
@@ -1246,6 +1482,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Car_03" ID="{DE200E34-4663-4817-BC24-5A93E747C327}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="1.22064342774147"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.90906318082789"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Car_03.wav</AudioFile>
 											<MediaIDList>
@@ -1258,6 +1499,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Car_04" ID="{F71DD015-7401-4819-95C8-AF6C8712B852}" ShortID="910091650">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>34</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1268,6 +1516,11 @@
 									</ReferenceList>
 									<ChildrenList>
 										<AudioFileSource Name="AMB_Car_04" ID="{3F94B911-67F2-443E-9479-C4DB87E3CADF}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.441808871696827"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.06487266511543"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
 											<Language>SFX</Language>
 											<AudioFile>AMB_Car_04.wav</AudioFile>
 											<MediaIDList>
