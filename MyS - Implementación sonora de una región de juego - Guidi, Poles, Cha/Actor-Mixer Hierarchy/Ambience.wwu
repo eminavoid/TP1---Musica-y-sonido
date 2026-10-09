@@ -408,6 +408,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="AMB_FridgeHum_Loop" ID="{AAA43EEF-8173-4D54-9990-E4E444519229}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="3389.09"/>
+										<Property Name="LoopBegin" Type="Real64" Value="1.58103631576087"/>
+										<Property Name="LoopEnd" Type="Real64" Value="18.4157328610457"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="19.9745010596831"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>AMB_FridgeHum_Loop.wav</AudioFile>
 									<MediaIDList>
