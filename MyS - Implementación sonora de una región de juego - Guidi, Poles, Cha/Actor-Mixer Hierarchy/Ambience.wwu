@@ -8,6 +8,11 @@
 						<Sound Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" ShortID="660146648">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -101,11 +106,6 @@
 						<Sound Name="AMB_Wind_Window_Loop" ID="{7ECFFF4C-3412-4CFC-BB47-A1CE8879EF4B}" ShortID="996583928">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>25</Value>
-									</ValueList>
-								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -393,6 +393,11 @@
 						<Sound Name="AMB_FridgeHum_Loop" ID="{2363842C-1FB4-4128-806F-6EC41F49DF9C}" ShortID="418206801">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -406,8 +411,8 @@
 								<AudioFileSource Name="AMB_FridgeHum_Loop" ID="{AAA43EEF-8173-4D54-9990-E4E444519229}">
 									<PropertyList>
 										<Property Name="CrossfadeDuration" Type="Real64" Value="3389.09"/>
-										<Property Name="LoopBegin" Type="Real64" Value="1.58103631576087"/>
-										<Property Name="LoopEnd" Type="Real64" Value="18.4157328610457"/>
+										<Property Name="LoopBegin" Type="Real64" Value="1.95959430685854"/>
+										<Property Name="LoopEnd" Type="Real64" Value="18.0594429870714"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 										<Property Name="TrimEnd" Type="Real64" Value="19.9745010596831"/>
 									</PropertyList>
@@ -425,6 +430,11 @@
 						<Sound Name="AMB_RoomTone_Loop" ID="{1CFEDD08-6A15-4C3E-B0CF-482DDDFFBC97}" ShortID="423141847">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -475,6 +485,11 @@
 									</ModifierList>
 								</Property>
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-14</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -650,6 +665,11 @@
 									</ModifierList>
 								</Property>
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1008,6 +1028,11 @@
 									</ModifierList>
 								</Property>
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1218,6 +1243,11 @@
 									</ModifierList>
 								</Property>
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1386,6 +1416,11 @@
 									</ModifierList>
 								</Property>
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">

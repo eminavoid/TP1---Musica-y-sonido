@@ -48,6 +48,28 @@
 						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Punctual Soundcaster" ID="{B6D331C1-4F45-427E-8750-896D2F5D60E2}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
+							<Value>26</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+						<CurrentStateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+						<CurrentStateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>
