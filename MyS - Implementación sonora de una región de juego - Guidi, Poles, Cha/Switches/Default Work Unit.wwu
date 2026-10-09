@@ -11,6 +11,12 @@
 						<Switch Name="FS_Carpet" ID="{D1142AF7-5DAA-49D6-B46C-9D7511F616CB}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="Tap" ID="{8C4E2870-1F94-4D8D-894E-EA2F2561C464}">
+					<ChildrenList>
+						<Switch Name="Open" ID="{4AA2C642-113C-4124-9E9A-83E95FB7D272}"/>
+						<Switch Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

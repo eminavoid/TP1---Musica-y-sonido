@@ -36,6 +36,13 @@
 						<State Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
 					</ChildrenList>
 				</StateGroup>
+				<StateGroup Name="Gender" ID="{F4926465-E76F-45D2-B4B5-904BB53496AC}">
+					<ChildrenList>
+						<State Name="None" ID="{AD285E9A-C834-410C-9489-6FC4EFD2A41E}"/>
+						<State Name="Boy" ID="{47652E97-5196-4D21-9D2B-69F9AF8F13AD}"/>
+						<State Name="Girls" ID="{6BEBD53F-B5F2-4F88-AEF9-4548FFFA7B15}"/>
+					</ChildrenList>
+				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</States>

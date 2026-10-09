@@ -11,6 +11,12 @@
 						<ObjectRef Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
 					</ObjectList>
 				</MixingSession>
+				<MixingSession Name="Body Mixing" ID="{AA2D8CFC-DDF4-43BF-81DF-DF07EEC76086}">
+					<ObjectList>
+						<ObjectRef Name="Switch Breath" ID="{430443E9-76D4-4C12-B805-944C3A49FA44}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Blend Heartbeat" ID="{49BCAF0E-4912-40FA-A41A-A73A242BB21F}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+					</ObjectList>
+				</MixingSession>
 			</ChildrenList>
 		</WorkUnit>
 	</MixingSessions>

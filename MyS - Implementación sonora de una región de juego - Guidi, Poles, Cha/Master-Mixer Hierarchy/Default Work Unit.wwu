@@ -122,8 +122,98 @@
 					</ReferenceList>
 					<ChildrenList>
 						<Bus Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}"/>
-						<Bus Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}"/>
-						<Bus Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}"/>
+						<Bus Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}">
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{6635E889-5F6D-470C-B9C5-ED579DAC4093}" ShortID="92192986">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{EDABA075-C40E-4A18-98FD-34F107CBA887}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="65537"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>50</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+						<Bus Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}">
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{3324E966-54BA-4676-A1AB-B36BC168E774}" ShortID="597799655">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{DC29F7BD-EC51-4ACB-ACBB-44CE82075010}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-0</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>69.81919</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-3</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
 					</ChildrenList>
 				</Bus>
 				<Bus Name="Bus_UI" ID="{A964B0E5-302D-4525-B37E-91C0B7FE8866}">

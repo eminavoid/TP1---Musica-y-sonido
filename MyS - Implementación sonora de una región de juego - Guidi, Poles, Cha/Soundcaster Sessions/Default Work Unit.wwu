@@ -37,6 +37,32 @@
 						<CurrentSwitchRef Name="FS_Madera" ID="{8131EAF1-A702-48E5-944D-DD053DAB5C94}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Body Soundcaster" ID="{7F7C1025-FCE4-4859-916E-4D791C8CD350}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Body_Heartbeat" ID="{4B1F593C-7106-4BEF-A2B1-3432BB05471C}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Body_Heartbeat" ID="{70FEA674-AC86-42F9-80D6-19BD1E743F43}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Body_Breath" ID="{6F13DDFE-3116-4577-9F0C-FF148E2E6D37}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}"/>
+							<Value>6.39777468706536</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Girls" ID="{6BEBD53F-B5F2-4F88-AEF9-4548FFFA7B15}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>
