@@ -73,8 +73,8 @@
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
-						<CurrentStateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+						<CurrentStateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+						<CurrentStateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
 						<CurrentStateRef Name="Girls" ID="{6BEBD53F-B5F2-4F88-AEF9-4548FFFA7B15}"/>
 						<CurrentStateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
 					</CurrentStateList>
@@ -135,6 +135,7 @@
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
 						<CurrentSwitchRef Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}"/>
+						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
 				<SoundcasterSession Name="Device Soundcaster" ID="{B30DB2F1-1A56-4D92-ADF7-90BC3C0BB024}">
