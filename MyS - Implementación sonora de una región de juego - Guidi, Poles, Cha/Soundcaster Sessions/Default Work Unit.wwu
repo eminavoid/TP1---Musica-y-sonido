@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{99193D1A-6DD4-4608-A28F-2658B9E7AEC8}" SchemaVersion="119">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{99193D1A-6DD4-4608-A28F-2658B9E7AEC8}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{99193D1A-6DD4-4608-A28F-2658B9E7AEC8}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Footsteps" ID="{F5D059FD-F8B5-4046-96D5-AB64A6C6981E}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="FS_Madera" ID="{8131EAF1-A702-48E5-944D-DD053DAB5C94}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>
