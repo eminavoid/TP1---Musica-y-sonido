@@ -804,6 +804,11 @@
 						</BlendContainer>
 						<RandomSequenceContainer Name="Sequence Cellphone" ID="{A26CBFB4-B6B8-4BFE-B7E4-739014329222}" ShortID="732152824">
 							<PropertyList>
+								<Property Name="OutputBusVolume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
 								<Property Name="PlayMechanismInfiniteOrNumberOfLoops" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismLoopCount" Type="int32" Value="3"/>

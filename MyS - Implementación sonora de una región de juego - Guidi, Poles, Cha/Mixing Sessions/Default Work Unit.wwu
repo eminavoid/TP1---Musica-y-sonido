@@ -27,6 +27,15 @@
 						<ObjectRef Name="AMB_Window_Rattle" ID="{336DE5D6-E05E-42A1-BD3E-8BA05294C57A}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
 					</ObjectList>
 				</MixingSession>
+				<MixingSession Name="Mixing Body" ID="{545729EB-F7FB-4632-848C-6EB014B93428}"/>
+				<MixingSession Name="Mixing Device" ID="{3C84D59F-F09D-4445-A89E-E9A7D59EC7F2}">
+					<ObjectList>
+						<ObjectRef Name="Random Typing" ID="{F09479A9-2332-4B22-A194-85DEF79ED8FF}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Sequence Cellphone" ID="{A26CBFB4-B6B8-4BFE-B7E4-739014329222}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Cellphone Notification" ID="{98157A7E-64FD-43AE-A659-200B95A6B8DE}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Laptop Notifiaction" ID="{B4793C0C-43CA-4157-8391-D2374F5FEC1F}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+					</ObjectList>
+				</MixingSession>
 			</ChildrenList>
 		</WorkUnit>
 	</MixingSessions>

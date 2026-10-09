@@ -94,7 +94,43 @@
 					<CurrentStateList ShowAll="true">
 						<CurrentStateRef Name="Girls" ID="{6BEBD53F-B5F2-4F88-AEF9-4548FFFA7B15}"/>
 					</CurrentStateList>
-					<CurrentSwitchList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+				<SoundcasterSession Name="Device Soundcaster" ID="{B30DB2F1-1A56-4D92-ADF7-90BC3C0BB024}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Laptop_Notify" ID="{76E11DB3-B237-4457-9D6F-8BFBD596CB54}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Phone_Buzz" ID="{DB4BD153-75EF-44AA-9664-A4F5A7791610}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Phone_Buzz" ID="{87E0C151-C69A-4F5C-AFFE-B98C05066E7C}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Phone_Notify" ID="{60BC3B75-F885-4084-A8E5-85CEFF26FA89}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Phone_Typing" ID="{86AD938B-0E24-4F13-91AA-BCEC50CBBB37}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Phone_Typing" ID="{FB00EF75-13FC-463E-AC72-2B8B87628221}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}"/>
+						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
+					</CurrentSwitchList>
 				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
