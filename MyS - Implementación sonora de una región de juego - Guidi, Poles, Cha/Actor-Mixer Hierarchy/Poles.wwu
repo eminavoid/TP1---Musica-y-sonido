@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{04DE5ABB-7175-482C-9A23-8EC10C722591}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="Poles" ID="{04DE5ABB-7175-482C-9A23-8EC10C722591}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="2"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<WorkUnit Name="Ambience" ID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
