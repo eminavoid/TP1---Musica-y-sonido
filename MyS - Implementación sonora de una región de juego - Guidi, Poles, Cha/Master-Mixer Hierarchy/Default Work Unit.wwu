@@ -9,6 +9,58 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<AuxBus Name="Aux_Reverb_Dormitorio" ID="{1C5E7980-A165-441C-A444-EBC98094E9B5}"/>
+						<AuxBus Name="Aux_Reverb_Estar" ID="{2729E8CA-725B-4992-9872-3B05369557EC}"/>
+						<AuxBus Name="Aux_Reverb_Bath" ID="{79B4BF83-E851-4B2D-9EFF-01AA1414CFD7}"/>
+					</ChildrenList>
+				</Bus>
+				<Bus Name="Bus_Body" ID="{91B7ABD5-E4B9-4918-AC36-CE3991DF15C1}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
+				</Bus>
+				<Bus Name="Bus_Footsteps" ID="{37B4D9C6-FD79-4C36-A950-3BDC890F1DD2}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
+				</Bus>
+				<Bus Name="Bus_Foley" ID="{0438D8B3-269A-424C-A82F-22B0F4D1A639}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
+				</Bus>
+				<Bus Name="Bus_Narrative" ID="{F98397A5-6585-4F2F-A440-2ECB6DDA295E}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
+				</Bus>
+				<Bus Name="Bus_Ambience" ID="{874C49F4-AF02-478C-A814-04CA5AD0ABC8}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}"/>
+						<Bus Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}"/>
+						<Bus Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}"/>
+					</ChildrenList>
+				</Bus>
+				<Bus Name="Bus_UI" ID="{A964B0E5-302D-4525-B37E-91C0B7FE8866}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

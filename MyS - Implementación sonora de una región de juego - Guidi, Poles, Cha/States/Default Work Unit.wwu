@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}" SchemaVersion="119">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="Recinto" ID="{E7C77DEF-6E74-4876-A241-106322F2F099}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.35"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+						<State Name="Dormitorio" ID="{53C2E841-6BDF-4292-80EC-B5FD0E76C758}"/>
+						<State Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
+						<State Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Precipitacion" ID="{596B29D6-96A5-406B-AEE6-D22835F9E03C}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="2.5"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+						<State Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
+						<State Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="3"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+						<State Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+						<State Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+						<State Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+						<State Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>
