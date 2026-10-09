@@ -1,0 +1,18 @@
+AMB_RoomTone_Loop
+https://freesound.org/people/klankbeeld/sounds/662077/
+
+AMB_FridgeHum_Loop
+https://freesound.org/people/Rweale/sounds/62112/
+
+AMB_City_Glass_Loop
+https://freesound.org/people/barcelonetasonora/sounds/350289/
+
+AMB_TV_01 a 03
+https://freesound.org/people/AItF4/sounds/800932/
+https://freesound.org/people/AItF4/sounds/765882/
+https://freesound.org/people/AlixTwix6/sounds/800533/
+
+AMB_Window_Rattle_01 a 04
+https://freesound.org/people/alexkimdoob/sounds/699377/
+(mismo audio cortado en distintas partes)
+
