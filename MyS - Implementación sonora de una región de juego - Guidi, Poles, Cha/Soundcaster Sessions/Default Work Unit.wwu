@@ -3,7 +3,7 @@
 	<SoundcasterSessions>
 		<WorkUnit Name="Default Work Unit" ID="{99193D1A-6DD4-4608-A28F-2658B9E7AEC8}" PersistMode="Standalone">
 			<ChildrenList>
-				<SoundcasterSession Name="Footsteps" ID="{F5D059FD-F8B5-4046-96D5-AB64A6C6981E}">
+				<SoundcasterSession Name="SC_Demo_TP1" ID="{F5D059FD-F8B5-4046-96D5-AB64A6C6981E}">
 					<ModuleList>
 						<Module>
 							<ObjectRef Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
@@ -11,15 +11,23 @@
 						</Module>
 						<Module>
 							<ObjectRef Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
-							<Position X="1" Y="0"/>
+							<Position X="0" Y="1"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
-							<Position X="2" Y="0"/>
+							<Position X="0" Y="2"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Footsteps - Wood - Random" ID="{74BECF85-B3F2-4C7D-A8D5-185B05DA5792}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
-							<Position X="3" Y="0"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Amb_Departamento" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="1" Y="1"/>
 						</Module>
 					</ModuleList>
 					<RTPCValueList ShowAll="true">
@@ -29,12 +37,37 @@
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
-							<Value>15</Value>
+							<Value>0</Value>
 						</RTPCValue>
 					</RTPCValueList>
-					<CurrentStateList ShowAll="true"/>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+						<CurrentStateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="FS_Madera" ID="{8131EAF1-A702-48E5-944D-DD053DAB5C94}"/>
+						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+				<SoundcasterSession Name="Punctual Soundcaster" ID="{B6D331C1-4F45-427E-8750-896D2F5D60E2}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
+							<Value>26</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+						<CurrentStateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+						<CurrentStateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
 				<SoundcasterSession Name="Body Soundcaster" ID="{7F7C1025-FCE4-4859-916E-4D791C8CD350}">

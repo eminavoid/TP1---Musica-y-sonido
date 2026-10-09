@@ -1,0 +1,1700 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}" SchemaVersion="119" RootDocumentID="{04DE5ABB-7175-482C-9A23-8EC10C722591}" ParentDocumentID="{04DE5ABB-7175-482C-9A23-8EC10C722591}">
+	<AudioObjects>
+		<WorkUnit Name="Ambience" ID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}" OwnerID="{04DE5ABB-7175-482C-9A23-8EC10C722591}" PersistMode="Nested">
+			<ChildrenList>
+				<Folder Name="Weather" ID="{76601D77-1D4E-4CDA-91FE-5D774CF10A8A}" ShortID="363152554">
+					<ChildrenList>
+						<Sound Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" ShortID="660146648">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="AMB_Rain_Glass_Loop" ID="{351E3DD8-E870-43E2-A04C-FD46E3B638DC}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="10440.18"/>
+										<Property Name="FadeInDuration" Type="Real64" Value="3.70426570628251"/>
+										<Property Name="LoopBegin" Type="Real64" Value="9.26066426570628"/>
+										<Property Name="LoopEnd" Type="Real64" Value="62.3551393890889"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="67.9115379485126"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>AMB_Rain_Glass_Loop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="658313018"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Precipitacion" ID="{596B29D6-96A5-406B-AEE6-D22835F9E03C}"/>
+									</StateGroupInfo>
+									<StateGroupInfo>
+										<StateGroupRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
+										<CustomState Name="" ID="{F94C67EC-18EB-48E8-A08C-80FF568CB1EE}" ShortID="866767955">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-92"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+										<CustomState Name="" ID="{54E94585-E036-4509-BFA5-F0E3D6A0942F}" ShortID="750022440">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-3"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+										<CustomState Name="" ID="{988536DC-F6E3-4FC9-9108-0752A83BE86C}" ShortID="758164808"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+										<CustomState Name="" ID="{683CF059-31C2-4764-9295-97EFC915B1EC}" ShortID="187539502">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-6"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+										<CustomState Name="" ID="{147E6C9F-976F-4DB1-BA41-C64353759C6A}" ShortID="416251539"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+										<CustomState Name="" ID="{7EAB01C6-0B4B-4D65-BAF5-131AE1C9636D}" ShortID="590506926">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-12"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+										<CustomState Name="" ID="{0277D586-01E1-415F-9609-656C0A66D127}" ShortID="520347085"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+										<CustomState Name="" ID="{AB5E9284-486D-4292-9585-9FF6AAEA5487}" ShortID="67781171"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+							<ActiveSourceList>
+								<ActiveSource Name="AMB_Rain_Glass_Loop" ID="{351E3DD8-E870-43E2-A04C-FD46E3B638DC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="AMB_Wind_Window_Loop" ID="{7ECFFF4C-3412-4CFC-BB47-A1CE8879EF4B}" ShortID="996583928">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="AMB_Wind_Window_Loop" ID="{859482BC-8890-44EA-89AF-07F65806430F}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="6458.947"/>
+										<Property Name="LoopBegin" Type="Real64" Value="6.48357298474945"/>
+										<Property Name="LoopEnd" Type="Real64" Value="54.4753812636166"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.47311546840959"/>
+										<Property Name="TrimEnd" Type="Real64" Value="58.2853159041394"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>AMB_Wind_Window_Loop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1013148861"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{92C744B4-08CE-44F9-806F-DA262357021C}" ShortID="154769837">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{C5E239C7-530C-4F1D-B35F-DFEA2E881485}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-96</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>30</XPos>
+																		<YPos>-28</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>60</XPos>
+																		<YPos>-14</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-6</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="AMB_Wind_Window_Loop" ID="{859482BC-8890-44EA-89AF-07F65806430F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="AMB_Window_Rattle" ID="{336DE5D6-E05E-42A1-BD3E-8BA05294C57A}" ShortID="651680706">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="4">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{677F97E9-BBAB-49A4-A748-05707F5856B8}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="8"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Weather" ID="{CB28950E-6048-48CC-8EA4-C73E9001F42D}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Window_Rattle_01" ID="{2513264A-782F-4823-916C-A66EA3688932}" ShortID="866663449">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Window_Rattle_01" ID="{7763EB85-7004-484A-BD7A-EAB6CA0038FB}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.02050133689843"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="2.02050133689843"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="21.103013963161"/>
+												<Property Name="TrimEnd" Type="Real64" Value="23.2357653743315"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Window_Rattle_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="463230355"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Window_Rattle_01" ID="{7763EB85-7004-484A-BD7A-EAB6CA0038FB}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Window_Rattle_02" ID="{A2E1FA4A-1199-4160-9C2C-6D5091C1F4AE}" ShortID="1051957622">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Window_Rattle_01" ID="{9AAD513F-E17F-4B4F-98A3-7285855E9F46}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.13275141117056"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="2.13275141117056"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.50025363933452"/>
+												<Property Name="TrimEnd" Type="Real64" Value="7.63300505050508"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Window_Rattle_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="182280207"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Window_Rattle_01" ID="{9AAD513F-E17F-4B4F-98A3-7285855E9F46}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Window_Rattle_03" ID="{284197A0-EFFD-4660-8793-6E7ED5D2C1C4}" ShortID="116253409">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Window_Rattle_01" ID="{2253C751-FD3F-45ED-987B-D0BE8BC53CCD}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.35725155971483"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="2.35725155971483"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="17.6232616607249"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.9805132204397"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Window_Rattle_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="716756076"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Window_Rattle_01" ID="{2253C751-FD3F-45ED-987B-D0BE8BC53CCD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Window_Rattle_04" ID="{6F91E5AC-8785-4B19-B966-F86DC05ABDCB}" ShortID="457431754">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Window_Rattle_01" ID="{79057EB2-B395-4374-9412-BB655B5569D8}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.02823583117976"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="2.0101720266578"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="48.8287823083779"/>
+												<Property Name="TrimEnd" Type="Real64" Value="51.0737837938205"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Window_Rattle_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="506702057"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Window_Rattle_01" ID="{79057EB2-B395-4374-9412-BB655B5569D8}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{DF329FB1-1607-427C-AD8E-4F4990B850B9}" ShortID="887531997">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{AE0D90C7-68A4-49B1-8322-D830BDDAE238}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-96</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>30</XPos>
+																		<YPos>-28</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>60</XPos>
+																		<YPos>-14</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-6</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Interior" ID="{4BB60EAA-17E2-42FD-A95E-21609899E08D}" ShortID="535065257">
+					<ChildrenList>
+						<Sound Name="AMB_FridgeHum_Loop" ID="{2363842C-1FB4-4128-806F-6EC41F49DF9C}" ShortID="418206801">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="AMB_FridgeHum_Loop" ID="{AAA43EEF-8173-4D54-9990-E4E444519229}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="3389.09"/>
+										<Property Name="LoopBegin" Type="Real64" Value="1.95959430685854"/>
+										<Property Name="LoopEnd" Type="Real64" Value="18.0594429870714"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="19.9745010596831"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>AMB_FridgeHum_Loop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="424878250"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="AMB_FridgeHum_Loop" ID="{AAA43EEF-8173-4D54-9990-E4E444519229}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="AMB_RoomTone_Loop" ID="{1CFEDD08-6A15-4C3E-B0CF-482DDDFFBC97}" ShortID="423141847">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="AMB_RoomTone_Loop" ID="{17C24DA1-77FA-4206-84AA-54D93B974828}">
+									<Language>SFX</Language>
+									<AudioFile>AMB_RoomTone_Loop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="110935482"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="AMB_RoomTone_Loop" ID="{17C24DA1-77FA-4206-84AA-54D93B974828}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Punctual" ID="{25B8CC1D-6F4B-4B3E-8EAB-9B43FD1E80F3}" ShortID="235501600">
+					<ChildrenList>
+						<RandomSequenceContainer Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" ShortID="343064163">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>9</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="18">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{D1184876-966D-4041-9150-CAC0AD33F9FC}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="27"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-14</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Pipe_01" ID="{A0C64277-513F-4457-864F-4065EBECD52A}" ShortID="18409152">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Pipe_01" ID="{34012923-9522-406B-AFCD-73B17994E4EE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.264923747276689"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.191223155929038"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0995953937130408"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Pipe_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="493939856"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Pipe_01" ID="{34012923-9522-406B-AFCD-73B17994E4EE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Pipe_02" ID="{B26F8CE8-6C08-46F5-AF39-12741CA5740B}" ShortID="1024267535">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Pipe_02" ID="{17F63477-6AD7-46C3-BAF8-1A2F2C661DBE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.00516310227794822"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0574199556365756"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Pipe_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="435832146"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Pipe_02" ID="{17F63477-6AD7-46C3-BAF8-1A2F2C661DBE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Pipe_03" ID="{E278197F-6354-4594-B371-0FFE25A67FB9}" ShortID="232883202">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Pipe_03" ID="{2F3DDBCD-FC29-4FCC-A641-739166E694B6}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0713128177196805"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.985645016339869"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.00856699346406"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Pipe_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="190476444"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Pipe_03" ID="{2F3DDBCD-FC29-4FCC-A641-739166E694B6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Pipe_04" ID="{98C3D5CB-5E40-48D4-ACD7-7E53C4136B6B}" ShortID="448736478">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Pipe_04" ID="{5FBC433F-8044-4DAB-AFD7-727005203809}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0855857843137255"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.328078839869281"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.69745138888889"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Pipe_04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="886051520"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Pipe_04" ID="{5FBC433F-8044-4DAB-AFD7-727005203809}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="AMB_TV" ID="{5CA0699C-2AA0-458C-BD8B-35A5DD9BFDD0}" ShortID="828354674">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>22</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="35">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{ACD220FB-C8A1-4AF8-A16C-CECDAD2EF939}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="45"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_TV_01" ID="{A27C26ED-45FF-413A-91E9-0EC33292BCA5}" ShortID="711110378">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>85</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_TV_01" ID="{AF277B34-CEA8-4E00-AF18-001F8B498D2C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.280465964163443"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.09070097174672"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_TV_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="128933623"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_TV_01" ID="{AF277B34-CEA8-4E00-AF18-001F8B498D2C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_TV_02" ID="{07382B22-960E-42E9-9D4D-B405C9CA4C43}" ShortID="356461999">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>80</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_TV_02" ID="{D9B0AD78-6493-4E51-8CB4-6745F23AF017}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.12790192620258"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.24247585453935"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_TV_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="205126508"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_TV_02" ID="{D9B0AD78-6493-4E51-8CB4-6745F23AF017}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_TV_03" ID="{D6CB55C3-4F84-4BF1-BA91-78F9D97A45AE}" ShortID="31496759">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>28</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_TV_03" ID="{84969005-F958-4118-97C1-C49000A0595A}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.779647365118887"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.77749373823604"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_TV_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="677309243"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_TV_03" ID="{84969005-F958-4118-97C1-C49000A0595A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="AMB_Birds" ID="{1C8B3FA8-E4C3-4221-8B3A-91088AE4D3C2}" ShortID="731843342">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="8.5">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{14BA1F02-86E6-4872-A7CD-07F37C632140}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="4"/>
+													<Property Name="Min" Type="Real64" Value="-2"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Birds_01" ID="{23C67BB1-5F95-4A31-BC8B-BED64607402F}" ShortID="1031856439">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Birds_01" ID="{8B751165-D3F0-428B-850A-AF13591E32F9}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.183310114169125"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.113949530429455"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.326985609058439"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Birds_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="621769515"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Birds_01" ID="{8B751165-D3F0-428B-850A-AF13591E32F9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Birds_02" ID="{5E045971-4EAA-4558-AAC0-0EC5FFF0BAC6}" ShortID="442985332">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Birds_02" ID="{8CDDE67C-EF16-4839-9EE8-0390905C232C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.043840232389252"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0637676107480029"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Birds_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="744892199"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Birds_02" ID="{8CDDE67C-EF16-4839-9EE8-0390905C232C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Birds_03" ID="{72B95046-3F09-43FE-BC0B-E83EC762131E}" ShortID="611527183">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Birds_03" ID="{594D7792-C743-4A9C-B82A-E870B1975C61}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.17657630953616"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.295213517505768"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.07753064188638"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Birds_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="570082536"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Birds_03" ID="{594D7792-C743-4A9C-B82A-E870B1975C61}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Birds_04" ID="{44DF7047-BEFB-4939-90D9-BF7A7F30A7CD}" ShortID="319831043">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Birds_04" ID="{59F791D1-7599-49E1-AA3C-8E861D3CA560}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0233843660921159"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0473125546514902"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Birds_04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="891806187"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Birds_04" ID="{59F791D1-7599-49E1-AA3C-8E861D3CA560}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Silence SFX" ID="{EDE42068-ED67-46A0-86C4-810172263EAD}" ShortID="339755065">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<SourcePlugin Name="Silence" ID="{E0CD8061-159D-4AFC-A1F7-B0BFE44EA9E4}" ShortID="947561505" PluginName="Wwise Silence" CompanyID="0" PluginID="101">
+											<Language>SFX</Language>
+										</SourcePlugin>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Silence" ID="{E0CD8061-159D-4AFC-A1F7-B0BFE44EA9E4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Precipitacion" ID="{596B29D6-96A5-406B-AEE6-D22835F9E03C}"/>
+									</StateGroupInfo>
+									<StateGroupInfo>
+										<StateGroupRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
+										<CustomState Name="" ID="{538D54B9-01F9-496F-8316-DF83B0ED9640}" ShortID="111471742"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+										<CustomState Name="" ID="{14A26C5A-E319-46B1-82D3-5B1AE978CDC2}" ShortID="274318803">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-96"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+										<CustomState Name="" ID="{5575C367-2783-4D7A-BF27-2D13EE894B43}" ShortID="181008027"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+										<CustomState Name="" ID="{F71BC174-9C8C-4826-92E7-CA3B1C855F4E}" ShortID="287032454"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+										<CustomState Name="" ID="{B7941184-A06D-4F85-ABC1-B63642905724}" ShortID="918512992"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+										<CustomState Name="" ID="{9F92BF20-A37E-4A0F-966D-03129B65ED4F}" ShortID="613892923">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-96"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+										<CustomState Name="" ID="{825E550C-9168-4A8D-A25F-CFD7D5413145}" ShortID="964734424">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-92"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+										<CustomState Name="" ID="{96449B5C-00B9-45C0-BE17-0A98B7A4CEB0}" ShortID="838181104">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-96"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="AMB_Dog" ID="{4C654C1A-98EF-4A13-9B9F-C2C977A01026}" ShortID="141651518">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>15</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="25">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{BC918CEB-FBB7-40B6-8EB3-ED6B3C99FE2A}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="45"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Dog_01" ID="{8496B056-860E-49CD-A33A-7D14CECCB737}" ShortID="1012801734">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Dog_01" ID="{81C8314B-1E08-4385-846D-77701B39FB9C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0546351874082967"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.140685607576364"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.376299853274643"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Dog_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="696984637"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Dog_01" ID="{81C8314B-1E08-4385-846D-77701B39FB9C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Dog_02" ID="{9A1EB043-65F2-4E47-B091-40D8ABD6335E}" ShortID="44994718">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Dog_02" ID="{AC5B2A23-316B-459A-B8D7-FE7F032EEF9D}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0432133347166027"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.392848497423661"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.71085520628004"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Dog_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="229534290"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Dog_02" ID="{AC5B2A23-316B-459A-B8D7-FE7F032EEF9D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Dog_03" ID="{4A6360DA-5AEE-4B5B-87A7-D3DF0CDE3356}" ShortID="768377638">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Dog_03" ID="{34421FD0-00C0-47DC-80F9-96375689BA19}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0622952884857648"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.271607457797934"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.884593096497859"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Dog_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="920365933"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Dog_03" ID="{34421FD0-00C0-47DC-80F9-96375689BA19}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Dog_04" ID="{7DFFCA9D-374F-4299-9A23-88A602FA9A28}" ShortID="56388580">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Dog_04" ID="{4341EDE3-06AC-436B-BAF2-56ABB635716C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.053003720006521"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.168397235437385"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0392006679214895"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.480346212559098"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Dog_04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="714336991"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Dog_04" ID="{4341EDE3-06AC-436B-BAF2-56ABB635716C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+										<CustomState Name="" ID="{DE7DA38B-B302-4702-B478-EE3FBD025E7E}" ShortID="527071487"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+										<CustomState Name="" ID="{0C59AE47-171B-45BB-AA35-9B569B1B264E}" ShortID="946323863"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+										<CustomState Name="" ID="{08C3870B-F141-4A78-AE8C-C348AE12909B}" ShortID="568957617"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+										<CustomState Name="" ID="{81FAC1E8-8E88-4FA5-98AE-A169B363922F}" ShortID="645921018">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-6"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+										<CustomState Name="" ID="{5B062CBD-44C4-4B62-B14A-1AD990403034}" ShortID="569518336"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="AMB_Laugh" ID="{ACED1EA8-CDF7-479C-B3F6-116B0DE7D47A}" ShortID="388823718">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>40</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="40">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{A478020E-8021-4B92-9A5C-BCD208D9EDC5}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="50"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Laugh_01" ID="{852ABB7C-AA23-4ECF-B9F7-DD42DE953B75}" ShortID="312020809">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Laugh_01" ID="{026894BF-FCE0-4C5A-9E09-FE3478E77543}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0960784313725489"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.103267973856209"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.40718954248366"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Laugh_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="25985596"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Laugh_01" ID="{026894BF-FCE0-4C5A-9E09-FE3478E77543}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Laugh_02" ID="{91ED33DC-C7D8-4777-A4B1-333FE17C27D7}" ShortID="394887952">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Laugh_02" ID="{68D01085-443D-460B-B4FA-5187B9565407}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.191314020515614"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.246633737291213"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.179789079520697"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Laugh_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="461092307"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Laugh_02" ID="{68D01085-443D-460B-B4FA-5187B9565407}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Laugh_03" ID="{4389234F-BB72-452B-95D8-8AE55C5BCBD8}" ShortID="148960752">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Laugh_03" ID="{3CB19BB8-8772-4EE7-8BFE-3DB3D90A0760}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.0746175013215162"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.374579856634012"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Laugh_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="600869474"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Laugh_03" ID="{3CB19BB8-8772-4EE7-8BFE-3DB3D90A0760}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+										<CustomState Name="" ID="{B9D0E7B4-C905-41BA-998D-5E421A3DD0CF}" ShortID="66520484"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+										<CustomState Name="" ID="{EE9B711C-D44D-4BCC-AEC2-E76EB88D0310}" ShortID="267577759"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+										<CustomState Name="" ID="{FFC22F9C-3722-4596-B774-671A9F11218D}" ShortID="724173997"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+										<CustomState Name="" ID="{AA3E8AD8-6AF1-47A7-93FD-D86BBE8A020E}" ShortID="187469537">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-96"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+										<CustomState Name="" ID="{D9029295-47E1-4984-9DF3-18EF8A700DE0}" ShortID="319196762"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="AMB_Car" ID="{311FE462-24C0-44A5-96BE-8E01C54038E9}" ShortID="280404532">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="20">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{707BF275-164F-4CEB-A747-0D345D4C993B}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="30"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="AMB_Car_01" ID="{AAB23EC5-B66A-40D3-8865-7FF7830FF641}" ShortID="259990507">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Car_01" ID="{E0EEBE41-75E1-4AD9-95ED-6E29188414E1}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.666666666666666"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.03921568627451"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.647058823529412"/>
+												<Property Name="TrimEnd" Type="Real64" Value="17"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Car_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="822339559"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Car_01" ID="{E0EEBE41-75E1-4AD9-95ED-6E29188414E1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Car_02" ID="{FA18D9F3-2B29-430F-90CB-6753F0CD766D}" ShortID="234571554">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>10</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>13</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Car_02" ID="{8BD2B83C-54C1-41C5-B7E8-C53D72BAE1BE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.486013071895424"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.405010893246188"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Car_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="21439435"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Car_02" ID="{8BD2B83C-54C1-41C5-B7E8-C53D72BAE1BE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Car_03" ID="{54937A69-F763-4A9C-8598-4C2D3393B8FB}" ShortID="546939737">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Car_03" ID="{DE200E34-4663-4817-BC24-5A93E747C327}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="1.22064342774147"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.90906318082789"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Car_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="936530014"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Car_03" ID="{DE200E34-4663-4817-BC24-5A93E747C327}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="AMB_Car_04" ID="{F71DD015-7401-4819-95C8-AF6C8712B852}" ShortID="910091650">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>34</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMB_Car_04" ID="{3F94B911-67F2-443E-9479-C4DB87E3CADF}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.441808871696827"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.06487266511543"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>AMB_Car_04.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="736717968"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMB_Car_04" ID="{3F94B911-67F2-443E-9479-C4DB87E3CADF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
+										<CustomState Name="" ID="{52054976-6C0E-47AA-BD19-724E2795DF01}" ShortID="693834549">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-12"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+										<CustomState Name="" ID="{699F1F5F-D66E-43EA-84D0-1E840B553F91}" ShortID="30903444">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-12"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
+										<CustomState Name="" ID="{EBC76945-F1C1-4348-85B9-1F671D2C4F26}" ShortID="649908220"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+										<CustomState Name="" ID="{EDEA9D84-7219-480A-8F12-ED3CA4DA2BFB}" ShortID="257911476"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}"/>
+										<CustomState Name="" ID="{68B23057-34C7-4413-BFBB-D58BEBECE235}" ShortID="550364190">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-12"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Exterior" ID="{F2E31AD5-F0B4-4DB3-865E-818649641B50}" ShortID="876087039">
+					<ChildrenList>
+						<Sound Name="AMB_City_Glass_Loop" ID="{2F33CEDC-7E65-4FAE-8F75-3561879E65A8}" ShortID="224295486">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>38</Value>
+									</ValueList>
+								</Property>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>26</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="AMB_City_Glass_Loop" ID="{028AA7C6-AA4B-4735-A8A0-D6A3511B5E00}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="4692.237"/>
+										<Property Name="LoopBegin" Type="Real64" Value="3.30194423448392"/>
+										<Property Name="LoopEnd" Type="Real64" Value="30.8440437903556"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.893467263448587"/>
+										<Property Name="TrimEnd" Type="Real64" Value="33.252520761391"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>AMB_City_Glass_Loop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="848075312"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Precipitacion" ID="{596B29D6-96A5-406B-AEE6-D22835F9E03C}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
+										<CustomState Name="" ID="{A710CB42-CA79-4CF6-9C3F-5E92C7A94F74}" ShortID="523976278"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+										<CustomState Name="" ID="{03BD3518-9369-4E18-975B-276F0318CDE8}" ShortID="128565176"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+										<CustomState Name="" ID="{C0754CDB-878B-4564-9A43-CAB74E0DEFE4}" ShortID="582380598">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-4"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+							<ActiveSourceList>
+								<ActiveSource Name="AMB_City_Glass_Loop" ID="{028AA7C6-AA4B-4735-A8A0-D6A3511B5E00}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
