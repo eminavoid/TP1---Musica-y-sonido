@@ -520,6 +520,13 @@
 						<Folder Name="Other" ID="{B2823EEA-6534-4236-8ED4-6D9827D1BBE2}" ShortID="366635258">
 							<ChildrenList>
 								<Sound Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" ShortID="522240458">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>2</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1150,6 +1157,13 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 						<SwitchContainer Name="Switch Breath" ID="{430443E9-76D4-4C12-B805-944C3A49FA44}" ShortID="239313498">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -1227,7 +1241,7 @@
 													<PropertyList>
 														<Property Name="FadeInDuration" Type="Real64" Value="0.5"/>
 														<Property Name="FadeInShape" Type="int16" Value="6"/>
-														<Property Name="FadeOutDuration" Type="Real64" Value="0.5"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.623032679738562"/>
 														<Property Name="FadeOutShape" Type="int16" Value="9"/>
 														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 														<Property Name="TrimBegin" Type="Real64" Value="0.647208333333333"/>
@@ -1768,6 +1782,7 @@
 						</SwitchContainer>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Tap Water" ID="{5B7E0EE2-C539-419D-8893-FF1EE0E97942}" ShortID="329442227"/>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>

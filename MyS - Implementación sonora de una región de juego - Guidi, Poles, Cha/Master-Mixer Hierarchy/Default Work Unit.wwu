@@ -21,7 +21,8 @@
 														<Custom>
 															<Effect Name="RoomVerb (Custom)" ID="{F8276388-1C6A-4AE0-95F0-8D1A37DF7B2A}" ShortID="430445542" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
 																<PropertyList>
-																	<Property Name="DecayTime" Type="Real32" Value="0.4"/>
+																	<Property Name="DecayTime" Type="Real32" Value="0.3"/>
+																	<Property Name="ERPattern" Type="int32" Value="25"/>
 																	<Property Name="PreDelay" Type="Real32" Value="10"/>
 																</PropertyList>
 															</Effect>
@@ -46,6 +47,7 @@
 															<Effect Name="RoomVerb (Custom)" ID="{33CAD27B-29EC-4381-8C64-6BAC18D3B222}" ShortID="113609807" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
 																<PropertyList>
 																	<Property Name="DecayTime" Type="Real32" Value="0.65"/>
+																	<Property Name="ERPattern" Type="int32" Value="22"/>
 																	<Property Name="PreDelay" Type="Real32" Value="16"/>
 																</PropertyList>
 															</Effect>
@@ -58,7 +60,30 @@
 								</ObjectList>
 							</ObjectLists>
 						</AuxBus>
-						<AuxBus Name="Aux_Reverb_Bath" ID="{79B4BF83-E851-4B2D-9EFF-01AA1414CFD7}"/>
+						<AuxBus Name="Aux_Reverb_Bath" ID="{79B4BF83-E851-4B2D-9EFF-01AA1414CFD7}">
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{9882EC04-D9FA-4593-A716-2EE5A7E68BF7}" ShortID="782253992">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{B702E234-37C7-4710-8D13-EEFFD13A65B8}" ShortID="402203899" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="DecayTime" Type="Real32" Value="0.9"/>
+																	<Property Name="ERPattern" Type="int32" Value="24"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
 					</ChildrenList>
 				</Bus>
 				<Bus Name="Bus_Body" ID="{91B7ABD5-E4B9-4918-AC36-CE3991DF15C1}">
@@ -190,7 +215,7 @@
 																<PointList>
 																	<Point>
 																		<XPos>0</XPos>
-																		<YPos>-0</YPos>
+																		<YPos>0</YPos>
 																		<Flags>5</Flags>
 																	</Point>
 																	<Point>

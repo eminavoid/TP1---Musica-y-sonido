@@ -5,6 +5,7 @@
 			<ChildrenList>
 				<MixingSession Name="Footsteps" ID="{008DDD32-0BDC-4743-A823-31B1D0CCC4B4}">
 					<ObjectList>
+						<ObjectRef Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
 						<ObjectRef Name="Footsteps - Bath - Random" ID="{920C243C-B140-40D5-B0F3-A1FE064B2A73}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
 						<ObjectRef Name="Footsteps - Carpet - Random" ID="{5C71DCC1-2A9C-44AF-9FDC-B54F78F1B4BC}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
 						<ObjectRef Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
@@ -27,13 +28,30 @@
 						<ObjectRef Name="AMB_Window_Rattle" ID="{336DE5D6-E05E-42A1-BD3E-8BA05294C57A}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
 					</ObjectList>
 				</MixingSession>
-				<MixingSession Name="Mixing Body" ID="{545729EB-F7FB-4632-848C-6EB014B93428}"/>
+				<MixingSession Name="Mixing Body" ID="{545729EB-F7FB-4632-848C-6EB014B93428}">
+					<ObjectList>
+						<ObjectRef Name="Switch Breath" ID="{430443E9-76D4-4C12-B805-944C3A49FA44}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Sequence Breath Boy" ID="{C9A92146-FF43-4DB3-9FC1-25F2DC0750B3}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Sequence Breath Girl" ID="{8323637B-5F84-4C2C-BE1B-62BD2B7EA994}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+						<ObjectRef Name="Blend Heartbeat" ID="{49BCAF0E-4912-40FA-A41A-A73A242BB21F}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+					</ObjectList>
+				</MixingSession>
 				<MixingSession Name="Mixing Device" ID="{3C84D59F-F09D-4445-A89E-E9A7D59EC7F2}">
 					<ObjectList>
 						<ObjectRef Name="Random Typing" ID="{F09479A9-2332-4B22-A194-85DEF79ED8FF}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
 						<ObjectRef Name="Sequence Cellphone" ID="{A26CBFB4-B6B8-4BFE-B7E4-739014329222}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
 						<ObjectRef Name="Cellphone Notification" ID="{98157A7E-64FD-43AE-A659-200B95A6B8DE}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
 						<ObjectRef Name="Laptop Notifiaction" ID="{B4793C0C-43CA-4157-8391-D2374F5FEC1F}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+					</ObjectList>
+				</MixingSession>
+				<MixingSession Name="SC_Demo_TP1" ID="{BA377A13-1CF5-4925-8480-09CDF47883CE}">
+					<ObjectList>
+						<ObjectRef Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+					</ObjectList>
+				</MixingSession>
+				<MixingSession Name="Misc" ID="{361F8AB8-7F63-4508-B8A7-123A6D2B6EB5}">
+					<ObjectList>
+						<ObjectRef Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
 					</ObjectList>
 				</MixingSession>
 			</ChildrenList>

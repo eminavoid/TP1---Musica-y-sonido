@@ -362,6 +362,16 @@
 				</Event>
 				<Event Name="Play_Sink_Water" ID="{055E5EC6-E8DF-4C8A-8E2C-C55D388D37A1}">
 					<ChildrenList>
+						<Action Name="" ID="{CF10061B-249E-4B96-836F-56F68812E943}" ShortID="993373818">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="23"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Open" ID="{4AA2C642-113C-4124-9E9A-83E95FB7D272}" WorkUnitID="{AAE0145F-7997-4455-9010-DC372F989B3D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 						<Action Name="" ID="{E703472F-C147-4649-B833-8C9521C52B5E}" ShortID="174197549">
 							<ReferenceList>
 								<Reference Name="Target">
@@ -373,10 +383,29 @@
 				</Event>
 				<Event Name="Stop_Sink_Water" ID="{DE1DDAC2-8965-4923-BB03-27359F76FD8B}">
 					<ChildrenList>
-						<Action Name="" ID="{27F4CB3B-7D15-4971-B729-B2D2D10957BD}" ShortID="245067652">
+						<Action Name="" ID="{124B7815-7F11-4AE4-9172-E5EBEE0303B0}" ShortID="521228522">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="5"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
 							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Switch Tap Water" ID="{F04F72E5-CBE1-4695-9958-F5F50D04D704}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{6005E058-74EB-40B0-A867-EB4F32204549}" ShortID="324861110">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="23"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}" WorkUnitID="{AAE0145F-7997-4455-9010-DC372F989B3D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{25E42307-4851-4C32-B82D-578F164C53DD}" ShortID="1028450135">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Switch Tap Water" ID="{F04F72E5-CBE1-4695-9958-F5F50D04D704}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
