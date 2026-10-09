@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}" SchemaVersion="119">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}"/>
+				<Event Name="Stop_Amb_Departamento" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}"/>
+				<Event Name="Play_Footstep" ID="{DA339D44-C019-4980-BFA2-C4D52CCE7A57}">
+					<ChildrenList>
+						<Action Name="" ID="{064BED5A-1C01-490B-BD09-28588C0A5231}" ShortID="189827958">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Body_Heartbeat" ID="{4B1F593C-7106-4BEF-A2B1-3432BB05471C}"/>
+				<Event Name="Stop_Body_Heartbeat" ID="{70FEA674-AC86-42F9-80D6-19BD1E743F43}"/>
+				<Event Name="Play_Test_Clap" ID="{047A06A2-E2FE-493D-B706-CEC64412C0E5}"/>
+				<Event Name="Play_Phone_Buzz" ID="{DB4BD153-75EF-44AA-9664-A4F5A7791610}"/>
+				<Event Name="Stop_Phone_Buzz" ID="{87E0C151-C69A-4F5C-AFFE-B98C05066E7C}"/>
+				<Event Name="Play_Phone_Typing" ID="{86AD938B-0E24-4F13-91AA-BCEC50CBBB37}"/>
+				<Event Name="Stop_Phone_Typing" ID="{FB00EF75-13FC-463E-AC72-2B8B87628221}"/>
+				<Event Name="Play_Phone_Notify" ID="{60BC3B75-F885-4084-A8E5-85CEFF26FA89}"/>
+				<Event Name="Play_Door_Knock" ID="{899CCE8E-EFE4-4947-9AB4-F28D8CEFDA84}"/>
+				<Event Name="Play_Bed_Sheets" ID="{19E76805-C90C-4293-933E-EEFBBEB61CC0}"/>
+				<Event Name="Stop_Door_Knock" ID="{C12D00A2-3D7C-4BFD-A642-80906F17AD82}"/>
+				<Event Name="Play_Laptop_Notify" ID="{76E11DB3-B237-4457-9D6F-8BFBD596CB54}"/>
+				<Event Name="Play_Sink_Water" ID="{055E5EC6-E8DF-4C8A-8E2C-C55D388D37A1}"/>
+				<Event Name="Stop_Sink_Water" ID="{DE1DDAC2-8965-4923-BB03-27359F76FD8B}"/>
+				<Event Name="Play_Body_Breath" ID="{6F13DDFE-3116-4577-9F0C-FF148E2E6D37}"/>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>
