@@ -17,6 +17,15 @@
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="Surface" ID="{99DC3623-9802-4FBA-B5BF-9453D237612B}" WorkUnitID="{AAE0145F-7997-4455-9010-DC372F989B3D}"/>
 						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Aux_Reverb_Dormitorio" ID="{1C5E7980-A165-441C-A444-EBC98094E9B5}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+						</Reference>
+						<Reference Name="UserAuxSend1">
+							<ObjectRef Name="Aux_Reverb_Estar" ID="{2729E8CA-725B-4992-9872-3B05369557EC}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+						</Reference>
+						<Reference Name="UserAuxSend2">
+							<ObjectRef Name="Aux_Reverb_Bath" ID="{79B4BF83-E851-4B2D-9EFF-01AA1414CFD7}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+						</Reference>
 					</ReferenceList>
 					<ChildrenList>
 						<RandomSequenceContainer Name="Footsteps - Kitchen - Random" ID="{BA8826FB-59E9-48A8-BFB9-3FF667F4C49C}" ShortID="189504333">
@@ -1316,6 +1325,96 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 					</ChildrenList>
+					<StateInfo>
+						<StatePropertyList>
+							<Property Name="UserAuxSendVolume0"/>
+							<Property Name="UserAuxSendVolume1"/>
+							<Property Name="UserAuxSendVolume2"/>
+						</StatePropertyList>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="Recinto" ID="{E7C77DEF-6E74-4876-A241-106322F2F099}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
+								<CustomState Name="" ID="{2E47CF06-3821-4815-AF2F-658C7168B40D}" ShortID="941626167">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+										<Property Name="UserAuxSendVolume1" Type="Real64" Value="-8"/>
+										<Property Name="UserAuxSendVolume2" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Dormitorio" ID="{53C2E841-6BDF-4292-80EC-B5FD0E76C758}"/>
+								<CustomState Name="" ID="{C0BA6A81-543A-4ED7-A054-D3BF54FC79E2}" ShortID="74261606">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-12"/>
+										<Property Name="UserAuxSendVolume1" Type="Real64" Value="-108"/>
+										<Property Name="UserAuxSendVolume2" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+								<CustomState Name="" ID="{CB965FB7-1B4C-4DC6-82BB-09D985BDF9A6}" ShortID="642069241">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+										<Property Name="UserAuxSendVolume1" Type="Real64" Value="-108"/>
+										<Property Name="UserAuxSendVolume2" Type="Real64" Value="-2"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+								<CustomState Name="" ID="{4BF1DFC0-32BD-407A-B56E-B2A36134C7F1}" ShortID="509491676"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{51D383EE-B4C4-44A1-9CCD-61C6A7151E5F}" ShortID="778228258">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="RoomVerb (Custom)" ID="{392F5BB4-4665-4D0B-9906-F411E8EF31DD}" ShortID="615475975" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<PropertyList>
+															<Property Name="DecayTime" Type="Real32" Value="1.25"/>
+															<Property Name="PreDelay" Type="Real32" Value="7"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
+													<CustomState Name="" ID="{BB123A67-59FA-42F2-AE75-2CF1A669E5A7}" ShortID="540263796"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Dormitorio" ID="{53C2E841-6BDF-4292-80EC-B5FD0E76C758}"/>
+													<CustomState Name="" ID="{00FEAD31-1DB9-4245-8A8E-2D06C1ABA03C}" ShortID="120637470"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+													<CustomState Name="" ID="{C33C5B76-E6B3-456A-8352-4B4F12C5C7FA}" ShortID="855780811"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+													<CustomState Name="" ID="{A403F2BE-427C-45F1-A5DE-18D6EBD9B854}" ShortID="910461958"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 					<GroupingInfo>
 						<GroupingBehaviorList>
 							<GroupingBehavior>

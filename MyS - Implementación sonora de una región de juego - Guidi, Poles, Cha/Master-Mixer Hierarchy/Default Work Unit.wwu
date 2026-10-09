@@ -10,8 +10,54 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AuxBus Name="Aux_Reverb_Dormitorio" ID="{1C5E7980-A165-441C-A444-EBC98094E9B5}"/>
-						<AuxBus Name="Aux_Reverb_Estar" ID="{2729E8CA-725B-4992-9872-3B05369557EC}"/>
+						<AuxBus Name="Aux_Reverb_Dormitorio" ID="{1C5E7980-A165-441C-A444-EBC98094E9B5}">
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{5C77335D-E015-4414-A518-655829C906E3}" ShortID="483164804">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{F8276388-1C6A-4AE0-95F0-8D1A37DF7B2A}" ShortID="430445542" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="DecayTime" Type="Real32" Value="0.4"/>
+																	<Property Name="PreDelay" Type="Real32" Value="10"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="Aux_Reverb_Estar" ID="{2729E8CA-725B-4992-9872-3B05369557EC}">
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{F824D000-EB20-4523-BFBA-E5AED295655E}" ShortID="752132967">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{33CAD27B-29EC-4381-8C64-6BAC18D3B222}" ShortID="113609807" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="DecayTime" Type="Real32" Value="0.65"/>
+																	<Property Name="PreDelay" Type="Real32" Value="16"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
 						<AuxBus Name="Aux_Reverb_Bath" ID="{79B4BF83-E851-4B2D-9EFF-01AA1414CFD7}"/>
 					</ChildrenList>
 				</Bus>
@@ -35,6 +81,31 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<StateInfo>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="Recinto" ID="{E7C77DEF-6E74-4876-A241-106322F2F099}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
+								<CustomState Name="" ID="{9D9D84DF-8F20-428B-B90A-0975F74FF1AD}" ShortID="95655903"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Dormitorio" ID="{53C2E841-6BDF-4292-80EC-B5FD0E76C758}"/>
+								<CustomState Name="" ID="{9AA72B4E-1B98-403B-8BF8-71E4DB8DE4E7}" ShortID="462155219"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+								<CustomState Name="" ID="{7F6864CB-A52C-45F9-94C2-8915927BB449}" ShortID="1059685776"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+								<CustomState Name="" ID="{E5F20365-99F9-4DCC-81FF-7CE9E979D88A}" ShortID="498566848"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
 				</Bus>
 				<Bus Name="Bus_Narrative" ID="{F98397A5-6585-4F2F-A440-2ECB6DDA295E}">
 					<ReferenceList>
