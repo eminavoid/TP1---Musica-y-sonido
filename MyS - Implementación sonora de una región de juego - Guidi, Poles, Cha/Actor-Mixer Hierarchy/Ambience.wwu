@@ -8,6 +8,11 @@
 						<Sound Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" ShortID="660146648">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -19,6 +24,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="AMB_Rain_Glass_Loop" ID="{351E3DD8-E870-43E2-A04C-FD46E3B638DC}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="10440.18"/>
+										<Property Name="LoopBegin" Type="Real64" Value="4.52743586323418"/>
+										<Property Name="LoopEnd" Type="Real64" Value="63.0754132764216"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="67.9115379485126"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>AMB_Rain_Glass_Loop.wav</AudioFile>
 									<MediaIDList>
@@ -93,6 +105,11 @@
 						<Sound Name="AMB_Wind_Window_Loop" ID="{7ECFFF4C-3412-4CFC-BB47-A1CE8879EF4B}" ShortID="996583928">
 							<PropertyList>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>12</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -104,6 +121,14 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="AMB_Wind_Window_Loop" ID="{859482BC-8890-44EA-89AF-07F65806430F}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="6458.947"/>
+										<Property Name="LoopBegin" Type="Real64" Value="5.68148148148148"/>
+										<Property Name="LoopEnd" Type="Real64" Value="55.4111546840959"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.47311546840959"/>
+										<Property Name="TrimEnd" Type="Real64" Value="58.2853159041394"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>AMB_Wind_Window_Loop.wav</AudioFile>
 									<MediaIDList>
@@ -1296,7 +1321,27 @@
 					<ChildrenList>
 						<Sound Name="AMB_City_Glass_Loop" ID="{2F33CEDC-7E65-4FAE-8F75-3561879E65A8}" ShortID="224295486">
 							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>38</Value>
+									</ValueList>
+								</Property>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>26</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1308,6 +1353,14 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="AMB_City_Glass_Loop" ID="{028AA7C6-AA4B-4735-A8A0-D6A3511B5E00}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="4692.237"/>
+										<Property Name="LoopBegin" Type="Real64" Value="3.30194423448392"/>
+										<Property Name="LoopEnd" Type="Real64" Value="30.8440437903556"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.893467263448587"/>
+										<Property Name="TrimEnd" Type="Real64" Value="33.252520761391"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>AMB_City_Glass_Loop.wav</AudioFile>
 									<MediaIDList>

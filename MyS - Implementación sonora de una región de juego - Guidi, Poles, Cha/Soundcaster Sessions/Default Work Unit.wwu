@@ -41,8 +41,8 @@
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
-						<CurrentStateRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+						<CurrentStateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
+						<CurrentStateRef Name="None" ID="{A65A0C23-F8EE-4CDC-98E6-A2ED06D632F5}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
 						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
