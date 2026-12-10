@@ -73,7 +73,7 @@
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}"/>
-							<Value>6.49484536082474</Value>
+							<Value>100</Value>
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>

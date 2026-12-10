@@ -490,6 +490,82 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Stop_All_Except_Music" ID="{69AA0FDC-E249-4A41-8F0F-7A86751BBD1D}">
+					<ChildrenList>
+						<Action Name="Stop_UI" ID="{914C043F-7C46-4CFF-B60F-019EBB40F9CB}" ShortID="784977224">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_UI" ID="{A964B0E5-302D-4525-B37E-91C0B7FE8866}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Stop_Footsteps" ID="{B696596B-A167-454A-BA3B-639A0F0247EE}" ShortID="91090102">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_Footsteps" ID="{37B4D9C6-FD79-4C36-A950-3BDC890F1DD2}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Stop_Foley" ID="{D46A86F9-19D6-40D0-B14B-9574920AF0BE}" ShortID="299624381">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_Foley" ID="{0438D8B3-269A-424C-A82F-22B0F4D1A639}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Stop_Narrative" ID="{F08CA72D-14F4-40D3-AC5D-BE8A92F7CBB3}" ShortID="262036542">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_Narrative" ID="{F98397A5-6585-4F2F-A440-2ECB6DDA295E}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Stop_Ambience" ID="{8B5B3A9D-44FD-46A5-AD19-D560250E77A4}" ShortID="219026711">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_Ambience" ID="{874C49F4-AF02-478C-A814-04CA5AD0ABC8}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Stop_Body" ID="{BF5946AF-D5AA-4694-9BDD-A1FE379138BB}" ShortID="799008850">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bus_Body" ID="{91B7ABD5-E4B9-4918-AC36-CE3991DF15C1}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

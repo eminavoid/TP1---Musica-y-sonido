@@ -315,7 +315,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{7380324C-2221-463D-3FFB-0B42996348E4}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{F19763B7-C6A6-85A0-D529-18F4E8AB6325}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -515,10 +515,6 @@
 					<ShortName>AMB_Birds_01.wav</ShortName>
 					<CachePath>SFX/AMB_Birds_01_DE5FC661.wem</CachePath>
 				</File>
-				<File Id="624641796" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sheets.wav</ShortName>
-					<CachePath>SFX/Sheets_DC184949.wem</CachePath>
-				</File>
 				<File Id="625618046" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps wooden floor.wav</ShortName>
 					<CachePath>SFX/footsteps wooden floor_B9E3425A.wem</CachePath>
@@ -554,6 +550,10 @@
 				<File Id="716756076" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Window_Rattle_01.wav</ShortName>
 					<CachePath>SFX/AMB_Window_Rattle_01_C6F526C7.wem</CachePath>
+				</File>
+				<File Id="718923194" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Meditation No.1.wav</ShortName>
+					<CachePath>SFX/Meditation No.1_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="736717968" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Car_04.wav</ShortName>
@@ -594,6 +594,10 @@
 				<File Id="834437201" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>dragon-studio-open-door-stock-sfx-454246.wav</ShortName>
 					<CachePath>SFX/dragon-studio-open-door-stock-sfx-454246_608C7AFE.wem</CachePath>
+				</File>
+				<File Id="845358998" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sheets.wav</ShortName>
+					<CachePath>SFX/Sheets_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="848075312" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_City_Glass_Loop.wav</ShortName>
@@ -739,11 +743,6 @@
 						<MediaRef Id="463230355"/>
 						<MediaRef Id="506702057"/>
 						<MediaRef Id="716756076"/>
-					</MediaRefs>
-				</Event>
-				<Event Id="3291239666" Name="Play_Bed_Sheets">
-					<MediaRefs>
-						<MediaRef Id="624641796"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="3744597475" Name="Play_Body_Breath">
@@ -910,6 +909,7 @@
 				<Event Id="587709175" Name="Play_SWITCH_MUSIC_interactive">
 					<MediaRefs>
 						<MediaRef Id="522546279"/>
+						<MediaRef Id="845358998"/>
 					</MediaRefs>
 					<SwitchContainers>
 						<SwitchContainer>
@@ -936,9 +936,22 @@
 								<MediaRef Id="937570950"/>
 							</MediaRefs>
 						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="1377382797"/>
+							<MediaRefs>
+								<MediaRef Id="718923194"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="3944636910"/>
+							<MediaRefs>
+								<MediaRef Id="937570950"/>
+							</MediaRefs>
+						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
 				<Event Id="2507273887" Name="Play_Test_Clap"/>
+				<Event Id="829311319" Name="Stop_All_Except_Music"/>
 				<Event Id="1206997353" Name="Stop_Amb_Exterior"/>
 				<Event Id="3698312916" Name="Stop_Amb_Fridge"/>
 				<Event Id="795754910" Name="Stop_Amb_RoomTone"/>
@@ -1013,5 +1026,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{7A629697-41E6-32D6-1F50-65DB2BBF0553}</FileHash>
+	<FileHash>{7DA8116A-FE05-D5BA-24A8-D34193090687}</FileHash>
 </SoundBanksInfo>

@@ -5,6 +5,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	663332601	Stop_Sink_Water			\Default Work Unit\Stop_Sink_Water	
 	672648891	Play_Sink_Water			\Default Work Unit\Play_Sink_Water	
 	795754910	Stop_Amb_RoomTone			\Default Work Unit\Stop_Amb_RoomTone	
+	829311319	Stop_All_Except_Music			\Default Work Unit\Stop_All_Except_Music	
 	851797159	Play_Body_Heartbeat			\Default Work Unit\Play_Body_Heartbeat	
 	1150085353	Stop_Amb_Vecino			\Default Work Unit\Stop_Amb_Vecino	
 	1164288069	Stop_Door_Knock			\Default Work Unit\Stop_Door_Knock	
@@ -22,7 +23,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	3182419230	Stop_Phone_Typing			\Default Work Unit\Stop_Phone_Typing	
 	3226304444	Play_Amb_RoomTone			\Default Work Unit\Play_Amb_RoomTone	
 	3273257225	Stop_SWITCH_MUSIC_interactive			\Default Work Unit\Stop_SWITCH_MUSIC_interactive	
-	3291239666	Play_Bed_Sheets			\Default Work Unit\Play_Bed_Sheets	
 	3600981481	Play_Amb_Window			\Default Work Unit\Play_Amb_Window	
 	3682023891	Play_Amb_Vecino			\Default Work Unit\Play_Amb_Vecino	
 	3698312916	Stop_Amb_Fridge			\Default Work Unit\Stop_Amb_Fridge	
@@ -59,7 +59,9 @@ State	ID	Name	State Group			Notes
 	734784105	Mediodia	Bloque			
 	748895195	None	Bloque			
 	1375049667	Tarde	Bloque			
+	1377382797	Briefing	Bloque			
 	3308566891	Manana	Bloque			
+	3944636910	StartMenu	Bloque			
 	4176494834	Noche	Bloque			
 	546945281	Boy	Gender			
 	748895195	None	Gender			
@@ -114,7 +116,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	479687266	footsteps wooden floor - 6	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps wooden floor_00BF1E50.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Wood - Random\footsteps wooden floor - 6		50456
 	506702057	AMB_Window_Rattle_04	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Window_Rattle_01_8C4508F1.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Window_Rattle\AMB_Window_Rattle_04		431136
 	519544751	footsteps wooden floor - 1	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps wooden floor_204CADD3.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Wood - Random\footsteps wooden floor - 1		53348
-	522546279	dragon-studio-slow-cinematic-clock-ticking-357979	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-slow-cinematic-clock-ticking-357979_FBC78EF0.wem		\Interactive Music Hierarchy\INTERACTIVE MUSIC FINAL\SWITCH_MUSIC\0 TRANSICION\dragon-studio-slow-cinematic-clock-ticking-357979		1428576
+	522546279	dragon-studio-slow-cinematic-clock-ticking-357979	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-slow-cinematic-clock-ticking-357979_FBC78EF0.wem		\Interactive Music Hierarchy\INTERACTIVE MUSIC FINAL\SWITCH_MUSIC\TRANSICION 1\dragon-studio-slow-cinematic-clock-ticking-357979		1428576
 	525557055	footsteps kitchen floor - 2	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps kitchen floor_C0B99427.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Kitchen - Random\footsteps kitchen floor - 2		56624
 	533152625	Breath_out_Girl	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Brething Girl_55F5D5D1.wem		\Actor-Mixer Hierarchy\cha\Containers\Switch Breath\Sequence Breath Girl\Breath_out_Girl		109420
 	547344436	Vibrating Phone_01	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Vibrating Phone_773F8670.wem		\Actor-Mixer Hierarchy\cha\Containers\Sequence Cellphone\Random Cellphone\Vibrating Phone_01		144734
@@ -128,7 +130,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	620431750	footsteps wooden floor - 4	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps wooden floor_F4FC553F.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Wood - Random\footsteps wooden floor - 4		40760
 	621475381	Breath_in_Girl	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Brething Girl_302CDB61.wem		\Actor-Mixer Hierarchy\cha\Containers\Switch Breath\Sequence Breath Girl\Breath_in_Girl		120364
 	621769515	AMB_Birds_01	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Birds_01_DE5FC661.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Birds\AMB_Birds_01		343556
-	624641796	Sheets	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Sheets_DC184949.wem		\Actor-Mixer Hierarchy\cha\Assets\Other\Sheets		293720
 	625618046	footsteps wooden floor - 5	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps wooden floor_B9E3425A.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Wood - Random\footsteps wooden floor - 5		44432
 	658313018	AMB_Rain_Glass_Loop	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Rain_Glass_Loop_865D6775.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Rain_Glass_Loop		11979740
 	671772157	open2	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-opening-door-450444_F09E4CAB.wem		\Actor-Mixer Hierarchy\FINAL\Sequence_Door\Random_Open\open2		313440
@@ -138,6 +139,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	696984637	AMB_Dog_01	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Dog_01_B2FF6D7C.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Neighbour\AMB_Dog\AMB_Dog_01		66476
 	714336991	AMB_Dog_04	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Dog_04_3A8711FF.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Neighbour\AMB_Dog\AMB_Dog_04		39004
 	716756076	AMB_Window_Rattle_03	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Window_Rattle_01_C6F526C7.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Window_Rattle\AMB_Window_Rattle_03		452688
+	718923194	Meditation No_1	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Meditation No.1_FBC78EF0.wem		\Interactive Music Hierarchy\INTERACTIVE MUSIC FINAL\SWITCH_MUSIC\IM_BRIEFING\Meditation No_1\Meditation No_1		198836320
 	736717968	AMB_Car_04	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Car_04_B71381A9.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Car\AMB_Car_04		917332
 	744892199	AMB_Birds_02	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Birds_02_AD2D4EFE.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Birds\AMB_Birds_02		87904
 	757043547	close2	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-door-slam-478362_9361AAF6.wem		\Actor-Mixer Hierarchy\FINAL\Sequence_Door\Random_Close\close2		258712
@@ -148,6 +150,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	822339559	AMB_Car_01	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Car_01_9237504E.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Car\AMB_Car_01		2884756
 	827509669	footsteps kitchen floor - 3	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\footsteps kitchen floor_A492B5C0.wem		\Actor-Mixer Hierarchy\emi\FootSteps Switch\Footsteps - Kitchen - Random\footsteps kitchen floor - 3		54468
 	834437201	open1	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-open-door-stock-sfx-454246_608C7AFE.wem		\Actor-Mixer Hierarchy\FINAL\Sequence_Door\Random_Open\open1		483936
+	845358998	Sheets	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\Sheets_FBC78EF0.wem		\Interactive Music Hierarchy\INTERACTIVE MUSIC FINAL\SWITCH_MUSIC\TRANSICION 2\Sheets		585312
 	848075312	AMB_City_Glass_Loop	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_City_Glass_Loop_0150258B.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_City_Glass_Loop		5708280
 	867119326	open4	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\dragon-studio-open-and-close-door-405453_75B6CB14.wem		\Actor-Mixer Hierarchy\FINAL\Sequence_Door\Random_Open\open4		138936
 	891806187	AMB_Birds_04	E:\.Proyects\Musica\TP1 - Musica y sonido\MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha\.cache\Windows\SFX\AMB_Birds_04_3B7C4822.wem		\Actor-Mixer Hierarchy\Poles\Ambience\Exterior\AMB_Birds\AMB_Birds_04		88160

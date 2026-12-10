@@ -7,7 +7,7 @@
 					<PropertyList>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-7</Value>
+								<Value>-9</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -239,7 +239,8 @@
 												<DestinationFadeIn>
 													<MusicFade Name="Destination Fade-in" ID="{C1039B33-9B49-4CC2-A130-FE3B9A2C9904}">
 														<PropertyList>
-															<Property Name="FadeTime" Type="Real64" Value="5"/>
+															<Property Name="FadeCurve" Type="int16" Value="7"/>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
 														</PropertyList>
 													</MusicFade>
 												</DestinationFadeIn>
