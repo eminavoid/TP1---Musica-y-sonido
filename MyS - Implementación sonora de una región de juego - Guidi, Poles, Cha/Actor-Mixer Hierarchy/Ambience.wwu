@@ -7,6 +7,7 @@
 					<ChildrenList>
 						<Sound Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" ShortID="660146648">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
@@ -15,6 +16,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -105,9 +109,13 @@
 						</Sound>
 						<Sound Name="AMB_Wind_Window_Loop" ID="{7ECFFF4C-3412-4CFC-BB47-A1CE8879EF4B}" ShortID="996583928">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -187,6 +195,7 @@
 						</Sound>
 						<RandomSequenceContainer Name="AMB_Window_Rattle" ID="{336DE5D6-E05E-42A1-BD3E-8BA05294C57A}" ShortID="651680706">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
 										<Value>2</Value>
@@ -211,6 +220,9 @@
 								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -220,7 +232,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Window_Rattle_01" ID="{2513264A-782F-4823-916C-A66EA3688932}" ShortID="866663449">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -249,7 +267,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Window_Rattle_02" ID="{A2E1FA4A-1199-4160-9C2C-6D5091C1F4AE}" ShortID="1051957622">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -278,7 +302,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Window_Rattle_03" ID="{284197A0-EFFD-4660-8793-6E7ED5D2C1C4}" ShortID="116253409">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -307,7 +337,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Window_Rattle_04" ID="{6F91E5AC-8785-4B19-B966-F86DC05ABDCB}" ShortID="457431754">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -392,6 +428,7 @@
 					<ChildrenList>
 						<Sound Name="AMB_FridgeHum_Loop" ID="{2363842C-1FB4-4128-806F-6EC41F49DF9C}" ShortID="418206801">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
@@ -400,6 +437,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -463,6 +503,7 @@
 					<ChildrenList>
 						<RandomSequenceContainer Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" ShortID="343064163">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
 										<Value>9</Value>
@@ -492,6 +533,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -502,6 +546,7 @@
 							<ChildrenList>
 								<Sound Name="AMB_Pipe_01" ID="{A0C64277-513F-4457-864F-4065EBECD52A}" ShortID="18409152">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -509,6 +554,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -537,6 +585,7 @@
 								</Sound>
 								<Sound Name="AMB_Pipe_02" ID="{B26F8CE8-6C08-46F5-AF39-12741CA5740B}" ShortID="1024267535">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -606,6 +655,7 @@
 								</Sound>
 								<Sound Name="AMB_Pipe_04" ID="{98C3D5CB-5E40-48D4-ACD7-7E53C4136B6B}" ShortID="448736478">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -613,6 +663,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -643,6 +696,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_TV" ID="{5CA0699C-2AA0-458C-BD8B-35A5DD9BFDD0}" ShortID="828354674">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
 										<Value>22</Value>
@@ -672,6 +726,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -682,6 +739,7 @@
 							<ChildrenList>
 								<Sound Name="AMB_TV_01" ID="{A27C26ED-45FF-413A-91E9-0EC33292BCA5}" ShortID="711110378">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>85</Value>
@@ -689,6 +747,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -716,6 +777,7 @@
 								</Sound>
 								<Sound Name="AMB_TV_02" ID="{07382B22-960E-42E9-9D4D-B405C9CA4C43}" ShortID="356461999">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>80</Value>
@@ -723,6 +785,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -750,6 +815,7 @@
 								</Sound>
 								<Sound Name="AMB_TV_03" ID="{D6CB55C3-4F84-4BF1-BA91-78F9D97A45AE}" ShortID="31496759">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Highpass" Type="int16">
 											<ValueList>
 												<Value>28</Value>
@@ -757,6 +823,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -786,6 +855,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Birds" ID="{1C8B3FA8-E4C3-4221-8B3A-91088AE4D3C2}" ShortID="731843342">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
@@ -811,6 +881,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -820,7 +893,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="AMB_Birds_01" ID="{23C67BB1-5F95-4A31-BC8B-BED64607402F}" ShortID="1031856439">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -848,7 +927,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Birds_02" ID="{5E045971-4EAA-4558-AAC0-0EC5FFF0BAC6}" ShortID="442985332">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -875,7 +960,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Birds_03" ID="{72B95046-3F09-43FE-BC0B-E83EC762131E}" ShortID="611527183">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -903,7 +994,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Birds_04" ID="{44DF7047-BEFB-4939-90D9-BF7A7F30A7CD}" ShortID="319831043">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -930,7 +1027,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Silence SFX" ID="{EDE42068-ED67-46A0-86C4-810172263EAD}" ShortID="339755065">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1011,6 +1114,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Dog" ID="{4C654C1A-98EF-4A13-9B9F-C2C977A01026}" ShortID="141651518">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
 										<Value>15</Value>
@@ -1040,6 +1144,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1050,6 +1157,7 @@
 							<ChildrenList>
 								<Sound Name="AMB_Dog_01" ID="{8496B056-860E-49CD-A33A-7D14CECCB737}" ShortID="1012801734">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1057,6 +1165,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1085,6 +1196,7 @@
 								</Sound>
 								<Sound Name="AMB_Dog_02" ID="{9A1EB043-65F2-4E47-B091-40D8ABD6335E}" ShortID="44994718">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1092,6 +1204,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1120,6 +1235,7 @@
 								</Sound>
 								<Sound Name="AMB_Dog_03" ID="{4A6360DA-5AEE-4B5B-87A7-D3DF0CDE3356}" ShortID="768377638">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1127,6 +1243,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1155,6 +1274,7 @@
 								</Sound>
 								<Sound Name="AMB_Dog_04" ID="{7DFFCA9D-374F-4299-9A23-88A602FA9A28}" ShortID="56388580">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1162,6 +1282,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1226,6 +1349,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Laugh" ID="{ACED1EA8-CDF7-479C-B3F6-116B0DE7D47A}" ShortID="388823718">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
 										<Value>40</Value>
@@ -1255,6 +1379,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1265,6 +1392,7 @@
 							<ChildrenList>
 								<Sound Name="AMB_Laugh_01" ID="{852ABB7C-AA23-4ECF-B9F7-DD42DE953B75}" ShortID="312020809">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1272,6 +1400,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1300,6 +1431,7 @@
 								</Sound>
 								<Sound Name="AMB_Laugh_02" ID="{91ED33DC-C7D8-4777-A4B1-333FE17C27D7}" ShortID="394887952">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1307,6 +1439,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1335,6 +1470,7 @@
 								</Sound>
 								<Sound Name="AMB_Laugh_03" ID="{4389234F-BB72-452B-95D8-8AE55C5BCBD8}" ShortID="148960752">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1342,6 +1478,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1404,6 +1543,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="AMB_Car" ID="{311FE462-24C0-44A5-96BE-8E01C54038E9}" ShortID="280404532">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
@@ -1428,6 +1568,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1438,6 +1581,7 @@
 							<ChildrenList>
 								<Sound Name="AMB_Car_01" ID="{AAB23EC5-B66A-40D3-8865-7FF7830FF641}" ShortID="259990507">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>10</Value>
@@ -1445,6 +1589,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1474,6 +1621,7 @@
 								</Sound>
 								<Sound Name="AMB_Car_02" ID="{FA18D9F3-2B29-430F-90CB-6753F0CD766D}" ShortID="234571554">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Highpass" Type="int16">
 											<ValueList>
 												<Value>10</Value>
@@ -1486,6 +1634,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1512,7 +1663,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="AMB_Car_03" ID="{54937A69-F763-4A9C-8598-4C2D3393B8FB}" ShortID="546939737">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1540,6 +1697,7 @@
 								</Sound>
 								<Sound Name="AMB_Car_04" ID="{F71DD015-7401-4819-95C8-AF6C8712B852}" ShortID="910091650">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>34</Value>
@@ -1547,6 +1705,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1621,6 +1782,7 @@
 					<ChildrenList>
 						<Sound Name="AMB_City_Glass_Loop" ID="{2F33CEDC-7E65-4FAE-8F75-3561879E65A8}" ShortID="224295486">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Highpass" Type="int16">
 									<ValueList>
 										<Value>38</Value>
@@ -1644,6 +1806,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Apertura" ID="{3EA32D0F-6287-443B-9E43-BCE836CC5B8C}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>

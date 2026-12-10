@@ -9,6 +9,7 @@
 							<ChildrenList>
 								<Sound Name="Laptop Notifiaction" ID="{B4793C0C-43CA-4157-8391-D2374F5FEC1F}" ShortID="433576807">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>20</Value>
@@ -21,6 +22,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -82,6 +86,7 @@
 								</Sound>
 								<Sound Name="Cellphone Notification" ID="{98157A7E-64FD-43AE-A659-200B95A6B8DE}" ShortID="131683551">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>20</Value>
@@ -94,6 +99,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -521,6 +529,7 @@
 							<ChildrenList>
 								<Sound Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" ShortID="522240458">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
 												<Value>2</Value>
@@ -528,6 +537,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -811,6 +823,7 @@
 						</BlendContainer>
 						<RandomSequenceContainer Name="Sequence Cellphone" ID="{A26CBFB4-B6B8-4BFE-B7E4-739014329222}" ShortID="732152824">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="OutputBusVolume" Type="Real64">
 									<ValueList>
 										<Value>-5</Value>
@@ -823,6 +836,9 @@
 								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -833,11 +849,15 @@
 							<ChildrenList>
 								<RandomSequenceContainer Name="Random Cellphone" ID="{81BAFB1E-FAAF-4058-A6F5-13E4BF083FD3}" ShortID="313335800">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="3"/>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -847,7 +867,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="Vibrating Phone_01" ID="{B6EF4887-1939-4766-AA6F-D6531E99F958}" ShortID="807191575">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -873,7 +899,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Vibrating Phone_02" ID="{2795A86E-C71A-46FD-A2FA-40EE0BDA04E4}" ShortID="680571364">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -900,7 +932,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Vibrating Phone_03" ID="{C6E6967B-5151-47F2-80E7-F001CA54AAE8}" ShortID="579520864">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -927,7 +965,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Vibrating Phone_04" ID="{60D07F6E-F1A8-4C97-A9F0-594FB809342E}" ShortID="886167459">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -954,7 +998,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Vibrating Phone_05" ID="{36D5D386-EC59-43A6-97DE-47AA3C4FECFC}" ShortID="415048257">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -981,7 +1031,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Vibrating Phone_06" ID="{A11A2104-3FDF-423D-A9CC-3FC72CA17435}" ShortID="16976270">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -1010,7 +1066,13 @@
 									</ChildrenList>
 								</RandomSequenceContainer>
 								<Sound Name="Silence" ID="{40F829E2-3AF8-4942-8A2B-69BA219509C7}" ShortID="595397952">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1044,6 +1106,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="Random Typing" ID="{F09479A9-2332-4B22-A194-85DEF79ED8FF}" ShortID="298417913">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismLoopCount" Type="int32" Value="3"/>
@@ -1065,6 +1128,9 @@
 								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1074,7 +1140,13 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="Cellphone Typing_01" ID="{2FB2F4AD-F89D-4567-97F7-925F95C67E0E}" ShortID="770592114">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1101,7 +1173,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Cellphone Typing_02" ID="{B7556BB9-9658-4CCE-81C3-B705ACE7B1E6}" ShortID="656280142">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1128,7 +1206,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Cellphone Typing_03" ID="{FDE645BD-EB0E-4346-A6B3-460272545073}" ShortID="753903508">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1455,6 +1539,7 @@
 						</SwitchContainer>
 						<RandomSequenceContainer Name="Random Knocking" ID="{DF8A41C6-4EB5-497B-9722-0CC8872CF76E}" ShortID="440485025">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
@@ -1480,6 +1565,9 @@
 								</Property>
 							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1490,6 +1578,7 @@
 							<ChildrenList>
 								<Sound Name="Door Knock 3" ID="{3A48124F-C115-465C-A1B7-6741026873DC}" ShortID="293571683">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Pitch" Type="int32">
 											<ValueList>
 												<Value>-500</Value>
@@ -1502,6 +1591,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1530,7 +1622,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Door Knock 2" ID="{2E03C15B-6F23-4190-8231-70F5A22554A6}" ShortID="8879849">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1558,7 +1656,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Door Knock 1" ID="{3E421357-F3EF-4BDF-9573-33685B724023}" ShortID="64962116">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1587,7 +1691,13 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 						<SwitchContainer Name="Switch Tap Water" ID="{F04F72E5-CBE1-4695-9958-F5F50D04D704}" ShortID="351923298">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+							</PropertyList>
 							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
@@ -1604,6 +1714,7 @@
 							<ChildrenList>
 								<RandomSequenceContainer Name="Sequence Sink" ID="{E66705DE-F6D3-45B7-BCA5-BB0EE5E7214D}" ShortID="865056598">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="4"/>
 										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="10"/>
@@ -1611,6 +1722,9 @@
 										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
@@ -1621,6 +1735,7 @@
 									<ChildrenList>
 										<Sound Name="Opening Tap 1" ID="{E047DE31-3C27-458D-8300-E428AC4C0511}" ShortID="330228855">
 											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
 												<Property Name="Lowpass" Type="int16">
 													<ValueList>
 														<Value>40</Value>
@@ -1638,6 +1753,9 @@
 												</Property>
 											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -1666,9 +1784,13 @@
 										</Sound>
 										<Sound Name="Tap Water" ID="{C14BAE96-3F52-4C99-A24D-3F776EAC10D2}" ShortID="489336967">
 											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="1"/>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 												</Reference>
@@ -1712,6 +1834,7 @@
 								</RandomSequenceContainer>
 								<Sound Name="Opening Tap 1" ID="{9A9D39C8-1721-4715-9820-2A22354652D0}" ShortID="181898039">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>40</Value>
@@ -1729,6 +1852,9 @@
 										</Property>
 									</PropertyList>
 									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
+										</Reference>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>

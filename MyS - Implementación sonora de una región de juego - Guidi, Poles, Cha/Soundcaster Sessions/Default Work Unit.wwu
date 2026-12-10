@@ -79,7 +79,7 @@
 						<CurrentStateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="Close" ID="{028D6D1A-06E5-4F8C-A285-D96F92F77880}"/>
+						<CurrentSwitchRef Name="Open" ID="{4AA2C642-113C-4124-9E9A-83E95FB7D272}"/>
 						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>

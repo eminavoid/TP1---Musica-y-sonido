@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="MyS - Implementación sonora de una región de juego - Guidi, Poles, Cha" GUID="{73D61895-0DAF-4E7E-81C5-49FEC15C6DB3}" Generator="2023.1.19.8928"/>
+	<CacheRoot>../.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Windows" GUID="{A72AEC3C-8187-4144-8E82-4D310C797D64}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{C65D1F98-3E82-4319-BD03-3F6F36529472}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{BCE238FD-295A-F6DE-35BD-32DD7E7B1B49}</FileHash>
+</ProjectInfo>

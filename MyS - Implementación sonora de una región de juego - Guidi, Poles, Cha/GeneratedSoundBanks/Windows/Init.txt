@@ -1,0 +1,66 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	243029935	Recinto			\Default Work Unit\Recinto	
+	268491367	Precipitacion			\Default Work Unit\Precipitacion	
+	310846793	Bloque			\Default Work Unit\Bloque	
+	1776943274	Gender			\Default Work Unit\Gender	
+
+State	ID	Name	State Group			Notes
+	748895195	None	Recinto			
+	1061111757	Dormitorio	Recinto			
+	1375321530	Bath	Recinto			
+	3198235658	Estar	Recinto			
+	334124866	Lluvia	Precipitacion			
+	585140255	Seco	Precipitacion			
+	748895195	None	Precipitacion			
+	734784105	Mediodia	Bloque			
+	748895195	None	Bloque			
+	1375049667	Tarde	Bloque			
+	3308566891	Manana	Bloque			
+	4176494834	Noche	Bloque			
+	546945281	Boy	Gender			
+	748895195	None	Gender			
+	1667378046	Girls	Gender			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	
+	513139656	Mountain			\Factory Acoustic Textures\Textures\Mountain	
+	841620460	Concrete			\Factory Acoustic Textures\Textures\Concrete	
+	1755085759	Wood_Deep			\Factory Acoustic Textures\Textures\Wood_Deep	
+	1873957695	Anechoic			\Factory Acoustic Textures\Textures\Anechoic	
+	1970351858	Fabric			\Factory Acoustic Textures\Textures\Fabric	
+	2058049674	Wood			\Factory Acoustic Textures\Textures\Wood	
+	2412606308	Carpet			\Factory Acoustic Textures\Textures\Carpet	
+	2637588553	Tile			\Factory Acoustic Textures\Textures\Tile	
+	2928161104	Curtains			\Factory Acoustic Textures\Textures\Curtains	
+	3195498748	Cork_Tiles			\Factory Acoustic Textures\Textures\Cork_Tiles	
+	3670307564	Drywall			\Factory Acoustic Textures\Textures\Drywall	
+	3761365308	Impulsividad			\Default Work Unit\Impulsividad	
+	4168643977	Acoustic_Banner			\Factory Acoustic Textures\Textures\Acoustic_Banner	
+	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	1746463750	Bus_UI			\Default Work Unit\Bus_UI	
+	2129813406	Bus_Exterior			\Default Work Unit\Bus_Ambience\Bus_Exterior	
+	2339283397	Bus_Footsteps			\Default Work Unit\Bus_Footsteps	
+	2905340110	Bus_Narrative			\Default Work Unit\Bus_Narrative	
+	3207458576	Bus_Interior			\Default Work Unit\Bus_Ambience\Bus_Interior	
+	3501367136	Bus_Ambience			\Default Work Unit\Bus_Ambience	
+	3516513028	Bus_Body			\Default Work Unit\Bus_Body	
+	3670784133	Bus_Foley			\Default Work Unit\Bus_Foley	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	4240519700	Bus_Weather			\Default Work Unit\Bus_Ambience\Bus_Weather	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	1908702860	Aux_Reverb_Estar			\Default Work Unit\Master Audio Bus\Aux_Reverb_Estar	
+	2402408319	Aux_Reverb_Dormitorio			\Default Work Unit\Master Audio Bus\Aux_Reverb_Dormitorio	
+	2645782924	Aux_Reverb_Bath			\Default Work Unit\Master Audio Bus\Aux_Reverb_Bath	
+
+Effect plug-ins	ID	Name	Type				Notes
+	113609807	RoomVerb (Custom)	Wwise RoomVerb			
+	402203899	RoomVerb (Custom)	Wwise RoomVerb			
+	430445542	RoomVerb (Custom)	Wwise RoomVerb			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+
