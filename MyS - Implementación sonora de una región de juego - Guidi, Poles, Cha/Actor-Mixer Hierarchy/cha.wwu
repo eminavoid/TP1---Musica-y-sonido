@@ -544,44 +544,6 @@
 						</Folder>
 						<Folder Name="Other" ID="{B2823EEA-6534-4236-8ED4-6D9827D1BBE2}" ShortID="366635258">
 							<ChildrenList>
-								<Sound Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" ShortID="522240458">
-									<PropertyList>
-										<Property Name="3DSpatialization" Type="int16" Value="1"/>
-										<Property Name="Volume" Type="Real64">
-											<ValueList>
-												<Value>2</Value>
-											</ValueList>
-										</Property>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Attenuation">
-											<ObjectRef Name="Att_Departamento" ID="{E4825B10-ADF0-413D-8662-E53522630AB4}" WorkUnitID="{91EBC37A-5638-4AAE-9E9C-94DBCDA87B96}"/>
-										</Reference>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Bus_Foley" ID="{0438D8B3-269A-424C-A82F-22B0F4D1A639}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="Sheets" ID="{AE25A9C8-28A5-42BF-9E40-643413D2DAB5}">
-											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="1.78858333333334"/>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimEnd" Type="Real64" Value="3.05858333333334"/>
-											</PropertyList>
-											<Language>SFX</Language>
-											<AudioFile>Sheets.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="624641796"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="Sheets" ID="{AE25A9C8-28A5-42BF-9E40-643413D2DAB5}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
 								<Sound Name="Tap Water" ID="{E6943BE8-00AB-4828-BD0C-EAC57C789DDD}" ShortID="943715123">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>

@@ -178,17 +178,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_Bed_Sheets" ID="{19E76805-C90C-4293-933E-EEFBBEB61CC0}">
-					<ChildrenList>
-						<Action Name="" ID="{016418A1-CE82-4FA5-B6B4-75AFAB260BB0}" ShortID="428497453">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Stop_Door_Knock" ID="{C12D00A2-3D7C-4BFD-A642-80906F17AD82}">
 					<ChildrenList>
 						<Action Name="" ID="{19489D17-C2D4-477E-8215-E0F839E68BCF}" ShortID="61667130">

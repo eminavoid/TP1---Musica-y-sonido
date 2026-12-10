@@ -54,10 +54,6 @@
 							<Position X="5" Y="1"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Play_Bed_Sheets" ID="{19E76805-C90C-4293-933E-EEFBBEB61CC0}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
-							<Position X="6" Y="0"/>
-						</Module>
-						<Module>
 							<ObjectRef Name="Play_Phone_Notify" ID="{60BC3B75-F885-4084-A8E5-85CEFF26FA89}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
 							<Position X="6" Y="1"/>
 						</Module>

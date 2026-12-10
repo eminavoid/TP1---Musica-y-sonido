@@ -48,11 +48,7 @@
 						<ObjectRef Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" WorkUnitID="{4D5E74C2-7AEB-48D2-8540-150116509DDF}"/>
 					</ObjectList>
 				</MixingSession>
-				<MixingSession Name="Misc" ID="{361F8AB8-7F63-4508-B8A7-123A6D2B6EB5}">
-					<ObjectList>
-						<ObjectRef Name="Sheets" ID="{3B0C5744-4516-406A-9BEB-DD05DC518EA3}" WorkUnitID="{CBA0E86C-6219-49D1-90AF-495974F7E6CF}"/>
-					</ObjectList>
-				</MixingSession>
+				<MixingSession Name="Misc" ID="{361F8AB8-7F63-4508-B8A7-123A6D2B6EB5}"/>
 			</ChildrenList>
 		</WorkUnit>
 	</MixingSessions>
