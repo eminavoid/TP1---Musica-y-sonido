@@ -34,6 +34,8 @@
 						<State Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
 						<State Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 						<State Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}"/>
+						<State Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+						<State Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
 					</ChildrenList>
 				</StateGroup>
 				<StateGroup Name="Gender" ID="{F4926465-E76F-45D2-B4B5-904BB53496AC}">

@@ -466,6 +466,10 @@
 										<CustomState Name="" ID="{538D54B9-01F9-496F-8316-DF83B0ED9640}" ShortID="111471742"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
+										<CustomState Name="" ID="{ECBC0E09-205F-4C3E-98D2-4094D97DA828}" ShortID="637531231"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 										<CustomState Name="" ID="{14A26C5A-E319-46B1-82D3-5B1AE978CDC2}" ShortID="274318803">
 											<PropertyList>
@@ -476,6 +480,10 @@
 									<CustomState>
 										<StateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
 										<CustomState Name="" ID="{5575C367-2783-4D7A-BF27-2D13EE894B43}" ShortID="181008027"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+										<CustomState Name="" ID="{FD84B939-D39B-4D75-A3B8-210700AE7F52}" ShortID="611342198"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
@@ -713,12 +721,20 @@
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
+										<StateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
+										<CustomState Name="" ID="{63AFD5EB-4A98-47D9-B828-3E06B9395F4A}" ShortID="443539720"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 										<CustomState Name="" ID="{52054976-6C0E-47AA-BD19-724E2795DF01}" ShortID="693834549">
 											<PropertyList>
 												<Property Name="Volume" Type="Real64" Value="-12"/>
 											</PropertyList>
 										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+										<CustomState Name="" ID="{880445C7-CFA2-4FEE-8B34-33E2827D9FEF}" ShortID="131541803"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
@@ -804,6 +820,10 @@
 										</CustomState>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
+										<CustomState Name="" ID="{24202AB4-7CE3-4787-8372-802675396025}" ShortID="265469145"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 										<CustomState Name="" ID="{54E94585-E036-4509-BFA5-F0E3D6A0942F}" ShortID="750022440">
 											<PropertyList>
@@ -814,6 +834,10 @@
 									<CustomState>
 										<StateRef Name="None" ID="{1535F1D3-3DB1-4818-9737-819B62512AD5}"/>
 										<CustomState Name="" ID="{988536DC-F6E3-4FC9-9108-0752A83BE86C}" ShortID="758164808"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+										<CustomState Name="" ID="{67569F85-8F6C-41E8-8251-3AB82397DA19}" ShortID="1044775085"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
@@ -1527,8 +1551,16 @@
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
+										<StateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
+										<CustomState Name="" ID="{6A163E1D-80A9-4E93-BB42-1EB114D72FE2}" ShortID="434260446"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 										<CustomState Name="" ID="{DE7DA38B-B302-4702-B478-EE3FBD025E7E}" ShortID="527071487"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+										<CustomState Name="" ID="{2D8558E1-93BC-4BAF-8C8D-DDAD55882706}" ShortID="504532058"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
@@ -1721,8 +1753,16 @@
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
+										<StateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
+										<CustomState Name="" ID="{8F342904-08BB-4ADF-8A53-A30BF1FD411C}" ShortID="111539851"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}"/>
 										<CustomState Name="" ID="{B9D0E7B4-C905-41BA-998D-5E421A3DD0CF}" ShortID="66520484"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+										<CustomState Name="" ID="{A6FD1009-0F47-42EC-8D59-B25297D91662}" ShortID="386289706"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
