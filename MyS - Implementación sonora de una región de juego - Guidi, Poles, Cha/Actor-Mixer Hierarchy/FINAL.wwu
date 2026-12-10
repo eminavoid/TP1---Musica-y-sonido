@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="FINAL" ID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="Sequence_Ambience" ID="{13F72B5F-596D-4535-8536-0F886B7E8361}" ShortID="968917906">
+					<PropertyList>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+						<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="ambience" ID="{EFCC3101-6394-43F7-9C00-71673DF8CEFE}" ShortID="776475486">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>80</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<SourcePlugin Name="Tone Generator" ID="{FEC87329-5347-4071-8C2C-44CC8642F5A3}" ShortID="372654627" PluginName="Wwise Tone Generator" CompanyID="0" PluginID="102">
+									<PropertyList>
+										<Property Name="WaveType" Type="int32" Value="5"/>
+									</PropertyList>
+									<Language>SFX</Language>
+								</SourcePlugin>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Tone Generator" ID="{FEC87329-5347-4071-8C2C-44CC8642F5A3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Playlist">
+							<Reference>
+								<ObjectRef Name="ambience" ID="{EFCC3101-6394-43F7-9C00-71673DF8CEFE}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Sequence_Door" ID="{6AAA67B5-7DE3-4884-9AF4-1C7F18F86597}" ShortID="23363182">
+					<PropertyList>
+						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.5">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{23F0040D-F928-4FD1-893C-F1F48EA609A4}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="0.5"/>
+											<Property Name="Min" Type="Real64" Value="-0.5"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+						<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Random_Open" ID="{B9DE58EC-16D0-454A-9F11-AF34A918B55D}" ShortID="900605108">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="open3" ID="{DEBDEF30-DA86-41D8-8923-C67900E79CCB}" ShortID="405549806">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-15</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="soundreality-opening-door-411632" ID="{51937F9D-2D2A-497D-A120-759D831DB18C}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.759234782608696"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>soundreality-opening-door-411632.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="170793488"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="soundreality-opening-door-411632" ID="{51937F9D-2D2A-497D-A120-759D831DB18C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="open1" ID="{7DDF4993-2330-48CD-AE8A-EF74C05C2A55}" ShortID="291241549">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Weight" Type="Real64">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-open-door-stock-sfx-454246" ID="{E7C466A0-3D49-47A3-8EF0-4C753FF8EB29}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.0167652173913"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-open-door-stock-sfx-454246.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="834437201"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-open-door-stock-sfx-454246" ID="{E7C466A0-3D49-47A3-8EF0-4C753FF8EB29}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="open2" ID="{1141EC5E-9323-4A86-88CD-B8806FFE655C}" ShortID="1071623765">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-opening-door-450444" ID="{92C4F0BB-7DF7-4B5C-B33A-89E93E41CC36}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.831610434782608"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-opening-door-450444.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="671772157"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-opening-door-450444" ID="{92C4F0BB-7DF7-4B5C-B33A-89E93E41CC36}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="open4" ID="{D3C62451-AE21-4E1B-9FA3-7483C8F6816D}" ShortID="740317030">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>5</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Weight" Type="Real64">
+											<ValueList>
+												<Value>75</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-open-and-close-door-405453" ID="{09A9B3AC-E440-45FC-9A7B-748C2C621925}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.175304347826087"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.232278260869565"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.723130434782607"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-open-and-close-door-405453.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="867119326"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-open-and-close-door-405453" ID="{09A9B3AC-E440-45FC-9A7B-748C2C621925}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Random_Close" ID="{9556E1E6-96C7-4816-B850-DD1195E5463E}" ShortID="321318691">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="close2" ID="{C1B80E4E-977B-49F2-9305-5A546E729047}" ShortID="427662495">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-door-slam-478362" ID="{F4AB2147-05F6-4875-B36B-22E23EE99F7F}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.512389565217391"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.34696347826087"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-door-slam-478362.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="757043547"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-door-slam-478362" ID="{F4AB2147-05F6-4875-B36B-22E23EE99F7F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="close1" ID="{ABBA371F-FF32-4E0B-A4D9-2372547DBD6B}" ShortID="631806934">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Weight" Type="Real64">
+											<ValueList>
+												<Value>75</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-close-door-382723" ID="{B0487C2B-CC2A-4E8A-911F-5DFB83ABE811}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.127931854480923"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-close-door-382723.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="781436494"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-close-door-382723" ID="{B0487C2B-CC2A-4E8A-911F-5DFB83ABE811}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="close3" ID="{EAA8F596-7493-4790-8068-9E95C18495EE}" ShortID="119898326">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Weight" Type="Real64">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="universfield-door-close-123784" ID="{D9E6C8BA-A297-49BC-B403-1EEF1CC02CC4}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.395698314108252"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>universfield-door-close-123784.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="299400938"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="universfield-door-close-123784" ID="{D9E6C8BA-A297-49BC-B403-1EEF1CC02CC4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="close4" ID="{81641451-CF84-4DFB-9FA6-0BD78D84EA09}" ShortID="381739446">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Weight" Type="Real64">
+											<ValueList>
+												<Value>75</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-open-and-close-door-405453" ID="{F1BA34EB-70BE-49C2-8E07-A5A6E05D57FE}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.175304347826087"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.416347826086956"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.924730434782609"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.24389565217391"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-open-and-close-door-405453.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="802035054"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="dragon-studio-open-and-close-door-405453" ID="{F1BA34EB-70BE-49C2-8E07-A5A6E05D57FE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Playlist">
+							<Reference>
+								<ObjectRef Name="Random_Open" ID="{B9DE58EC-16D0-454A-9F11-AF34A918B55D}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+							</Reference>
+							<Reference>
+								<ObjectRef Name="Random_Close" ID="{9556E1E6-96C7-4816-B850-DD1195E5463E}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Phone_Vibration" ID="{45554336-02EC-472E-919F-2181AF5BCD8E}" ShortID="525691977">
+					<PropertyList>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+						<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="phone" ID="{9FC41ED2-8EBF-4BE1-8EA7-B28C4259DCCE}" ShortID="379661679">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>30</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-20</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="son_duquotidient-vibration-telephone-391097" ID="{4FBDD2DA-4635-4433-851D-BAC7E2FF243B}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.52702608695652"/>
+										<Property Name="TrimEnd" Type="Real64" Value="17.4080973913044"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>son_duquotidient-vibration-telephone-391097.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="119631974"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="son_duquotidient-vibration-telephone-391097" ID="{4FBDD2DA-4635-4433-851D-BAC7E2FF243B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Playlist">
+							<Reference>
+								<ObjectRef Name="phone" ID="{9FC41ED2-8EBF-4BE1-8EA7-B28C4259DCCE}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
