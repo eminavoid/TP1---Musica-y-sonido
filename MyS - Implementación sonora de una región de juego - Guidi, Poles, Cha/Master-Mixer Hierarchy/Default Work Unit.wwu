@@ -460,6 +460,93 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{D3105B48-CAC7-462A-A8DA-F69045B86264}" ShortID="510841036">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="RTPC">
+							<Reference>
+								<Local>
+									<RTPC Name="MenuVolume" ID="{DEF59EAF-E278-4D11-8655-DBBDA2CFB509}" ShortID="840120269">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Volume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="Menu" ID="{FB57B270-F680-4806-9DB4-35C4094B4F4F}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{1193B4E1-89C3-462F-AE16-141394F10A1B}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>-7</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<RTPC Name="MenuLowpass" ID="{438031C5-29C5-46F0-90F3-0B2295233280}" ShortID="181336377">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="Menu" ID="{FB57B270-F680-4806-9DB4-35C4094B4F4F}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{B8124D5F-687F-4F21-8449-D12EDE6D3FF1}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>55</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

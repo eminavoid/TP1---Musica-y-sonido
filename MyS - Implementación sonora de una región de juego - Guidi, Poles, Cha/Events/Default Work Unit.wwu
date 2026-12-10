@@ -476,6 +476,31 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SWITCH_MUSIC_interactive" ID="{2AA27C15-5429-49ED-998F-FE5586AEDE88}">
+					<ChildrenList>
+						<Action Name="" ID="{ACC4BCAF-B5F2-42B6-9023-2C286D472BE4}" ShortID="492773273">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SWITCH_MUSIC" ID="{C14C917E-8879-4468-B2CC-CAFC3B2EFE0E}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_SWITCH_MUSIC_interactive" ID="{8CFA3F1E-9E5E-4828-8E7B-01561D4AA5F4}">
+					<ChildrenList>
+						<Action Name="" ID="{C3D06195-37CE-4BF6-89E8-FA883A51C996}" ShortID="400073629">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SWITCH_MUSIC" ID="{C14C917E-8879-4468-B2CC-CAFC3B2EFE0E}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
