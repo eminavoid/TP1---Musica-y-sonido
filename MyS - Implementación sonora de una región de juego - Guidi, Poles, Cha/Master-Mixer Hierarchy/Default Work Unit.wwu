@@ -242,7 +242,7 @@
 					</ReferenceList>
 					<ChildrenList>
 						<Bus Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}"/>
-						<Bus Name="Bus_Exterior" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}">
+						<Bus Name="Bus_Exterior_Ventana" ID="{F6981FF3-64EC-4215-8F57-03695B7212BB}">
 							<ObjectLists>
 								<ObjectList Name="RTPC">
 									<Reference>
@@ -374,6 +374,47 @@
 								</ObjectList>
 							</ObjectLists>
 						</Bus>
+						<Bus Name="Bus_Exterior_Puerta" ID="{CFCCDDF6-AE30-4275-BD86-F6559A32DB9A}">
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{416A276A-255C-43E2-8D32-9E921E7E3AB9}" ShortID="989584741">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{E43C2E83-67DB-4DEF-993A-D6E520EE4DC2}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="65537"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>25</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>75</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
 					</ChildrenList>
 					<ObjectLists>
 						<ObjectList Name="Effects">
@@ -412,6 +453,13 @@
 							</Reference>
 						</ObjectList>
 					</ObjectLists>
+				</Bus>
+				<Bus Name="Bus_Musica" ID="{193716E4-0177-442F-80E1-ABAF0B19DDC2}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
+						</Reference>
+					</ReferenceList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

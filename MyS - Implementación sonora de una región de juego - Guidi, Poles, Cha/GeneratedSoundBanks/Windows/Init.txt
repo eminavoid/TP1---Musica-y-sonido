@@ -39,10 +39,11 @@ Game Parameter	ID	Name			Wwise Object Path	Notes
 	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
 
 Audio Bus	ID	Name			Wwise Object Path	Notes
+	1026732254	Bus_Exterior_Ventana			\Default Work Unit\Bus_Ambience\Bus_Exterior_Ventana	
 	1746463750	Bus_UI			\Default Work Unit\Bus_UI	
-	2129813406	Bus_Exterior			\Default Work Unit\Bus_Ambience\Bus_Exterior	
 	2339283397	Bus_Footsteps			\Default Work Unit\Bus_Footsteps	
 	2905340110	Bus_Narrative			\Default Work Unit\Bus_Narrative	
+	3057361344	Bus_Exterior_Puerta			\Default Work Unit\Bus_Ambience\Bus_Exterior_Puerta	
 	3207458576	Bus_Interior			\Default Work Unit\Bus_Ambience\Bus_Interior	
 	3501367136	Bus_Ambience			\Default Work Unit\Bus_Ambience	
 	3516513028	Bus_Body			\Default Work Unit\Bus_Body	

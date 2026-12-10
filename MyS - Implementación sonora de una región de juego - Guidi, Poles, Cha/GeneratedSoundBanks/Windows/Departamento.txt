@@ -3,7 +3,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	540337791	Play_Amb_Exterior			\Default Work Unit\Play_Amb_Exterior	
 	663332601	Stop_Sink_Water			\Default Work Unit\Stop_Sink_Water	
 	672648891	Play_Sink_Water			\Default Work Unit\Play_Sink_Water	
-	778994523	Stop_Amb_Pipe			\Default Work Unit\Stop_Amb_Pipe	
 	795754910	Stop_Amb_RoomTone			\Default Work Unit\Stop_Amb_RoomTone	
 	851797159	Play_Body_Heartbeat			\Default Work Unit\Play_Body_Heartbeat	
 	1150085353	Stop_Amb_Vecino			\Default Work Unit\Stop_Amb_Vecino	

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A2AFDBC4-79EF-41B4-B8E5-DAFFA09DFACA}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="final" ID="{A2AFDBC4-79EF-41B4-B8E5-DAFFA09DFACA}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Time_of_Day" ID="{67CF1CFE-51B4-4457-8F7B-DD0B840B2347}">
+					<ChildrenList>
+						<Switch Name="morning" ID="{E7EC2385-7A06-4E5D-926B-E35297DD64BF}"/>
+						<Switch Name="midday" ID="{9AAD3710-80E2-40EE-91A0-163ACAB77685}"/>
+						<Switch Name="afternnon" ID="{4E96FD00-0773-4635-AD89-3F1DEDC439D5}"/>
+						<Switch Name="night" ID="{EDC62CFE-AC12-4691-8673-47E60D80A2D3}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

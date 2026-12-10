@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{0C432FC5-7EFD-7C40-00F0-CABBB5BAFA90}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{AF8BA1FB-6B53-5948-7F06-6FB0F56A6A59}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -27,6 +27,7 @@
 				</AudioDevices>
 			</Plugins>
 			<Busses>
+				<Bus Id="1026732254" Name="Bus_Exterior_Ventana"/>
 				<Bus Id="1746463750" Name="Bus_UI">
 					<PluginRefs>
 						<ShareSets>
@@ -34,7 +35,6 @@
 						</ShareSets>
 					</PluginRefs>
 				</Bus>
-				<Bus Id="2129813406" Name="Bus_Exterior"/>
 				<Bus Id="2339283397" Name="Bus_Footsteps">
 					<PluginRefs>
 						<ShareSets>
@@ -49,6 +49,7 @@
 						</ShareSets>
 					</PluginRefs>
 				</Bus>
+				<Bus Id="3057361344" Name="Bus_Exterior_Puerta"/>
 				<Bus Id="3207458576" Name="Bus_Interior"/>
 				<Bus Id="3501367136" Name="Bus_Ambience">
 					<PluginRefs>
@@ -296,7 +297,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{061BF42D-22F8-4541-612F-B4623098F5AF}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{526FE549-1329-9A27-EDF1-E945B16D26C6}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -879,7 +880,6 @@
 				<Event Id="2507273887" Name="Play_Test_Clap"/>
 				<Event Id="1206997353" Name="Stop_Amb_Exterior"/>
 				<Event Id="3698312916" Name="Stop_Amb_Fridge"/>
-				<Event Id="778994523" Name="Stop_Amb_Pipe"/>
 				<Event Id="795754910" Name="Stop_Amb_RoomTone"/>
 				<Event Id="1150085353" Name="Stop_Amb_Vecino"/>
 				<Event Id="1740788359" Name="Stop_Amb_Window"/>
@@ -940,5 +940,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{229B8A9E-9411-3FE6-9CD4-E196D33C4129}</FileHash>
+	<FileHash>{420C2D8F-159B-FFC0-82B8-D7B2A14595A5}</FileHash>
 </SoundBanksInfo>

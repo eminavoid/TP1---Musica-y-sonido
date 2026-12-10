@@ -422,20 +422,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Stop_Amb_Pipe" ID="{D84E44A6-8D3E-4CAC-9FE9-7EA0F55EC382}">
-					<ChildrenList>
-						<Action Name="Stop" ID="{ECFBF9AC-2ED9-4741-BD98-ADF2631E7A35}" ShortID="41039566">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_Amb_RoomTone" ID="{5CF1E96B-2EDE-4B36-A39E-0B6951102C07}">
 					<ChildrenList>
 						<Action Name="Play" ID="{D10461E4-8D78-4354-9962-DA1B5AD380C0}" ShortID="482092768">

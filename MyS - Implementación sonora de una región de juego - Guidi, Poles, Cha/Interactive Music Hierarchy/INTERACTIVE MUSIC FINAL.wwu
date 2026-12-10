@@ -1,0 +1,1630 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{64320CFA-629D-43A4-AD76-86B28A5876C7}" SchemaVersion="119">
+	<InteractiveMusic>
+		<WorkUnit Name="INTERACTIVE MUSIC FINAL" ID="{64320CFA-629D-43A4-AD76-86B28A5876C7}" PersistMode="Standalone">
+			<ChildrenList>
+				<MusicSwitchContainer Name="SWITCH_MUSIC" ID="{C14C917E-8879-4468-B2CC-CAFC3B2EFE0E}" ShortID="213241326">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Bus_Musica" ID="{193716E4-0177-442F-80E1-ABAF0B19DDC2}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{D839CB48-9405-4C92-A990-F323E5C11181}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{2C27784E-A05E-47CD-90C3-182910B666DC}">
+											<PropertyList>
+												<Property Name="EnableTransitionFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableTransitionFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+											</PropertyList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="0 TRANSICION" ID="{8FA82F48-9A4B-4918-841D-9954A712DD80}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												<TransitionFadeIn>
+													<MusicFade Name="Transition Fade-in" ID="{A6F2171B-DC26-4FC9-A9CB-0F41C0451F30}"/>
+												</TransitionFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{BAFCB4D4-D96E-4545-85AD-3933F27591FE}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="IM_MEDIODIA" ID="{E29BECE2-9307-463E-B613-A01E7A3824A0}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="IM_MAÑANA" ID="{62D80B49-B7F3-48CC-9369-DD54EE5EA46D}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="0 TRANSICION" ID="{8FA82F48-9A4B-4918-841D-9954A712DD80}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{762D1420-0CB3-47E9-BEAA-23EA88279B66}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{94C53638-6DFC-41EE-AC98-422D0F26EC43}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{3184D612-BFA8-4D11-8CBA-C730FA0ECE0D}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="IM_TARDE" ID="{81E1727C-1A4B-4592-8C52-FC13E3DE0776}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="IM_MEDIODIA" ID="{E29BECE2-9307-463E-B613-A01E7A3824A0}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="0 TRANSICION" ID="{8FA82F48-9A4B-4918-841D-9954A712DD80}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{417EEC40-4001-43F4-A953-826E57E8856D}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{9756790A-6689-41F1-949B-1B7A44980450}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{1E72D2CF-7A12-452B-A4A5-F72FE0E14262}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="IM_NOCHE" ID="{A3A1643F-4966-43C6-8EF0-63839D32E9C6}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="IM_TARDE" ID="{81E1727C-1A4B-4592-8C52-FC13E3DE0776}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="0 TRANSICION" ID="{8FA82F48-9A4B-4918-841D-9954A712DD80}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{8D195582-CA30-47FC-8048-F7100F9A087A}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{6D392E6D-63B5-494A-895A-61090CDB15BD}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="3"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicSegment Name="0 TRANSICION" ID="{8FA82F48-9A4B-4918-841D-9954A712DD80}" ShortID="328653865">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="7500"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="dragon-studio-slow-cinematic-clock-ticking-357979" ID="{04F7B8B6-795D-4EB9-A986-56716ED5DF17}" ShortID="495962872">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{5400CB42-1366-453D-AB2A-1D4D1529F8C2}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="dragon-studio-slow-cinematic-clock-ticking-357979" ID="{3D06F5D7-36A1-4E06-806B-AD450F0D8FB0}">
+											<Language>SFX</Language>
+											<AudioFile>dragon-studio-slow-cinematic-clock-ticking-357979.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="522546279"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{A376D591-CB21-490C-A89C-46ED7CE4FF0A}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="dragon-studio-slow-cinematic-clock-ticking-357979" ID="{8515BD7C-CDCF-454A-9648-4F3D2E4447BC}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="7500"/>
+																				<Property Name="FadeInDuration" Type="Real64" Value="2745.19865861837"/>
+																				<Property Name="FadeOutDuration" Type="Real64" Value="3150.0205806266"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="dragon-studio-slow-cinematic-clock-ticking-357979" ID="{3D06F5D7-36A1-4E06-806B-AD450F0D8FB0}"/>
+																			<PropertyCurveList>
+																				<PropertyCurve PropertyName="Highpass">
+																					<Curve Name="" ID="{947BE7C2-3C7C-4D14-B068-CF83560E01C7}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="1"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>0</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>7.5</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																				<PropertyCurve PropertyName="Lowpass">
+																					<Curve Name="" ID="{0DB3E653-3810-4EC5-8DB3-F2FC32F49BCC}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="1"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>0</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>7.5</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																				<PropertyCurve PropertyName="Volume">
+																					<Curve Name="" ID="{D30E4553-633D-4D00-96AE-45AEB3C93E17}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="3"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>0</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>7.5</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																			</PropertyCurveList>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{E2DEE88B-48C5-42E3-A0DB-9245B28E26FC}">
+												<PropertyList>
+													<Property Name="TimeMs" Type="Real64" Value="3000"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{D6B8A1DB-10F4-4664-AD59-C5ED8D9E4E96}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="3000"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicPlaylistContainer Name="IM_TARDE" ID="{81E1727C-1A4B-4592-8C52-FC13E3DE0776}" ShortID="158995977">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{6C010A4E-4AF5-45A1-B543-057611BF5E93}" ShortID="479269685">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{D2A7C16C-C57A-4715-B855-C2E0D22B9C6D}" ShortID="49471549">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="TARDE INTRO" ID="{01AB5319-DB28-43F6-A2AF-900D16D4EB74}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+												<MusicPlaylistItem Name="" ID="{9919C87C-13DD-452F-8A07-B80B135AEF7E}" ShortID="576013117">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="TARDE" ID="{02A62945-491C-4290-8730-49F304A03262}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{CC6CCA6C-667C-4EDF-BBD9-7BBB7CBE2184}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{25FB3CF5-6D82-41ED-843D-5CFF258AA523}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="TARDE INTRO" ID="{01AB5319-DB28-43F6-A2AF-900D16D4EB74}" ShortID="1025036005">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="24010"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{AEECF3FA-991C-4BE1-A3CE-C4E4833E3F5C}" ShortID="461126635">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{DD37EECE-A9F7-4367-9193-0FA85DEF8942}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{7F9D4344-9334-43C2-A057-AADF21F185A1}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{EBB31023-72BB-4EEC-A176-C8AB29631E03}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{3C7DE3C9-4515-49FE-8A9D-8BECD5654DB3}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="24010"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5646.93456248629"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{7F9D4344-9334-43C2-A057-AADF21F185A1}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{2C0B9E0B-94A6-46A3-BC7B-ED29D83F2BF2}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>24.01</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{E5BA5C83-631A-4030-97A3-1DBF6894F659}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>24.01</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{3DDFEE0F-240A-4A33-92C1-991224F2CC10}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>24.01</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{FF47A7B2-E196-4F12-B109-B17D19BCF7A1}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{4825851B-7169-496C-8C95-7B901F001510}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="20000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+								<MusicSegment Name="TARDE" ID="{02A62945-491C-4290-8730-49F304A03262}" ShortID="1044992802">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="976000.000000001"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{A5234D74-A9CD-46E5-90DD-91B497415706}" ShortID="772650403">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{F4546EDF-F27B-43E1-A082-EA7B5C5A20B3}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{F99ACBB2-BC93-4431-944D-29A54285D261}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{2E88249C-A093-4066-9D10-93F2E914CB8E}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{8DAE0BA0-C5BB-49D6-8335-4431EF0FB6CA}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="24000"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="996000.000000001"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="11829.3084087587"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="42907.844841151"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-24000"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{F99ACBB2-BC93-4431-944D-29A54285D261}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{7D2723D7-EC86-40B8-B62A-85FC1A6A830A}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>24</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>996</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{73CEA303-0EB3-486F-B3DA-CEF89C98B95D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>24</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>996</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{BEFD70D1-1E0C-41F8-8E4B-1C763DCF59BE}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>24</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>996</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{29CACE2E-B337-4CDF-94A8-240BB088AAF1}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{D98F95F7-D2D0-4ECD-AB89-723AC8B81EA4}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="968000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="IM_MAÑANA" ID="{62D80B49-B7F3-48CC-9369-DD54EE5EA46D}" ShortID="980484182">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{AAA42FD9-027A-4816-82F1-6FDC1C4401C1}" ShortID="711860530">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{E15EC1CF-C456-4B93-9801-FB9E136F46A8}" ShortID="641663373">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="MAÑANA INTRO" ID="{C0A037CB-4537-4B42-AB22-87BBDA26048A}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+												<MusicPlaylistItem Name="" ID="{2E69F952-1A5C-443E-BE6C-D5C9BCEFCC5A}" ShortID="85085599">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="MAÑANA" ID="{39B0A4F8-A67A-4B3A-AE2A-27D9EC1745A0}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{9363D0BD-1C99-407E-8516-D0D0A0264B8C}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{8AD27037-9E2F-40D7-8B32-BE72C38B2D02}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="MAÑANA" ID="{39B0A4F8-A67A-4B3A-AE2A-27D9EC1745A0}" ShortID="871753917">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="677999.999999998"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{199F9286-2C86-4905-AC07-0ED4A23ABEB4}" ShortID="189346102">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{86EEF841-C48F-4810-8F6C-C12645796E12}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{44326EE5-C03D-47FF-8DD8-0512966BF0A9}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{550479DA-8950-4DA1-8395-26AE97674C88}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{3182F3D0-649C-48B9-B765-1FAE803BF3B1}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="1591000"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="2269000"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="13592.793342399"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="30993.1778889059"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-1591000"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{44326EE5-C03D-47FF-8DD8-0512966BF0A9}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{D057E7D5-DCE5-4B99-A021-31D14F9B7D24}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1591</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2269</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{4A8871CE-5392-4C8A-B2E1-7FDE225EED07}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1591</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2269</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{82ADD8AE-A203-4ED9-9043-072CB8DE565D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1591</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2269</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{AEDD7CD7-1C30-4E93-82D4-69537F73B925}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{77B7C118-3D52-4990-BCA8-FD5EE433AA44}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="662036.557840546"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+								<MusicSegment Name="MAÑANA INTRO" ID="{C0A037CB-4537-4B42-AB22-87BBDA26048A}" ShortID="702602381">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="15500"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{0FB9E113-B1B6-4987-9D15-5343FC1F4ECF}" ShortID="762441101">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{3C7422CE-A157-4F20-B75C-1386437AC449}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{A7843480-A468-44C1-88FC-81613AB643F2}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{17C5BC64-D62E-466A-A8FB-B87375F03579}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{B7A80898-734F-490A-BE45-8540AC68C989}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="1577000"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="1592500"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="5804.90083606986"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5738.56304724373"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-1577000"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{A7843480-A468-44C1-88FC-81613AB643F2}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{5901CFB2-261C-4547-B202-2BDF579060BD}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1577</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>1592.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{675E64DF-DAED-48FF-B5E6-F49BA112B5C9}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1577</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>1592.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{43448071-5408-43B4-9CBC-95D945C21728}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>1577</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>1592.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{8ACD9826-B0CD-485D-A822-F07D3D64B7B4}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{2B224BBE-541A-4D5E-85F4-F4FCAC065397}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="14000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="IM_MEDIODIA" ID="{E29BECE2-9307-463E-B613-A01E7A3824A0}" ShortID="532766156">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{D437937D-0022-4DBF-9BEE-9F1BE1B5605A}" ShortID="672711702">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{C7B5558B-FD11-456E-AFCE-48AFD8F345F7}" ShortID="144945401">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="MEDIODIA" ID="{FC108058-76F8-4185-9BDD-AD34C9FD263F}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{9D77A589-AE81-4034-8EF9-7E10CEF67F74}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{2280C078-7798-4661-80F0-C509FF79E087}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="MEDIODIA" ID="{FC108058-76F8-4185-9BDD-AD34C9FD263F}" ShortID="223223182">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="243000.000000004"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno An Ending Ascent Remastered 2019" ID="{565CEB42-41FA-465E-8BC4-7FE1B7981857}" ShortID="718574200">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{0A445FD7-DD0B-432E-B9AA-55D24B1F907D}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno An Ending Ascent Remastered 2019" ID="{97C7808F-AA0B-4D0D-B0DE-2E4E11344236}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno An Ending Ascent Remastered 2019.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="143564196"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{306140D7-6659-4474-8B34-18E5DF268AD9}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno An Ending Ascent Remastered 2019" ID="{217B638D-2175-45FE-9188-0FDF372D0315}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="7000.00000000002"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="250000.000000004"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="53836.9295917207"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="55796.8341154799"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-7000.00000000002"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno An Ending Ascent Remastered 2019" ID="{97C7808F-AA0B-4D0D-B0DE-2E4E11344236}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{C085410F-CE86-48B4-9651-328B9E849B41}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>7</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>250</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{038C3E10-AFC4-4A30-8F78-5287B2A4B1DF}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>7</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>250</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{D06732B6-29FB-4F44-9D0D-533FD5298D0B}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>7</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>250</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{1475E731-6026-4D10-BB7C-702FA4A5BEBE}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{39A9ECCE-5810-4839-81F7-C5154D8A27CA}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="224000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="IM_NOCHE" ID="{A3A1643F-4966-43C6-8EF0-63839D32E9C6}" ShortID="839961934">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{685B0AAC-87A3-44F8-94A4-0B111B357287}" ShortID="761099093">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{882DBF79-8E44-4B88-A966-A447D91A1FE7}" ShortID="900621396">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="NOCHE INTRO" ID="{DF8AAD89-C8EB-4E0B-9AEE-B1143124FAFA}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+												<MusicPlaylistItem Name="" ID="{6615CB28-86C0-4A89-A55A-D3BA9FBBB9A1}" ShortID="899045815">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="NOCHE" ID="{DAEF22E4-D0A6-4AFE-B3B7-BF2360E6DD8F}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{8CAED725-833A-4D6A-8A85-06B4EE807F2E}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{70E41643-01A0-428B-AAB7-5C0B9EA0A7C5}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="NOCHE" ID="{DAEF22E4-D0A6-4AFE-B3B7-BF2360E6DD8F}" ShortID="204164690">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="554000.000000004"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{0A6AF9A9-F661-4784-B397-A9BD1531EC48}" ShortID="150121106">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{1700342C-3C16-414E-B519-2DF74C2FC32E}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{DA2A27AA-5720-483E-8E9B-4D46AC8E232E}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{F2E38E3D-9266-4EBE-A239-A1F048B5BA99}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{98680FD5-9B34-4BA8-A1A7-6CCDE98CF4AD}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="2324000.00000001"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="2878000.00000001"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="17669.0750015585"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="44549.9272843865"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-2324000.00000001"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{DA2A27AA-5720-483E-8E9B-4D46AC8E232E}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{D852AB73-5ACC-49CA-A133-27F16F5FA599}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2324</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2878</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{8F71FD06-2211-4B57-A94C-3AA0C5105E95}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2324</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2878</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{E92E8612-B9F7-497C-874A-D7483B0C15E4}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2324</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2878</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{5FEC34A3-2387-437E-ABCF-46CF8F4AA139}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{2C40B06B-1E63-47ED-9C17-47D7A2FA3BF8}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="548000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+								<MusicSegment Name="NOCHE INTRO" ID="{DF8AAD89-C8EB-4E0B-9AEE-B1143124FAFA}" ShortID="405573579">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="15500.0000000154"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{6365AA4C-DE57-4AB3-9F15-FE63E17B8DE3}" ShortID="694392863">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{B2770315-64E0-4E5B-99A7-6DDA0F29F150}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{A54D1D8C-2D96-4D0B-9193-7B7F842DFE2A}">
+													<Language>SFX</Language>
+													<AudioFile>Brian Eno Ambient 1 Music for Airports Full Album.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937570950"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{94D4771C-1E8C-44ED-A44C-E4B39EE2A262}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{002C6E27-1EBD-46EB-8452-6B91952D9670}">
+																					<PropertyList>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="2310000.00000002"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="2325500.00000004"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="3716.3728504393"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="9169.36852818671"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-2310000.00000002"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Brian Eno Ambient 1 Music for Airports Full Album" ID="{A54D1D8C-2D96-4D0B-9193-7B7F842DFE2A}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{36FEA5BF-EAA2-4A71-BFB0-F0BDD815105D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2310</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2325.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{62F51CF0-B07E-4DF0-92DA-7CF72248667C}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2310</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2325.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{9A6DD5FD-2F60-40DD-93C4-E45BE4461D49}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>2310</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>2325.5</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{80D9306F-5332-434D-816B-AB8AC2EAF20C}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{1F340115-3107-4A70-912B-7E9EF6A38641}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="14000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="Bloque" ID="{643BA515-580A-41C0-B200-C43178D5ACF6}" WorkUnitID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{8CB87B2A-1EFF-43D6-A9CF-09E8ADE3A5F4}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="IM_MAÑANA" ID="{62D80B49-B7F3-48CC-9369-DD54EE5EA46D}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}" WorkUnitID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{D5B8AD34-4604-458D-9C47-853B1667CC46}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="IM_MEDIODIA" ID="{E29BECE2-9307-463E-B613-A01E7A3824A0}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Mediodia" ID="{B76B6B4B-4741-4EC6-A831-C14D4D01EF6A}" WorkUnitID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{CB75AF4C-523A-48E8-80D3-C8B20A5E540B}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="IM_NOCHE" ID="{A3A1643F-4966-43C6-8EF0-63839D32E9C6}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Noche" ID="{D78508F4-FD58-4DFF-943F-B01AA14BB003}" WorkUnitID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{9C7BE78F-83C3-458F-9463-00BC92156BB6}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="IM_TARDE" ID="{81E1727C-1A4B-4592-8C52-FC13E3DE0776}" WorkUnitID="{64320CFA-629D-43A4-AD76-86B28A5876C7}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Tarde" ID="{501E25FF-CD7A-461F-A529-F1619AA1BC48}" WorkUnitID="{6B8BA3D3-D52F-4285-A100-4BB297569CE6}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</InteractiveMusic>
+</WwiseDocument>

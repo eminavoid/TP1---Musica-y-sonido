@@ -53,6 +53,7 @@
 								</Sound>
 								<Sound Name="Vibrating Phone" ID="{7823A3C8-915F-4522-BBE0-EDB5ECA2920E}" ShortID="964281400">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 									</PropertyList>
 									<ReferenceList>
@@ -129,6 +130,9 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Cellphone Typing_02" ID="{A6CB20AB-66C1-49CE-B9B9-4880DBB83132}" ShortID="517359442">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -156,6 +160,9 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Cellphone Typing_01" ID="{F3E659F3-8E2D-4A44-B966-8D255123331C}" ShortID="247348338">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -183,6 +190,9 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Cellphone Typing_03" ID="{FB16A344-87F4-4C51-9BAC-B319EF301D0E}" ShortID="646029264">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -428,6 +438,9 @@
 						<Folder Name="Doors" ID="{A4F5CD81-8188-452B-AB0B-C545A2E553A9}" ShortID="555055160">
 							<ChildrenList>
 								<Sound Name="Door Knock 1" ID="{22D4E102-80C3-4706-8806-64A4641B3ED2}" ShortID="585349047">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -455,6 +468,9 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Door Knock 2" ID="{859B81D6-D073-4B0B-9375-478CB39D69FB}" ShortID="826237347">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -484,6 +500,7 @@
 								</Sound>
 								<Sound Name="Door Knock 3" ID="{6D4B8AEF-24A3-4E62-B2C2-F9290195A785}" ShortID="576091219">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Pitch" Type="int32">
 											<ValueList>
 												<Value>-500</Value>
@@ -566,6 +583,9 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Tap Water" ID="{E6943BE8-00AB-4828-BD0C-EAC57C789DDD}" ShortID="943715123">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
@@ -596,6 +616,7 @@
 								</Sound>
 								<Sound Name="Opening Tap 1" ID="{3663D3E9-0824-4CF5-B3E9-7117C65354FE}" ShortID="269720193">
 									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="1"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>40</Value>
@@ -1572,7 +1593,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Bus_Narrative" ID="{F98397A5-6585-4F2F-A440-2ECB6DDA295E}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+									<ObjectRef Name="Bus_Exterior_Puerta" ID="{CFCCDDF6-AE30-4275-BD86-F6559A32DB9A}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
