@@ -204,6 +204,19 @@
 						<CurrentSwitchRef Name="FS_Bath" ID="{806DC727-CDD2-4A3F-8EB2-5CE0D99FEF6C}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="FINAL" ID="{0B412083-0F9F-4B1C-B66B-62E1D346219D}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_SWITCH_MUSIC_interactive" ID="{2AA27C15-5429-49ED-998F-FE5586AEDE88}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="StartMenu" ID="{EFCF63C7-C737-4AB8-8A3C-421F874761E5}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>
