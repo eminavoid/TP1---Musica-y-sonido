@@ -59,6 +59,7 @@ Effect plug-ins	ID	Name	Type				Notes
 	113609807	RoomVerb (Custom)	Wwise RoomVerb			
 	402203899	RoomVerb (Custom)	Wwise RoomVerb			
 	430445542	RoomVerb (Custom)	Wwise RoomVerb			
+	2675251108	New_Peak_Limiter	Wwise Peak Limiter			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{46B3A684-5536-4EE5-6BCE-06832E8A776F}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{0C432FC5-7EFD-7C40-00F0-CABBB5BAFA90}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -18,21 +18,66 @@
 					<Plugin Id="402203899" Name="RoomVerb (Custom)" LibName="Wwise RoomVerb" LibId="7733251"/>
 					<Plugin Id="430445542" Name="RoomVerb (Custom)" LibName="Wwise RoomVerb" LibId="7733251"/>
 				</Custom>
+				<ShareSets>
+					<Plugin Id="2675251108" Name="New_Peak_Limiter" LibName="Wwise Peak Limiter" LibId="7208963"/>
+				</ShareSets>
 				<AudioDevices>
 					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
 					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
 				</AudioDevices>
 			</Plugins>
 			<Busses>
-				<Bus Id="1746463750" Name="Bus_UI"/>
+				<Bus Id="1746463750" Name="Bus_UI">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="2129813406" Name="Bus_Exterior"/>
-				<Bus Id="2339283397" Name="Bus_Footsteps"/>
-				<Bus Id="2905340110" Name="Bus_Narrative"/>
+				<Bus Id="2339283397" Name="Bus_Footsteps">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="2905340110" Name="Bus_Narrative">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="3207458576" Name="Bus_Interior"/>
-				<Bus Id="3501367136" Name="Bus_Ambience"/>
-				<Bus Id="3516513028" Name="Bus_Body"/>
-				<Bus Id="3670784133" Name="Bus_Foley"/>
-				<Bus Id="3803692087" Name="Master Audio Bus"/>
+				<Bus Id="3501367136" Name="Bus_Ambience">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3516513028" Name="Bus_Body">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3670784133" Name="Bus_Foley">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803692087" Name="Master Audio Bus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="4240519700" Name="Bus_Weather"/>
 			</Busses>
 			<AuxBusses>
@@ -59,6 +104,7 @@
 				</AuxBus>
 			</AuxBusses>
 			<GameParameters>
+				<GameParameter Id="474160833" Name="silencegenerator"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
@@ -250,7 +296,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{B6416A7E-655F-F6BD-04CC-1D33926D5273}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{061BF42D-22F8-4541-612F-B4623098F5AF}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -302,6 +348,10 @@
 					<ShortName>Vibrating Phone.wav</ShortName>
 					<CachePath>SFX/Vibrating Phone_AE227D84.wem</CachePath>
 				</File>
+				<File Id="170793488" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>soundreality-opening-door-411632.wav</ShortName>
+					<CachePath>SFX/soundreality-opening-door-411632_17298D54.wem</CachePath>
+				</File>
 				<File Id="182280207" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Window_Rattle_01.wav</ShortName>
 					<CachePath>SFX/AMB_Window_Rattle_01_3DBA5F6F.wem</CachePath>
@@ -309,10 +359,6 @@
 				<File Id="188434057" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps ceramic floor.wav</ShortName>
 					<CachePath>SFX/footsteps ceramic floor_37238737.wem</CachePath>
-				</File>
-				<File Id="190476444" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>AMB_Pipe_03.wav</ShortName>
-					<CachePath>SFX/AMB_Pipe_03_9E703CE8.wem</CachePath>
 				</File>
 				<File Id="201742303" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Breathing Boy.wav</ShortName>
@@ -333,6 +379,10 @@
 				<File Id="237469364" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Door Knock.wav</ShortName>
 					<CachePath>SFX/Door Knock_7EFA72EE.wem</CachePath>
+				</File>
+				<File Id="299400938" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>universfield-door-close-123784.wav</ShortName>
+					<CachePath>SFX/universfield-door-close-123784_475D8D2F.wem</CachePath>
 				</File>
 				<File Id="312103735" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps kitchen floor.wav</ShortName>
@@ -362,10 +412,6 @@
 					<ShortName>AMB_FridgeHum_Loop.wav</ShortName>
 					<CachePath>SFX/AMB_FridgeHum_Loop_E4D9E02E.wem</CachePath>
 				</File>
-				<File Id="435832146" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>AMB_Pipe_02.wav</ShortName>
-					<CachePath>SFX/AMB_Pipe_02_937C2DAE.wem</CachePath>
-				</File>
 				<File Id="457659233" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps ceramic floor.wav</ShortName>
 					<CachePath>SFX/footsteps ceramic floor_1FA466A8.wem</CachePath>
@@ -381,10 +427,6 @@
 				<File Id="479687266" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps wooden floor.wav</ShortName>
 					<CachePath>SFX/footsteps wooden floor_00BF1E50.wem</CachePath>
-				</File>
-				<File Id="493939856" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>AMB_Pipe_01.wav</ShortName>
-					<CachePath>SFX/AMB_Pipe_01_B9129779.wem</CachePath>
 				</File>
 				<File Id="506702057" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Window_Rattle_01.wav</ShortName>
@@ -458,6 +500,10 @@
 					<ShortName>AMB_Rain_Glass_Loop.wav</ShortName>
 					<CachePath>SFX/AMB_Rain_Glass_Loop_865D6775.wem</CachePath>
 				</File>
+				<File Id="671772157" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-opening-door-450444.wav</ShortName>
+					<CachePath>SFX/dragon-studio-opening-door-450444_F09E4CAB.wem</CachePath>
+				</File>
 				<File Id="677309243" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_TV_03.wav</ShortName>
 					<CachePath>SFX/AMB_TV_03_DAA7F708.wem</CachePath>
@@ -490,6 +536,10 @@
 					<ShortName>AMB_Birds_02.wav</ShortName>
 					<CachePath>SFX/AMB_Birds_02_AD2D4EFE.wem</CachePath>
 				</File>
+				<File Id="757043547" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-door-slam-478362.wav</ShortName>
+					<CachePath>SFX/dragon-studio-door-slam-478362_9361AAF6.wem</CachePath>
+				</File>
 				<File Id="773225561" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Door Knock.wav</ShortName>
 					<CachePath>SFX/Door Knock_07B457E3.wem</CachePath>
@@ -497,6 +547,14 @@
 				<File Id="776155942" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps ceramic floor.wav</ShortName>
 					<CachePath>SFX/footsteps ceramic floor_C4EF2964.wem</CachePath>
+				</File>
+				<File Id="781436494" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-close-door-382723.wav</ShortName>
+					<CachePath>SFX/dragon-studio-close-door-382723_4E5B3079.wem</CachePath>
+				</File>
+				<File Id="802035054" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-open-and-close-door-405453.wav</ShortName>
+					<CachePath>SFX/dragon-studio-open-and-close-door-405453_8BC30F25.wem</CachePath>
 				</File>
 				<File Id="822339559" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Car_01.wav</ShortName>
@@ -506,13 +564,17 @@
 					<ShortName>footsteps kitchen floor.wav</ShortName>
 					<CachePath>SFX/footsteps kitchen floor_A492B5C0.wem</CachePath>
 				</File>
+				<File Id="834437201" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-open-door-stock-sfx-454246.wav</ShortName>
+					<CachePath>SFX/dragon-studio-open-door-stock-sfx-454246_608C7AFE.wem</CachePath>
+				</File>
 				<File Id="848075312" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_City_Glass_Loop.wav</ShortName>
 					<CachePath>SFX/AMB_City_Glass_Loop_0150258B.wem</CachePath>
 				</File>
-				<File Id="886051520" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>AMB_Pipe_04.wav</ShortName>
-					<CachePath>SFX/AMB_Pipe_04_1D831F8B.wem</CachePath>
+				<File Id="867119326" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-open-and-close-door-405453.wav</ShortName>
+					<CachePath>SFX/dragon-studio-open-and-close-door-405453_75B6CB14.wem</CachePath>
 				</File>
 				<File Id="891806187" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Birds_04.wav</ShortName>
@@ -569,6 +631,8 @@
 			</Media>
 			<Plugins>
 				<Custom>
+					<Plugin Id="151824865" Name="Silence" LibName="Wwise Silence" LibId="6619138"/>
+					<Plugin Id="372654627" Name="Tone Generator" LibName="Wwise Tone Generator" LibId="6684674"/>
 					<Plugin Id="892146765" Name="Silence" LibName="Wwise Silence" LibId="6619138"/>
 					<Plugin Id="947561505" Name="Silence" LibName="Wwise Silence" LibId="6619138"/>
 					<Plugin Id="1003042527" Name="Silence" LibName="Wwise Silence" LibId="6619138"/>
@@ -576,67 +640,17 @@
 				</Custom>
 			</Plugins>
 			<Events>
-				<Event Id="1277602175" Name="Play_Amb_Departamento">
-					<MediaRefs>
-						<MediaRef Id="21439435"/>
-						<MediaRef Id="25985596"/>
-						<MediaRef Id="110935482"/>
-						<MediaRef Id="128933623"/>
-						<MediaRef Id="182280207"/>
-						<MediaRef Id="190476444"/>
-						<MediaRef Id="205126508"/>
-						<MediaRef Id="229534290"/>
-						<MediaRef Id="424878250"/>
-						<MediaRef Id="435832146"/>
-						<MediaRef Id="461092307"/>
-						<MediaRef Id="463230355"/>
-						<MediaRef Id="493939856"/>
-						<MediaRef Id="506702057"/>
-						<MediaRef Id="570082536"/>
-						<MediaRef Id="600869474"/>
-						<MediaRef Id="621769515"/>
-						<MediaRef Id="658313018"/>
-						<MediaRef Id="677309243"/>
-						<MediaRef Id="696984637"/>
-						<MediaRef Id="714336991"/>
-						<MediaRef Id="716756076"/>
-						<MediaRef Id="736717968"/>
-						<MediaRef Id="744892199"/>
-						<MediaRef Id="822339559"/>
-						<MediaRef Id="848075312"/>
-						<MediaRef Id="886051520"/>
-						<MediaRef Id="891806187"/>
-						<MediaRef Id="920365933"/>
-						<MediaRef Id="936530014"/>
-						<MediaRef Id="1013148861"/>
-					</MediaRefs>
-					<PluginRefs>
-						<Custom>
-							<PluginRef Id="947561505"/>
-						</Custom>
-					</PluginRefs>
-				</Event>
 				<Event Id="540337791" Name="Play_Amb_Exterior">
 					<MediaRefs>
 						<MediaRef Id="21439435"/>
-						<MediaRef Id="25985596"/>
-						<MediaRef Id="128933623"/>
-						<MediaRef Id="205126508"/>
-						<MediaRef Id="229534290"/>
-						<MediaRef Id="461092307"/>
 						<MediaRef Id="570082536"/>
-						<MediaRef Id="600869474"/>
 						<MediaRef Id="621769515"/>
 						<MediaRef Id="658313018"/>
-						<MediaRef Id="677309243"/>
-						<MediaRef Id="696984637"/>
-						<MediaRef Id="714336991"/>
 						<MediaRef Id="736717968"/>
 						<MediaRef Id="744892199"/>
 						<MediaRef Id="822339559"/>
 						<MediaRef Id="848075312"/>
 						<MediaRef Id="891806187"/>
-						<MediaRef Id="920365933"/>
 						<MediaRef Id="936530014"/>
 						<MediaRef Id="1013148861"/>
 					</MediaRefs>
@@ -651,18 +665,42 @@
 						<MediaRef Id="424878250"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="4196615621" Name="Play_Amb_Pipe">
-					<MediaRefs>
-						<MediaRef Id="190476444"/>
-						<MediaRef Id="435832146"/>
-						<MediaRef Id="493939856"/>
-						<MediaRef Id="886051520"/>
-					</MediaRefs>
-				</Event>
 				<Event Id="3226304444" Name="Play_Amb_RoomTone">
 					<MediaRefs>
 						<MediaRef Id="110935482"/>
 					</MediaRefs>
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="372654627"/>
+						</Custom>
+					</PluginRefs>
+				</Event>
+				<Event Id="3682023891" Name="Play_Amb_Vecino">
+					<MediaRefs>
+						<MediaRef Id="25985596"/>
+						<MediaRef Id="128933623"/>
+						<MediaRef Id="170793488"/>
+						<MediaRef Id="205126508"/>
+						<MediaRef Id="229534290"/>
+						<MediaRef Id="299400938"/>
+						<MediaRef Id="461092307"/>
+						<MediaRef Id="600869474"/>
+						<MediaRef Id="671772157"/>
+						<MediaRef Id="677309243"/>
+						<MediaRef Id="696984637"/>
+						<MediaRef Id="714336991"/>
+						<MediaRef Id="757043547"/>
+						<MediaRef Id="781436494"/>
+						<MediaRef Id="802035054"/>
+						<MediaRef Id="834437201"/>
+						<MediaRef Id="867119326"/>
+						<MediaRef Id="920365933"/>
+					</MediaRefs>
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="151824865"/>
+						</Custom>
+					</PluginRefs>
 				</Event>
 				<Event Id="3600981481" Name="Play_Amb_Window">
 					<MediaRefs>
@@ -708,6 +746,14 @@
 				<Event Id="851797159" Name="Play_Body_Heartbeat">
 					<MediaRefs>
 						<MediaRef Id="319833619"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1687576279" Name="Play_close_door_evento">
+					<MediaRefs>
+						<MediaRef Id="299400938"/>
+						<MediaRef Id="757043547"/>
+						<MediaRef Id="781436494"/>
+						<MediaRef Id="802035054"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="229106035" Name="Play_Door_Knock">
@@ -775,6 +821,14 @@
 						<MediaRef Id="1012462847"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="2346601499" Name="Play_open_door_evento">
+					<MediaRefs>
+						<MediaRef Id="170793488"/>
+						<MediaRef Id="671772157"/>
+						<MediaRef Id="834437201"/>
+						<MediaRef Id="867119326"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="2812341546" Name="Play_Phone_Buzz">
 					<MediaRefs>
 						<MediaRef Id="16562817"/>
@@ -823,11 +877,11 @@
 					</ActionSetSwitch>
 				</Event>
 				<Event Id="2507273887" Name="Play_Test_Clap"/>
-				<Event Id="3019483233" Name="Stop_Amb_Departamento"/>
 				<Event Id="1206997353" Name="Stop_Amb_Exterior"/>
 				<Event Id="3698312916" Name="Stop_Amb_Fridge"/>
 				<Event Id="778994523" Name="Stop_Amb_Pipe"/>
 				<Event Id="795754910" Name="Stop_Amb_RoomTone"/>
+				<Event Id="1150085353" Name="Stop_Amb_Vecino"/>
 				<Event Id="1740788359" Name="Stop_Amb_Window"/>
 				<Event Id="1499852393" Name="Stop_Body_Heartbeat"/>
 				<Event Id="1164288069" Name="Stop_Door_Knock"/>
@@ -855,6 +909,7 @@
 				</Event>
 			</Events>
 			<GameParameters>
+				<GameParameter Id="474160833" Name="silencegenerator"/>
 				<GameParameter Id="3087222841" Name="IntensidadViento"/>
 				<GameParameter Id="3761365308" Name="Impulsividad"/>
 			</GameParameters>
@@ -885,5 +940,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{DD5E2048-DD8F-0E6E-53E1-1B4B15AD1A23}</FileHash>
+	<FileHash>{229B8A9E-9411-3FE6-9CD4-E196D33C4129}</FileHash>
 </SoundBanksInfo>

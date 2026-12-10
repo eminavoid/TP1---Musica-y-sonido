@@ -85,6 +85,21 @@
 							</ObjectLists>
 						</AuxBus>
 					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{336C8099-AD5C-4EF7-A29E-45F36262D2AE}" ShortID="682887811">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_Body" ID="{91B7ABD5-E4B9-4918-AC36-CE3991DF15C1}">
 					<ReferenceList>
@@ -92,6 +107,21 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{CC37D9B4-7006-4EE1-BA70-FECA49946678}" ShortID="704113613">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_Footsteps" ID="{37B4D9C6-FD79-4C36-A950-3BDC890F1DD2}">
 					<ReferenceList>
@@ -99,6 +129,21 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{B484B8AD-DC25-45B6-A6A6-389155E46003}" ShortID="919574614">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_Foley" ID="{0438D8B3-269A-424C-A82F-22B0F4D1A639}">
 					<ReferenceList>
@@ -131,6 +176,41 @@
 							</CustomState>
 						</CustomStateList>
 					</StateInfo>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{5D1C7FA5-FF67-47AF-A009-E4DC24535FA4}" ShortID="249581501">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
+													<CustomState Name="" ID="{2658AE2F-BCE8-434B-8122-3B0A330965CB}" ShortID="460644083"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Dormitorio" ID="{53C2E841-6BDF-4292-80EC-B5FD0E76C758}"/>
+													<CustomState Name="" ID="{649AFF44-DBF5-443E-90B9-DA0E4656B8EF}" ShortID="417644375"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+													<CustomState Name="" ID="{F7BCC255-7BA5-4037-B2E8-716C5B9369DE}" ShortID="373949532"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="None" ID="{F4FFFC90-020C-459B-B18F-3606AD91116D}"/>
+													<CustomState Name="" ID="{0A929805-AB7A-4C6C-9125-05DDE3F39CDE}" ShortID="256499795"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_Narrative" ID="{F98397A5-6585-4F2F-A440-2ECB6DDA295E}">
 					<ReferenceList>
@@ -138,6 +218,21 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{ECB7F039-8B4E-45EF-8BE2-AB651F2FC28C}" ShortID="824371819">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_Ambience" ID="{874C49F4-AF02-478C-A814-04CA5AD0ABC8}">
 					<ReferenceList>
@@ -169,17 +264,17 @@
 																<PointList>
 																	<Point>
 																		<XPos>0</XPos>
-																		<YPos>0</YPos>
+																		<YPos>20</YPos>
 																		<Flags>5</Flags>
 																	</Point>
 																	<Point>
 																		<XPos>25</XPos>
-																		<YPos>0</YPos>
+																		<YPos>20</YPos>
 																		<Flags>0</Flags>
 																	</Point>
 																	<Point>
 																		<XPos>100</XPos>
-																		<YPos>50</YPos>
+																		<YPos>60</YPos>
 																		<Flags>37</Flags>
 																	</Point>
 																</PointList>
@@ -236,10 +331,65 @@
 											</RTPC>
 										</Local>
 									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{0C5202EE-701C-4374-B7E7-41A194B5CBCA}" ShortID="372048272">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{F8A7139C-6F67-49D6-A8A5-C01B8ABC60FF}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="65537"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>20</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>20</YPos>
+																		<Flags>0</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>60</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
 								</ObjectList>
 							</ObjectLists>
 						</Bus>
 					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{AFFF76E2-55C1-4EB3-B869-6351101AE7BC}" ShortID="863853351">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 				<Bus Name="Bus_UI" ID="{A964B0E5-302D-4525-B37E-91C0B7FE8866}">
 					<ReferenceList>
@@ -247,6 +397,21 @@
 							<ObjectRef Name="System" ID="{031F396B-1654-41BD-B399-1DD8A8E13FD2}" WorkUnitID="{A63B07D0-48AB-4DCC-B9D9-2E0CF2A3B9DE}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{4C164F98-D14A-4033-B70B-0A76D3C4AF19}" ShortID="301962220">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+												<ObjectRef Name="New_Peak_Limiter" ID="{28BD7FAD-8EF7-4A4A-B815-7EED9ED8E3E3}" WorkUnitID="{22AD4C03-540C-4EDA-9FD4-D63A24A2118E}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

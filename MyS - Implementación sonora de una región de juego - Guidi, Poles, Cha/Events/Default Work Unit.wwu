@@ -3,22 +3,8 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}">
+				<Event Name="Play_Amb_Vecino" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}">
 					<ChildrenList>
-						<Action Name="" ID="{AB5855EE-A3F2-4822-9371-D3A2429C3460}" ShortID="73073921">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_FridgeHum_Loop" ID="{2363842C-1FB4-4128-806F-6EC41F49DF9C}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{D24FD8A9-57FE-403C-90DF-024B322F90C0}" ShortID="25753067">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_RoomTone_Loop" ID="{1CFEDD08-6A15-4C3E-B0CF-482DDDFFBC97}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 						<Action Name="" ID="{BA8FF37F-60C3-463D-9AF3-CB83C33EC17D}" ShortID="394818399">
 							<ReferenceList>
 								<Reference Name="Target">
@@ -33,13 +19,6 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="" ID="{F600CD77-5ADF-42B3-ACE1-5A1AF0FFDFB5}" ShortID="114771471">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 						<Action Name="" ID="{8E2E0481-6F70-4C43-8E7E-BC46B82F182C}" ShortID="83471119">
 							<ReferenceList>
 								<Reference Name="Target">
@@ -47,60 +26,17 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{3B8BCE71-4D9A-493E-AD06-CFB852953E6E}" ShortID="539303676">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Sequence_Door" ID="{6AAA67B5-7DE3-4884-9AF4-1C7F18F86597}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Stop_Amb_Departamento" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}">
+				<Event Name="Stop_Amb_Vecino" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}">
 					<ChildrenList>
-						<Action Name="" ID="{5A64E4AC-1FA8-4924-97E9-9C81CD135A3E}" ShortID="489145180">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_City_Glass_Loop" ID="{2F33CEDC-7E65-4FAE-8F75-3561879E65A8}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{38B9FD28-90DD-4B41-B815-0AD9E4266670}" ShortID="879070499">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_FridgeHum_Loop" ID="{2363842C-1FB4-4128-806F-6EC41F49DF9C}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{039B067A-0E61-4E7C-8D82-91FCFDD77766}" ShortID="398058883">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_RoomTone_Loop" ID="{1CFEDD08-6A15-4C3E-B0CF-482DDDFFBC97}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{6CE18BD4-290E-45E9-ADA7-2383CC999E39}" ShortID="587322396">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Birds" ID="{1C8B3FA8-E4C3-4221-8B3A-91088AE4D3C2}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{9F55ACA9-F8F2-4F10-808C-00CACC339501}" ShortID="675358779">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Car" ID="{311FE462-24C0-44A5-96BE-8E01C54038E9}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 						<Action Name="" ID="{3AA6E8B0-7F3E-4D05-A66F-AA8FDC15C85F}" ShortID="296236213">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
@@ -121,16 +57,6 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="" ID="{5ABCF6B4-73E4-4C42-ADC0-69DE6585576D}" ShortID="223748779">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 						<Action Name="" ID="{F39B35B9-FC0C-4C96-A713-FC7CF92702A5}" ShortID="592226782">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
@@ -138,36 +64,6 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="AMB_TV" ID="{5CA0699C-2AA0-458C-BD8B-35A5DD9BFDD0}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{BF77A81B-918F-417B-A706-8EF74790B729}" ShortID="1040001812">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Window_Rattle" ID="{336DE5D6-E05E-42A1-BD3E-8BA05294C57A}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{C94C4700-864B-4983-8517-830D416FF9F8}" ShortID="909367732">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Rain_Glass_Loop" ID="{6F9BD9CB-08DA-468D-B090-F5DCB66A43EE}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{5A4D335C-9E35-4ECE-A65F-4CFCBE12FABC}" ShortID="214960008">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Wind_Window_Loop" ID="{7ECFFF4C-3412-4CFC-BB47-A1CE8879EF4B}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -454,36 +350,6 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
-						<Action Name="Stop" ID="{7F1F00F1-F05E-4A9C-9BD3-902989E0929A}" ShortID="255685452">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Dog" ID="{4C654C1A-98EF-4A13-9B9F-C2C977A01026}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="Stop" ID="{B7E3D429-357C-4B04-A39D-C572AF7446EE}" ShortID="467801827">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Laugh" ID="{ACED1EA8-CDF7-479C-B3F6-116B0DE7D47A}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="Stop" ID="{3AB90FDC-D5B0-49A5-8AE9-4EA96DFC1D3A}" ShortID="699069169">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_TV" ID="{5CA0699C-2AA0-458C-BD8B-35A5DD9BFDD0}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
 						<Action Name="Stop" ID="{93955C33-76CD-4232-A3B6-7BD638CA88B9}" ShortID="83614851">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
@@ -556,17 +422,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_Amb_Pipe" ID="{532D6ACD-1AD7-4224-B188-EEA95035CF19}">
-					<ChildrenList>
-						<Action Name="Play" ID="{8CFBFA81-EE67-4BF3-8649-41CF14363B43}" ShortID="797556212">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="AMB_Pipe" ID="{E0D2736A-B381-4F32-B091-32A53223F7B3}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Stop_Amb_Pipe" ID="{D84E44A6-8D3E-4CAC-9FE9-7EA0F55EC382}">
 					<ChildrenList>
 						<Action Name="Stop" ID="{ECFBF9AC-2ED9-4741-BD98-ADF2631E7A35}" ShortID="41039566">
@@ -590,6 +445,13 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{1EA79DF1-4B35-4DD4-8440-8F70D9FC61D5}" ShortID="1339685">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Sequence_Ambience" ID="{13F72B5F-596D-4535-8536-0F886B7E8361}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 					</ChildrenList>
 				</Event>
 				<Event Name="Stop_Amb_RoomTone" ID="{028C9D45-E9DA-4C28-A2F8-17484F23EE14}">
@@ -601,6 +463,28 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="AMB_RoomTone_Loop" ID="{1CFEDD08-6A15-4C3E-B0CF-482DDDFFBC97}" WorkUnitID="{004EAB81-2CA2-40AC-83D4-E42D656FEAA0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_open_door_evento" ID="{89AA7791-7C91-464C-800C-3518ABA6CE0A}">
+					<ChildrenList>
+						<Action Name="" ID="{8F820E47-155C-4D4D-940C-D0C31B5963CA}" ShortID="692498898">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Random_Open" ID="{B9DE58EC-16D0-454A-9F11-AF34A918B55D}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_close_door_evento" ID="{CF75BBE7-9E67-41F3-B0DF-3EA9219594D0}">
+					<ChildrenList>
+						<Action Name="" ID="{7C596AA4-E467-43EF-AFD4-6F22C02D8170}" ShortID="284650128">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Random_Close" ID="{9556E1E6-96C7-4816-B850-DD1195E5463E}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

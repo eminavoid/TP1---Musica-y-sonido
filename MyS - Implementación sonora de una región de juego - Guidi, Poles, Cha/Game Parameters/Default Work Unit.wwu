@@ -13,6 +13,7 @@
 						<Property Name="InitialValue" Type="Real64" Value="15"/>
 					</PropertyList>
 				</GameParameter>
+				<GameParameter Name="silencegenerator" ID="{EA1DA7DB-A9AB-4130-A623-40592C77C8F3}"/>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

@@ -14,11 +14,11 @@
 							<Position X="0" Y="1"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<ObjectRef Name="Play_Amb_Vecino" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
 							<Position X="1" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Stop_Amb_Departamento" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<ObjectRef Name="Stop_Amb_Vecino" ID="{FAECB605-27AE-4BD0-AE8D-1C18C73D0FD0}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
 							<Position X="1" Y="1"/>
 						</Module>
 						<Module>
@@ -61,22 +61,34 @@
 							<ObjectRef Name="Play_Phone_Notify" ID="{60BC3B75-F885-4084-A8E5-85CEFF26FA89}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
 							<Position X="6" Y="1"/>
 						</Module>
+						<Module>
+							<ObjectRef Name="Play_Amb_Exterior" ID="{D0F04519-6CA6-46AB-AFC8-EA14ACFA4C6A}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="7" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Amb_Exterior" ID="{1B4FC72D-7D59-41EB-B0EC-96740BEB5C84}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<Position X="7" Y="1"/>
+						</Module>
 					</ModuleList>
 					<RTPCValueList ShowAll="true">
 						<RTPCValue>
+							<GameParameterRef Name="silencegenerator" ID="{EA1DA7DB-A9AB-4130-A623-40592C77C8F3}"/>
+							<Value>50</Value>
+						</RTPCValue>
+						<RTPCValue>
 							<GameParameterRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}"/>
-							<Value>100</Value>
+							<Value>6.49484536082474</Value>
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
-							<Value>0</Value>
+							<Value>17</Value>
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Lluvia" ID="{F0E0EDF5-0F3D-4EA2-AA63-303CA1FF8B01}"/>
+						<CurrentStateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
 						<CurrentStateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
-						<CurrentStateRef Name="Girls" ID="{6BEBD53F-B5F2-4F88-AEF9-4548FFFA7B15}"/>
-						<CurrentStateRef Name="Bath" ID="{54E0E1D6-3D94-42E5-921F-4285A2D104C0}"/>
+						<CurrentStateRef Name="Boy" ID="{47652E97-5196-4D21-9D2B-69F9AF8F13AD}"/>
+						<CurrentStateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
 						<CurrentSwitchRef Name="Open" ID="{4AA2C642-113C-4124-9E9A-83E95FB7D272}"/>
@@ -86,7 +98,7 @@
 				<SoundcasterSession Name="Punctual Soundcaster" ID="{B6D331C1-4F45-427E-8750-896D2F5D60E2}">
 					<ModuleList>
 						<Module>
-							<ObjectRef Name="Play_Amb_Departamento" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
+							<ObjectRef Name="Play_Amb_Vecino" ID="{34E0331E-55A9-4D48-9343-B2BCCE3B4E47}" WorkUnitID="{17DFDF37-B506-4902-B03F-2A4CCAFD067B}"/>
 							<Position X="0" Y="0"/>
 						</Module>
 					</ModuleList>

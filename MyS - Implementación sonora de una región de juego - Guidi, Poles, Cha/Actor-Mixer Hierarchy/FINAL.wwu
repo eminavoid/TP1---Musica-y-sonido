@@ -3,74 +3,18 @@
 	<AudioObjects>
 		<WorkUnit Name="FINAL" ID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}" PersistMode="Standalone">
 			<ChildrenList>
-				<RandomSequenceContainer Name="Sequence_Ambience" ID="{13F72B5F-596D-4535-8536-0F886B7E8361}" ShortID="968917906">
-					<PropertyList>
-						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-						<Property Name="RandomOrSequence" Type="int16" Value="0"/>
-					</PropertyList>
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<Sound Name="ambience" ID="{EFCC3101-6394-43F7-9C00-71673DF8CEFE}" ShortID="776475486">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-								<Property Name="Lowpass" Type="int16">
-									<ValueList>
-										<Value>80</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>10</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<SourcePlugin Name="Tone Generator" ID="{FEC87329-5347-4071-8C2C-44CC8642F5A3}" ShortID="372654627" PluginName="Wwise Tone Generator" CompanyID="0" PluginID="102">
-									<PropertyList>
-										<Property Name="WaveType" Type="int32" Value="5"/>
-									</PropertyList>
-									<Language>SFX</Language>
-								</SourcePlugin>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Tone Generator" ID="{FEC87329-5347-4071-8C2C-44CC8642F5A3}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-					</ChildrenList>
-					<ObjectLists>
-						<ObjectList Name="Playlist">
-							<Reference>
-								<ObjectRef Name="ambience" ID="{EFCC3101-6394-43F7-9C00-71673DF8CEFE}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
-							</Reference>
-						</ObjectList>
-					</ObjectLists>
-				</RandomSequenceContainer>
 				<RandomSequenceContainer Name="Sequence_Door" ID="{6AAA67B5-7DE3-4884-9AF4-1C7F18F86597}" ShortID="23363182">
 					<PropertyList>
+						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
-						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.5">
+						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64">
 							<ModifierList>
 								<ModifierInfo>
 									<Modifier Name="" ID="{23F0040D-F928-4FD1-893C-F1F48EA609A4}">
 										<PropertyList>
 											<Property Name="Enabled" Type="bool" Value="True"/>
-											<Property Name="Max" Type="Real64" Value="0.5"/>
+											<Property Name="Max" Type="Real64" Value="1"/>
 											<Property Name="Min" Type="Real64" Value="-0.5"/>
 										</PropertyList>
 									</Modifier>
@@ -82,10 +26,10 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+							<ObjectRef Name="Bus_Interior" ID="{C0CB8E9B-83C6-4252-B030-6908E2C9FFDF}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -95,10 +39,10 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -112,10 +56,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -151,10 +95,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -185,10 +129,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -223,10 +167,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -256,10 +200,10 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -273,10 +217,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -312,10 +256,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -351,10 +295,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -389,10 +333,10 @@
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -417,6 +361,66 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<Sound Name="silence" ID="{0CAA992B-8D40-4505-A848-E3AD14A3A92A}" ShortID="901072931">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{E457FCCD-6051-4891-B003-9058108EEA3A}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<SourcePlugin Name="Silence" ID="{55AF79FB-CA34-4B8D-B887-4FC8BCBE7C22}" ShortID="151824865" PluginName="Wwise Silence" CompanyID="0" PluginID="101">
+									<PropertyList>
+										<Property Name="Length" Type="Real32" Value="5"/>
+									</PropertyList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{0B548461-A1E5-4047-B26C-E5F4A3EC8AF1}" ShortID="643450039">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Length"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="silencegenerator" ID="{EA1DA7DB-A9AB-4130-A623-40592C77C8F3}" WorkUnitID="{AAF115CA-7000-42C5-B455-4D645658337B}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{51456FAE-917F-43BF-AAFB-4E8E677AD242}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>10</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>60</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<Language>SFX</Language>
+								</SourcePlugin>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Silence" ID="{55AF79FB-CA34-4B8D-B887-4FC8BCBE7C22}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 					<ObjectLists>
 						<ObjectList Name="Playlist">
@@ -425,69 +429,6 @@
 							</Reference>
 							<Reference>
 								<ObjectRef Name="Random_Close" ID="{9556E1E6-96C7-4816-B850-DD1195E5463E}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
-							</Reference>
-						</ObjectList>
-					</ObjectLists>
-				</RandomSequenceContainer>
-				<RandomSequenceContainer Name="Phone_Vibration" ID="{45554336-02EC-472E-919F-2181AF5BCD8E}" ShortID="525691977">
-					<PropertyList>
-						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-						<Property Name="RandomOrSequence" Type="int16" Value="0"/>
-					</PropertyList>
-					<ReferenceList>
-						<Reference Name="Conversion">
-							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
-						</Reference>
-						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
-						</Reference>
-					</ReferenceList>
-					<ChildrenList>
-						<Sound Name="phone" ID="{9FC41ED2-8EBF-4BE1-8EA7-B28C4259DCCE}" ShortID="379661679">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-								<Property Name="Lowpass" Type="int16">
-									<ValueList>
-										<Value>30</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-20</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{DD394D54-0A16-41FC-8EBC-699DB77F58E6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9A74174A-278D-448E-94BD-1465A2C52133}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="son_duquotidient-vibration-telephone-391097" ID="{4FBDD2DA-4635-4433-851D-BAC7E2FF243B}">
-									<PropertyList>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="1.52702608695652"/>
-										<Property Name="TrimEnd" Type="Real64" Value="17.4080973913044"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>son_duquotidient-vibration-telephone-391097.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="119631974"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="son_duquotidient-vibration-telephone-391097" ID="{4FBDD2DA-4635-4433-851D-BAC7E2FF243B}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-					</ChildrenList>
-					<ObjectLists>
-						<ObjectList Name="Playlist">
-							<Reference>
-								<ObjectRef Name="phone" ID="{9FC41ED2-8EBF-4BE1-8EA7-B28C4259DCCE}" WorkUnitID="{C3A64EB0-CAC7-4FBC-A035-A88367325956}"/>
 							</Reference>
 						</ObjectList>
 					</ObjectLists>
