@@ -83,6 +83,10 @@
 							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
 							<Value>100</Value>
 						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Menu" ID="{FB57B270-F680-4806-9DB4-35C4094B4F4F}"/>
+							<Value>0</Value>
+						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
 						<CurrentStateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>

@@ -14,6 +14,12 @@
 					</PropertyList>
 				</GameParameter>
 				<GameParameter Name="silencegenerator" ID="{EA1DA7DB-A9AB-4130-A623-40592C77C8F3}"/>
+				<GameParameter Name="Menu" ID="{FB57B270-F680-4806-9DB4-35C4094B4F4F}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+					</PropertyList>
+				</GameParameter>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

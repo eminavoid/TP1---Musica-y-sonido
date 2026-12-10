@@ -30,6 +30,7 @@ Game Parameter	ID	Name			Wwise Object Path	Notes
 	1970351858	Fabric			\Factory Acoustic Textures\Textures\Fabric	
 	2058049674	Wood			\Factory Acoustic Textures\Textures\Wood	
 	2412606308	Carpet			\Factory Acoustic Textures\Textures\Carpet	
+	2607556080	Menu			\Default Work Unit\Menu	
 	2637588553	Tile			\Factory Acoustic Textures\Textures\Tile	
 	2928161104	Curtains			\Factory Acoustic Textures\Textures\Curtains	
 	3195498748	Cork_Tiles			\Factory Acoustic Textures\Textures\Cork_Tiles	
@@ -40,6 +41,7 @@ Game Parameter	ID	Name			Wwise Object Path	Notes
 
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	1026732254	Bus_Exterior_Ventana			\Default Work Unit\Bus_Ambience\Bus_Exterior_Ventana	
+	1606985186	Bus_Musica			\Default Work Unit\Bus_Musica	
 	1746463750	Bus_UI			\Default Work Unit\Bus_UI	
 	2339283397	Bus_Footsteps			\Default Work Unit\Bus_Footsteps	
 	2905340110	Bus_Narrative			\Default Work Unit\Bus_Narrative	

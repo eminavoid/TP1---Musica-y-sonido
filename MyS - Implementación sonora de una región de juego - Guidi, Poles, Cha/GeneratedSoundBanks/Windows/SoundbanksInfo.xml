@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{AF8BA1FB-6B53-5948-7F06-6FB0F56A6A59}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{D068EAB8-2F59-1701-3F22-3B82A9DBE7D6}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -28,6 +28,13 @@
 			</Plugins>
 			<Busses>
 				<Bus Id="1026732254" Name="Bus_Exterior_Ventana"/>
+				<Bus Id="1606985186" Name="Bus_Musica">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2675251108"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="1746463750" Name="Bus_UI">
 					<PluginRefs>
 						<ShareSets>
@@ -109,6 +116,7 @@
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
+				<GameParameter Id="2607556080" Name="Menu"/>
 				<GameParameter Id="2648548617" Name="SS_Air_Month"/>
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall"/>
 				<GameParameter Id="3074696722" Name="SS_Air_Size"/>
@@ -153,6 +161,14 @@
 				</StateGroup>
 			</StateGroups>
 			<SwitchGroups>
+				<SwitchGroup Id="207908541" Name="Time_of_Day">
+					<Switches>
+						<Switch Id="1011622525" Name="night"/>
+						<Switch Id="1211181101" Name="midday"/>
+						<Switch Id="1924633667" Name="morning"/>
+						<Switch Id="4148762606" Name="afternnon"/>
+					</Switches>
+				</SwitchGroup>
 				<SwitchGroup Id="845985344" Name="Tap">
 					<Switches>
 						<Switch Id="1451272583" Name="Close"/>
@@ -297,7 +313,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{526FE549-1329-9A27-EDF1-E945B16D26C6}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{3900AB9F-A5D6-25E2-F541-CBF4F6C61F41}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -336,6 +352,10 @@
 				<File Id="131202824" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps carpet floor.wav</ShortName>
 					<CachePath>SFX/footsteps carpet floor_6DF43A52.wem</CachePath>
+				</File>
+				<File Id="143564196" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Brian Eno An Ending Ascent Remastered 2019.wav</ShortName>
+					<CachePath>SFX/Brian Eno An Ending Ascent Remastered 2019_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="145445760" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Tap Water.wav</ShortName>
@@ -436,6 +456,10 @@
 				<File Id="519544751" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps wooden floor.wav</ShortName>
 					<CachePath>SFX/footsteps wooden floor_204CADD3.wem</CachePath>
+				</File>
+				<File Id="522546279" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>dragon-studio-slow-cinematic-clock-ticking-357979.wav</ShortName>
+					<CachePath>SFX/dragon-studio-slow-cinematic-clock-ticking-357979_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="525557055" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps kitchen floor.wav</ShortName>
@@ -604,6 +628,10 @@
 				<File Id="936530014" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>AMB_Car_03.wav</ShortName>
 					<CachePath>SFX/AMB_Car_03_B9624ABB.wem</CachePath>
+				</File>
+				<File Id="937570950" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Brian Eno Ambient 1 Music for Airports Full Album.wav</ShortName>
+					<CachePath>SFX/Brian Eno Ambient 1 Music for Airports Full Album_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="962605423" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Breathing Boy.wav</ShortName>
@@ -877,6 +905,37 @@
 						<ActionSetSwitchEntry GroupId="845985344" Id="3072142513" Name="Open"/>
 					</ActionSetSwitch>
 				</Event>
+				<Event Id="587709175" Name="Play_SWITCH_MUSIC_interactive">
+					<MediaRefs>
+						<MediaRef Id="522546279"/>
+					</MediaRefs>
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="3308566891"/>
+							<MediaRefs>
+								<MediaRef Id="937570950"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="734784105"/>
+							<MediaRefs>
+								<MediaRef Id="143564196"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="4176494834"/>
+							<MediaRefs>
+								<MediaRef Id="937570950"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="310846793" Id="1375049667"/>
+							<MediaRefs>
+								<MediaRef Id="937570950"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
 				<Event Id="2507273887" Name="Play_Test_Clap"/>
 				<Event Id="1206997353" Name="Stop_Amb_Exterior"/>
 				<Event Id="3698312916" Name="Stop_Amb_Fridge"/>
@@ -907,6 +966,7 @@
 						<ActionSetSwitchEntry GroupId="845985344" Id="1451272583" Name="Close"/>
 					</ActionSetSwitch>
 				</Event>
+				<Event Id="3273257225" Name="Stop_SWITCH_MUSIC_interactive"/>
 			</Events>
 			<GameParameters>
 				<GameParameter Id="474160833" Name="silencegenerator"/>
@@ -914,6 +974,15 @@
 				<GameParameter Id="3761365308" Name="Impulsividad"/>
 			</GameParameters>
 			<StateGroups>
+				<StateGroup Id="310846793" Name="Bloque">
+					<States>
+						<State Id="734784105" Name="Mediodia"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="1375049667" Name="Tarde"/>
+						<State Id="3308566891" Name="Manana"/>
+						<State Id="4176494834" Name="Noche"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="1776943274" Name="Gender">
 					<States>
 						<State Id="546945281" Name="Boy"/>
@@ -940,5 +1009,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{420C2D8F-159B-FFC0-82B8-D7B2A14595A5}</FileHash>
+	<FileHash>{26A764D5-37FD-D9B1-460A-3E6DECEA4A45}</FileHash>
 </SoundBanksInfo>
