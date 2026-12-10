@@ -148,7 +148,9 @@
 						<State Id="734784105" Name="Mediodia"/>
 						<State Id="748895195" Name="None"/>
 						<State Id="1375049667" Name="Tarde"/>
+						<State Id="1377382797" Name="Briefing"/>
 						<State Id="3308566891" Name="Manana"/>
+						<State Id="3944636910" Name="StartMenu"/>
 						<State Id="4176494834" Name="Noche"/>
 					</States>
 				</StateGroup>
@@ -313,7 +315,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{2C1C0BD9-21E9-6568-C073-1B191A90C695}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{7380324C-2221-463D-3FFB-0B42996348E4}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -979,7 +981,9 @@
 						<State Id="734784105" Name="Mediodia"/>
 						<State Id="748895195" Name="None"/>
 						<State Id="1375049667" Name="Tarde"/>
+						<State Id="1377382797" Name="Briefing"/>
 						<State Id="3308566891" Name="Manana"/>
+						<State Id="3944636910" Name="StartMenu"/>
 						<State Id="4176494834" Name="Noche"/>
 					</States>
 				</StateGroup>
@@ -1009,5 +1013,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{7C7FB4C4-F545-2C39-AB04-3626DCE1B9A3}</FileHash>
+	<FileHash>{7A629697-41E6-32D6-1F50-65DB2BBF0553}</FileHash>
 </SoundBanksInfo>
