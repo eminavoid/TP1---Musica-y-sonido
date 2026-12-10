@@ -4,6 +4,13 @@
 		<WorkUnit Name="INTERACTIVE MUSIC FINAL" ID="{64320CFA-629D-43A4-AD76-86B28A5876C7}" PersistMode="Standalone">
 			<ChildrenList>
 				<MusicSwitchContainer Name="SWITCH_MUSIC" ID="{C14C917E-8879-4468-B2CC-CAFC3B2EFE0E}" ShortID="213241326">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{528ABF92-655C-4C7D-B801-D5C75061F8CE}"/>

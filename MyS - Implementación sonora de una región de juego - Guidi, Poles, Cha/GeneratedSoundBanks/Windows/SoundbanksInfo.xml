@@ -313,7 +313,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{3900AB9F-A5D6-25E2-F541-CBF4F6C61F41}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{2C1C0BD9-21E9-6568-C073-1B191A90C695}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -1009,5 +1009,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{26A764D5-37FD-D9B1-460A-3E6DECEA4A45}</FileHash>
+	<FileHash>{7C7FB4C4-F545-2C39-AB04-3626DCE1B9A3}</FileHash>
 </SoundBanksInfo>

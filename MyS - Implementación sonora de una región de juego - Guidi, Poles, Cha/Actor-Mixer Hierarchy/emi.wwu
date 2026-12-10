@@ -6,6 +6,11 @@
 				<SwitchContainer Name="FootSteps Switch" ID="{EFE78811-6A57-4F12-BAC7-7366C9E4951A}" ShortID="251719767">
 					<PropertyList>
 						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Attenuation">
