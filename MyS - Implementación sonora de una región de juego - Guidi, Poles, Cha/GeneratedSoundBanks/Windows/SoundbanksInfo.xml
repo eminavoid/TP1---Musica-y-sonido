@@ -315,7 +315,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{F19763B7-C6A6-85A0-D529-18F4E8AB6325}">
+		<SoundBank Id="2056378051" Type="User" Language="SFX" Hash="{118E36C0-A531-55C4-A859-3CE156E10C73}">
 			<ShortName>Departamento</ShortName>
 			<Path>Departamento.bnk</Path>
 			<Media>
@@ -675,7 +675,7 @@
 				</Custom>
 			</Plugins>
 			<Events>
-				<Event Id="540337791" Name="Play_Amb_Exterior">
+				<Event Id="540337791" Name="Play_Amb_Exterior" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="21439435"/>
 						<MediaRef Id="570082536"/>
@@ -695,12 +695,12 @@
 						</Custom>
 					</PluginRefs>
 				</Event>
-				<Event Id="1599993042" Name="Play_Amb_Fridge">
+				<Event Id="1599993042" Name="Play_Amb_Fridge" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="424878250"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="3226304444" Name="Play_Amb_RoomTone">
+				<Event Id="3226304444" Name="Play_Amb_RoomTone" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="110935482"/>
 					</MediaRefs>
@@ -710,7 +710,7 @@
 						</Custom>
 					</PluginRefs>
 				</Event>
-				<Event Id="3682023891" Name="Play_Amb_Vecino">
+				<Event Id="3682023891" Name="Play_Amb_Vecino" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="25985596"/>
 						<MediaRef Id="128933623"/>
@@ -737,7 +737,7 @@
 						</Custom>
 					</PluginRefs>
 				</Event>
-				<Event Id="3600981481" Name="Play_Amb_Window">
+				<Event Id="3600981481" Name="Play_Amb_Window" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="182280207"/>
 						<MediaRef Id="463230355"/>
@@ -745,7 +745,7 @@
 						<MediaRef Id="716756076"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="3744597475" Name="Play_Body_Breath">
+				<Event Id="3744597475" Name="Play_Body_Breath" DurationType="OneShot" DurationMin="3.802056" DurationMax="3.8915834">
 					<SwitchContainers>
 						<SwitchContainer>
 							<SwitchValue GroupType="State" GroupId="1776943274" Id="1667378046"/>
@@ -773,12 +773,12 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
-				<Event Id="851797159" Name="Play_Body_Heartbeat">
+				<Event Id="851797159" Name="Play_Body_Heartbeat" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="319833619"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1687576279" Name="Play_close_door_evento">
+				<Event Id="1687576279" Name="Play_close_door_evento" DurationType="OneShot" DurationMin="0.57469386" DurationMax="1.6979592">
 					<MediaRefs>
 						<MediaRef Id="299400938"/>
 						<MediaRef Id="757043547"/>
@@ -786,14 +786,14 @@
 						<MediaRef Id="802035054"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="229106035" Name="Play_Door_Knock">
+				<Event Id="229106035" Name="Play_Door_Knock" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="237469364"/>
 						<MediaRef Id="575278212"/>
 						<MediaRef Id="773225561"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1602358412" Name="Play_Footstep">
+				<Event Id="1602358412" Name="Play_Footstep" DurationType="OneShot" DurationMin="0.16073453" DurationMax="0.43973657">
 					<AuxBusRefs>
 						<AuxBusRef Id="1908702860" Name="Aux_Reverb_Estar"/>
 						<AuxBusRef Id="2402408319" Name="Aux_Reverb_Dormitorio"/>
@@ -846,12 +846,12 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
-				<Event Id="4074999714" Name="Play_Laptop_Notify">
+				<Event Id="4074999714" Name="Play_Laptop_Notify" DurationType="OneShot" DurationMin="1.1755102" DurationMax="1.1755102">
 					<MediaRefs>
 						<MediaRef Id="1012462847"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="2346601499" Name="Play_open_door_evento">
+				<Event Id="2346601499" Name="Play_open_door_evento" DurationType="OneShot" DurationMin="0.72313046" DurationMax="2.52">
 					<MediaRefs>
 						<MediaRef Id="170793488"/>
 						<MediaRef Id="671772157"/>
@@ -859,7 +859,7 @@
 						<MediaRef Id="867119326"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="2812341546" Name="Play_Phone_Buzz">
+				<Event Id="2812341546" Name="Play_Phone_Buzz" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="16562817"/>
 						<MediaRef Id="102115185"/>
@@ -874,19 +874,19 @@
 						</Custom>
 					</PluginRefs>
 				</Event>
-				<Event Id="1422279506" Name="Play_Phone_Notify">
+				<Event Id="1422279506" Name="Play_Phone_Notify" DurationType="OneShot" DurationMin="1.440907" DurationMax="1.440907">
 					<MediaRefs>
 						<MediaRef Id="689839024"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="3953476556" Name="Play_Phone_Typing">
+				<Event Id="3953476556" Name="Play_Phone_Typing" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="79089559"/>
 						<MediaRef Id="401218368"/>
 						<MediaRef Id="917409059"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="672648891" Name="Play_Sink_Water">
+				<Event Id="672648891" Name="Play_Sink_Water" DurationType="Mixed" DurationMin="0.4871533" DurationMax="Infinite">
 					<SwitchContainers>
 						<SwitchContainer>
 							<SwitchValue GroupType="Switch" GroupId="845985344" Id="1451272583" Default="true"/>
@@ -906,7 +906,7 @@
 						<ActionSetSwitchEntry GroupId="845985344" Id="3072142513" Name="Open"/>
 					</ActionSetSwitch>
 				</Event>
-				<Event Id="587709175" Name="Play_SWITCH_MUSIC_interactive">
+				<Event Id="587709175" Name="Play_SWITCH_MUSIC_interactive" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="522546279"/>
 						<MediaRef Id="845358998"/>
@@ -950,18 +950,18 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
-				<Event Id="2507273887" Name="Play_Test_Clap"/>
-				<Event Id="829311319" Name="Stop_All_Except_Music"/>
-				<Event Id="1206997353" Name="Stop_Amb_Exterior"/>
-				<Event Id="3698312916" Name="Stop_Amb_Fridge"/>
-				<Event Id="795754910" Name="Stop_Amb_RoomTone"/>
-				<Event Id="1150085353" Name="Stop_Amb_Vecino"/>
-				<Event Id="1740788359" Name="Stop_Amb_Window"/>
-				<Event Id="1499852393" Name="Stop_Body_Heartbeat"/>
-				<Event Id="1164288069" Name="Stop_Door_Knock"/>
-				<Event Id="1697452640" Name="Stop_Phone_Buzz"/>
-				<Event Id="3182419230" Name="Stop_Phone_Typing"/>
-				<Event Id="663332601" Name="Stop_Sink_Water">
+				<Event Id="2507273887" Name="Play_Test_Clap" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="829311319" Name="Stop_All_Except_Music" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1206997353" Name="Stop_Amb_Exterior" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3698312916" Name="Stop_Amb_Fridge" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="795754910" Name="Stop_Amb_RoomTone" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1150085353" Name="Stop_Amb_Vecino" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1740788359" Name="Stop_Amb_Window" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1499852393" Name="Stop_Body_Heartbeat" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1164288069" Name="Stop_Door_Knock" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1697452640" Name="Stop_Phone_Buzz" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3182419230" Name="Stop_Phone_Typing" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="663332601" Name="Stop_Sink_Water" DurationType="Mixed" DurationMin="0.4871533" DurationMax="Infinite">
 					<SwitchContainers>
 						<SwitchContainer>
 							<SwitchValue GroupType="Switch" GroupId="845985344" Id="1451272583" Default="true"/>
@@ -981,7 +981,7 @@
 						<ActionSetSwitchEntry GroupId="845985344" Id="1451272583" Name="Close"/>
 					</ActionSetSwitch>
 				</Event>
-				<Event Id="3273257225" Name="Stop_SWITCH_MUSIC_interactive"/>
+				<Event Id="3273257225" Name="Stop_SWITCH_MUSIC_interactive" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<GameParameters>
 				<GameParameter Id="474160833" Name="silencegenerator"/>
@@ -1026,5 +1026,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{7DA8116A-FE05-D5BA-24A8-D34193090687}</FileHash>
+	<FileHash>{1224CAB5-58ED-5BF7-B399-4253D2E60B7F}</FileHash>
 </SoundBanksInfo>

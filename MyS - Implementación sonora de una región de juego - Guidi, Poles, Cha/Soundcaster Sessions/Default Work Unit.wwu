@@ -73,7 +73,7 @@
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="Impulsividad" ID="{1742248D-6C56-45F1-A06F-73166A6EB295}"/>
-							<Value>100</Value>
+							<Value>0</Value>
 						</RTPCValue>
 						<RTPCValue>
 							<GameParameterRef Name="IntensidadViento" ID="{1CDCBC87-854D-4720-B059-E45C761D92F7}"/>
@@ -86,7 +86,7 @@
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
 						<CurrentStateRef Name="Seco" ID="{CEAA4DCA-3075-40A2-8ADA-213F542D761B}"/>
-						<CurrentStateRef Name="Manana" ID="{5BB51FB7-7D67-4BF6-9192-8B66BF274740}"/>
+						<CurrentStateRef Name="Briefing" ID="{EAAA2EA7-49F4-45AA-8DCA-C11E6F027B39}"/>
 						<CurrentStateRef Name="Boy" ID="{47652E97-5196-4D21-9D2B-69F9AF8F13AD}"/>
 						<CurrentStateRef Name="Estar" ID="{20BB5E60-0497-4221-9420-3BF2F5266A21}"/>
 					</CurrentStateList>

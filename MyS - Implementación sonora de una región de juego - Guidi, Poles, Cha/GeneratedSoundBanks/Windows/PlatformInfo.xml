@@ -24,9 +24,9 @@
 		<UseSoundBankNames>true</UseSoundBankNames>
 		<AllowExceedingMaxSize>false</AllowExceedingMaxSize>
 		<MaxAttenuationInfo>false</MaxAttenuationInfo>
-		<EstimatedDurationInfo>false</EstimatedDurationInfo>
+		<EstimatedDurationInfo>true</EstimatedDurationInfo>
 		<PrintObjectGuid>false</PrintObjectGuid>
 		<PrintObjectPath>false</PrintObjectPath>
 	</Settings>
-	<FileHash>{43E2A3A0-28F6-5E62-2648-9CC181EDD1F8}</FileHash>
+	<FileHash>{C92CB5ED-70AA-C487-9695-A853BEFB5DC3}</FileHash>
 </PlatformInfo>

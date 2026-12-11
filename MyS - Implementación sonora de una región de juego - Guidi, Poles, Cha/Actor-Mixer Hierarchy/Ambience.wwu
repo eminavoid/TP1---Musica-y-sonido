@@ -1197,14 +1197,24 @@
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
-										<Value>22</Value>
+										<Value>1</Value>
 									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{514AC92A-C2D6-4CF7-9235-12F44187D62E}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="5"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
 								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="2"/>
-								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="50">
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="10">
 									<ModifierList>
 										<ModifierInfo>
 											<Modifier Name="" ID="{ACD220FB-C8A1-4AF8-A16C-CECDAD2EF939}">
@@ -1238,6 +1248,7 @@
 								<Sound Name="AMB_TV_01" ID="{A27C26ED-45FF-413A-91E9-0EC33292BCA5}" ShortID="711110378">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>85</Value>
@@ -1276,6 +1287,7 @@
 								<Sound Name="AMB_TV_02" ID="{07382B22-960E-42E9-9D4D-B405C9CA4C43}" ShortID="356461999">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>80</Value>
@@ -1319,6 +1331,7 @@
 												<Value>28</Value>
 											</ValueList>
 										</Property>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
@@ -1354,11 +1367,26 @@
 						<RandomSequenceContainer Name="AMB_Dog" ID="{4C654C1A-98EF-4A13-9B9F-C2C977A01026}" ShortID="141651518">
 							<PropertyList>
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{9D0C7C37-ED63-4572-B9A5-C7F2702DF027}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="5"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="2"/>
-								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="40">
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="12">
 									<ModifierList>
 										<ModifierInfo>
 											<Modifier Name="" ID="{BC918CEB-FBB7-40B6-8EB3-ED6B3C99FE2A}">
@@ -1388,6 +1416,7 @@
 								<Sound Name="AMB_Dog_01" ID="{8496B056-860E-49CD-A33A-7D14CECCB737}" ShortID="1012801734">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1427,6 +1456,7 @@
 								<Sound Name="AMB_Dog_02" ID="{9A1EB043-65F2-4E47-B091-40D8ABD6335E}" ShortID="44994718">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1466,6 +1496,7 @@
 								<Sound Name="AMB_Dog_03" ID="{4A6360DA-5AEE-4B5B-87A7-D3DF0CDE3356}" ShortID="768377638">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1505,6 +1536,7 @@
 								<Sound Name="AMB_Dog_04" ID="{7DFFCA9D-374F-4299-9A23-88A602FA9A28}" ShortID="56388580">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1590,14 +1622,24 @@
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="InitialDelay" Type="Real64">
 									<ValueList>
-										<Value>40</Value>
+										<Value>2</Value>
 									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{8FD0954F-D499-4F07-A6FA-E0E0284D707C}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="2"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
 								</Property>
 								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
-								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="2"/>
-								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="55">
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="14">
 									<ModifierList>
 										<ModifierInfo>
 											<Modifier Name="" ID="{A478020E-8021-4B92-9A5C-BCD208D9EDC5}">
@@ -1631,6 +1673,7 @@
 								<Sound Name="AMB_Laugh_01" ID="{852ABB7C-AA23-4ECF-B9F7-DD42DE953B75}" ShortID="312020809">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1670,6 +1713,7 @@
 								<Sound Name="AMB_Laugh_02" ID="{91ED33DC-C7D8-4777-A4B1-333FE17C27D7}" ShortID="394887952">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
@@ -1709,6 +1753,7 @@
 								<Sound Name="AMB_Laugh_03" ID="{4389234F-BB72-452B-95D8-8AE55C5BCBD8}" ShortID="148960752">
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="IsLoopingInfinite" Type="bool" Value="False"/>
 										<Property Name="Lowpass" Type="int16">
 											<ValueList>
 												<Value>50</Value>
